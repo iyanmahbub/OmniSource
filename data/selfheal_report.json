@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T20:45:59Z",
+  "generatedAt": "2026-11-29T01:53:26Z",
   "issues": 27,
   "autoFixable": 0,
   "appliedFixes": 0,
@@ -25,14 +25,14 @@
           "url": "https://apt.cercube.com/files/com.cercube.ios_6.4.2_iphoneos-arm.deb",
           "ok": false,
           "status": 404,
-          "latency_ms": 185,
+          "latency_ms": 200,
           "error": "HTTP 404"
         },
         {
           "url": "https://apt.cercube.com/files/com.cercube.ios_6.4.2_iphoneos-arm64e.deb",
           "ok": false,
           "status": 404,
-          "latency_ms": 132,
+          "latency_ms": 201,
           "error": "HTTP 404"
         }
       ],
