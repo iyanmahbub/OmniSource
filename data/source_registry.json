@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T15:48:11Z",
+  "generatedAt": "2026-11-30T19:38:46Z",
   "count": 120,
   "classifications": {
     "Official": 0,
@@ -20,13 +20,13 @@
       "reputation_score": 79.5,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/927tx/IPA-Vault",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-12T18:15:03Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2026-10-27",
       "app_count": 13,
       "release_count": 0,
@@ -98,13 +98,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-19T11:22:49Z",
-          "health": "unknown",
-          "reputation": 89.9,
-          "appCount": 13,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-20T11:43:45Z",
           "health": "unknown",
@@ -791,6 +784,15 @@
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
           "observationURL": "https://github.com/927tx/IPA-Vault"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 79.5,
+          "appCount": 13,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
+          "observationURL": "https://github.com/927tx/IPA-Vault"
         }
       ]
     },
@@ -804,13 +806,13 @@
       "reputation_score": 97.4,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/aeharding/voyager",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-12T18:15:03Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2026-09-13",
       "app_count": 1,
       "release_count": 0,
@@ -822,13 +824,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 89.4,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -1518,6 +1513,15 @@
           "appCount": 1,
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
+          "observationURL": "https://github.com/aeharding/voyager"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 97.4,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
           "observationURL": "https://github.com/aeharding/voyager"
         }
       ]
@@ -1532,13 +1536,13 @@
       "reputation_score": 93.4,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/Aidoku/Aidoku",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-12T18:15:03Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2026-10-16",
       "app_count": 1,
       "release_count": 0,
@@ -1550,13 +1554,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 73.9,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -2246,6 +2243,15 @@
           "appCount": 1,
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
+          "observationURL": "https://github.com/Aidoku/Aidoku"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 93.4,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
           "observationURL": "https://github.com/Aidoku/Aidoku"
         }
       ]
@@ -2260,13 +2266,13 @@
       "reputation_score": 71.4,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/alexsvitlov/iTransmission",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-17T23:15:54Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2024-01-12",
       "app_count": 1,
       "release_count": 0,
@@ -2278,13 +2284,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 71.4,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -2974,6 +2973,15 @@
           "appCount": 1,
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
+          "observationURL": "https://github.com/alexsvitlov/iTransmission"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 71.4,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
           "observationURL": "https://github.com/alexsvitlov/iTransmission"
         }
       ]
@@ -2988,13 +2996,13 @@
       "reputation_score": 75.9,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/alfiecg24/TrollInstallerX",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-17T23:15:54Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2024-09-12",
       "app_count": 1,
       "release_count": 0,
@@ -3006,13 +3014,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 71.4,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -3702,6 +3703,15 @@
           "appCount": 1,
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
+          "observationURL": "https://github.com/alfiecg24/TrollInstallerX"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 75.9,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
           "observationURL": "https://github.com/alfiecg24/TrollInstallerX"
         }
       ]
@@ -3716,13 +3726,13 @@
       "reputation_score": 92.4,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/Anxcye/anx-reader",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-12T18:15:03Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2026-03-19",
       "app_count": 1,
       "release_count": 0,
@@ -3734,13 +3744,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 73.9,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -4430,6 +4433,15 @@
           "appCount": 1,
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
+          "observationURL": "https://github.com/Anxcye/anx-reader"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 92.4,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
           "observationURL": "https://github.com/Anxcye/anx-reader"
         }
       ]
@@ -4444,13 +4456,13 @@
       "reputation_score": 94.9,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/Apollo-Reborn/Apollo-Reborn",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-12T18:15:03Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2026-10-25",
       "app_count": 1,
       "release_count": 0,
@@ -4462,13 +4474,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 89.4,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -5158,6 +5163,15 @@
           "appCount": 1,
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
+          "observationURL": "https://github.com/Apollo-Reborn/Apollo-Reborn"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 94.9,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
           "observationURL": "https://github.com/Apollo-Reborn/Apollo-Reborn"
         }
       ]
@@ -5172,13 +5186,13 @@
       "reputation_score": 73.9,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/Ashreq/ashstore-repo",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-12T18:15:03Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2026-08-03",
       "app_count": 1,
       "release_count": 0,
@@ -5190,13 +5204,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 73.9,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -5886,6 +5893,15 @@
           "appCount": 1,
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
+          "observationURL": "https://github.com/Ashreq/ashstore-repo"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 73.9,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
           "observationURL": "https://github.com/Ashreq/ashstore-repo"
         }
       ]
@@ -5900,13 +5916,13 @@
       "reputation_score": 84.4,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/Avangelista/CarTube",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-17T23:15:54Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2023-01-23",
       "app_count": 1,
       "release_count": 0,
@@ -5918,13 +5934,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 71.4,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -6614,6 +6623,15 @@
           "appCount": 1,
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
+          "observationURL": "https://github.com/Avangelista/CarTube"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 84.4,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
           "observationURL": "https://github.com/Avangelista/CarTube"
         }
       ]
@@ -6628,13 +6646,13 @@
       "reputation_score": 84.4,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/Avangelista/StatusMagic",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-17T23:15:54Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2023-02-08",
       "app_count": 1,
       "release_count": 0,
@@ -6646,13 +6664,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 71.4,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -7343,6 +7354,15 @@
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
           "observationURL": "https://github.com/Avangelista/StatusMagic"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 84.4,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
+          "observationURL": "https://github.com/Avangelista/StatusMagic"
         }
       ]
     },
@@ -7356,13 +7376,13 @@
       "reputation_score": 78.4,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/BandarHL/BHInstagram",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-17T23:15:54Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2025-05-14",
       "app_count": 1,
       "release_count": 0,
@@ -7374,13 +7394,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 71.4,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -8071,6 +8084,15 @@
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
           "observationURL": "https://github.com/BandarHL/BHInstagram"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 78.4,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
+          "observationURL": "https://github.com/BandarHL/BHInstagram"
         }
       ]
     },
@@ -8084,13 +8106,13 @@
       "reputation_score": 73.4,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/BandarHL/BHTwitter",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-12T18:15:03Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2025-05-13",
       "app_count": 1,
       "release_count": 0,
@@ -8102,13 +8124,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 71.4,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -8798,6 +8813,15 @@
           "appCount": 1,
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
+          "observationURL": "https://github.com/BandarHL/BHTwitter"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 73.4,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
           "observationURL": "https://github.com/BandarHL/BHTwitter"
         }
       ]
@@ -8812,13 +8836,13 @@
       "reputation_score": 83.4,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/Bartuzen/qBitController",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-12T18:15:03Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2026-07-28",
       "app_count": 1,
       "release_count": 0,
@@ -8830,13 +8854,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 73.9,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -9526,6 +9543,15 @@
           "appCount": 1,
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
+          "observationURL": "https://github.com/Bartuzen/qBitController"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 83.4,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
           "observationURL": "https://github.com/Bartuzen/qBitController"
         }
       ]
@@ -9540,13 +9566,13 @@
       "reputation_score": 75.9,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/BlueWallet/BlueWallet",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-12T18:15:03Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2026-07-21",
       "app_count": 1,
       "release_count": 0,
@@ -9558,13 +9584,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 73.9,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -10254,6 +10273,15 @@
           "appCount": 1,
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
+          "observationURL": "https://github.com/BlueWallet/BlueWallet"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 75.9,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
           "observationURL": "https://github.com/BlueWallet/BlueWallet"
         }
       ]
@@ -10268,13 +10296,13 @@
       "reputation_score": 71.4,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/bomberfish/CAPerfHUDSwift",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-17T23:15:54Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2023-12-19",
       "app_count": 1,
       "release_count": 0,
@@ -10286,13 +10314,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 71.4,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -10983,6 +11004,15 @@
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
           "observationURL": "https://github.com/bomberfish/CAPerfHUDSwift"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 71.4,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
+          "observationURL": "https://github.com/bomberfish/CAPerfHUDSwift"
         }
       ]
     },
@@ -10996,13 +11026,13 @@
       "reputation_score": 73.9,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://cercube.com",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-17T23:15:54Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2026-10-23",
       "app_count": 1,
       "release_count": 0,
@@ -11014,13 +11044,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 68.5,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -11711,6 +11734,15 @@
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
           "observationURL": "https://cercube.com"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 73.9,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
+          "observationURL": "https://cercube.com"
         }
       ]
     },
@@ -11724,13 +11756,13 @@
       "reputation_score": 80.9,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/chatsen/chatsen",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-12T18:15:03Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2026-08-12",
       "app_count": 1,
       "release_count": 0,
@@ -11742,13 +11774,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 73.9,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -12438,6 +12463,15 @@
           "appCount": 1,
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
+          "observationURL": "https://github.com/chatsen/chatsen"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 80.9,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
           "observationURL": "https://github.com/chatsen/chatsen"
         }
       ]
@@ -12452,13 +12486,13 @@
       "reputation_score": 90.9,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/claration/Feather",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-12T18:15:03Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2026-07-05",
       "app_count": 1,
       "release_count": 0,
@@ -12470,13 +12504,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 73.9,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -13166,6 +13193,15 @@
           "appCount": 1,
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
+          "observationURL": "https://github.com/claration/Feather"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 90.9,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
           "observationURL": "https://github.com/claration/Feather"
         }
       ]
@@ -13180,13 +13216,13 @@
       "reputation_score": 97.4,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/clquwu/Cosmos-Music-Player",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-12T18:15:03Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2026-09-08",
       "app_count": 1,
       "release_count": 0,
@@ -13198,13 +13234,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 73.9,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -13894,6 +13923,15 @@
           "appCount": 1,
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
+          "observationURL": "https://github.com/clquwu/Cosmos-Music-Player"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 97.4,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
           "observationURL": "https://github.com/clquwu/Cosmos-Music-Player"
         }
       ]
@@ -13908,13 +13946,13 @@
       "reputation_score": 96.9,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/cogwheel0/conduit",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-12T18:15:03Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2026-10-26",
       "app_count": 1,
       "release_count": 0,
@@ -13926,13 +13964,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 89.9,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -14622,6 +14653,15 @@
           "appCount": 1,
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
+          "observationURL": "https://github.com/cogwheel0/conduit"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 96.9,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
           "observationURL": "https://github.com/cogwheel0/conduit"
         }
       ]
@@ -14636,13 +14676,13 @@
       "reputation_score": 99.4,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/CokePokes/AppStorePlus-TrollStore",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-17T23:15:54Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2026-09-17",
       "app_count": 1,
       "release_count": 0,
@@ -14654,13 +14694,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 73.9,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -15350,6 +15383,15 @@
           "appCount": 1,
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
+          "observationURL": "https://github.com/CokePokes/AppStorePlus-TrollStore"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 99.4,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
           "observationURL": "https://github.com/CokePokes/AppStorePlus-TrollStore"
         }
       ]
@@ -15364,13 +15406,13 @@
       "reputation_score": 78.4,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/cranci1/AnimeGen",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-12T18:15:03Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2025-03-04",
       "app_count": 1,
       "release_count": 0,
@@ -15382,13 +15424,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 71.4,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -16078,6 +16113,15 @@
           "appCount": 1,
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
+          "observationURL": "https://github.com/cranci1/AnimeGen"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 78.4,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
           "observationURL": "https://github.com/cranci1/AnimeGen"
         }
       ]
@@ -16092,13 +16136,13 @@
       "reputation_score": 83.4,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/cranci1/Sora",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-12T18:15:03Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2026-08-20",
       "app_count": 1,
       "release_count": 0,
@@ -16110,13 +16154,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 73.9,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -16806,6 +16843,15 @@
           "appCount": 1,
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
+          "observationURL": "https://github.com/cranci1/Sora"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 83.4,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
           "observationURL": "https://github.com/cranci1/Sora"
         }
       ]
@@ -16820,13 +16866,13 @@
       "reputation_score": 73.4,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/DevelopCubeLab/AnimationSpeed",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-17T23:15:54Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2025-05-27",
       "app_count": 1,
       "release_count": 0,
@@ -16838,13 +16884,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 71.4,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -17535,6 +17574,15 @@
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
           "observationURL": "https://github.com/DevelopCubeLab/AnimationSpeed"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 73.4,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
+          "observationURL": "https://github.com/DevelopCubeLab/AnimationSpeed"
         }
       ]
     },
@@ -17548,13 +17596,13 @@
       "reputation_score": 82.4,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/DevelopCubeLab/BatteryInfo",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-17T23:15:54Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2025-07-09",
       "app_count": 1,
       "release_count": 0,
@@ -17566,13 +17614,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 71.4,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -18262,6 +18303,15 @@
           "appCount": 1,
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
+          "observationURL": "https://github.com/DevelopCubeLab/BatteryInfo"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 82.4,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
           "observationURL": "https://github.com/DevelopCubeLab/BatteryInfo"
         }
       ]
@@ -18276,13 +18326,13 @@
       "reputation_score": 84.4,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/DevelopCubeLab/EnableQUIC",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-17T23:15:54Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2025-02-21",
       "app_count": 1,
       "release_count": 0,
@@ -18294,13 +18344,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 71.4,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -18990,6 +19033,15 @@
           "appCount": 1,
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
+          "observationURL": "https://github.com/DevelopCubeLab/EnableQUIC"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 84.4,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
           "observationURL": "https://github.com/DevelopCubeLab/EnableQUIC"
         }
       ]
@@ -19004,13 +19056,13 @@
       "reputation_score": 93.4,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/DonutWare/Fladder",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-12T18:15:03Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2026-09-08",
       "app_count": 1,
       "release_count": 0,
@@ -19022,13 +19074,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 73.9,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -19718,6 +19763,15 @@
           "appCount": 1,
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
+          "observationURL": "https://github.com/DonutWare/Fladder"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 93.4,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
           "observationURL": "https://github.com/DonutWare/Fladder"
         }
       ]
@@ -19842,13 +19896,13 @@
       "reputation_score": 97.4,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/EduAlexxis/ByeTunes",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-15T06:46:36Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2026-10-12",
       "app_count": 1,
       "release_count": 0,
@@ -19860,13 +19914,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 73.9,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -20556,6 +20603,15 @@
           "appCount": 1,
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
+          "observationURL": "https://github.com/EduAlexxis/ByeTunes"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 97.4,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
           "observationURL": "https://github.com/EduAlexxis/ByeTunes"
         }
       ]
@@ -21043,13 +21099,13 @@
       "reputation_score": 97.4,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/FriesI23/mhabit",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-15T06:46:36Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2026-10-19",
       "app_count": 1,
       "release_count": 0,
@@ -21061,13 +21117,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 73.9,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -21757,6 +21806,15 @@
           "appCount": 1,
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
+          "observationURL": "https://github.com/FriesI23/mhabit"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 97.4,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
           "observationURL": "https://github.com/FriesI23/mhabit"
         }
       ]
@@ -21771,13 +21829,13 @@
       "reputation_score": 75.9,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/G-Ray/pikatorrent",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-12T18:15:03Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2026-01-11",
       "app_count": 1,
       "release_count": 0,
@@ -21789,13 +21847,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 73.9,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -22485,6 +22536,15 @@
           "appCount": 1,
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
+          "observationURL": "https://github.com/G-Ray/pikatorrent"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 75.9,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
           "observationURL": "https://github.com/G-Ray/pikatorrent"
         }
       ]
@@ -22499,13 +22559,13 @@
       "reputation_score": 73.9,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/GenericCoding/VibeContainers",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-17T23:15:54Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2026-08-28",
       "app_count": 1,
       "release_count": 0,
@@ -22517,13 +22577,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 73.9,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -23213,6 +23266,15 @@
           "appCount": 1,
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
+          "observationURL": "https://github.com/GenericCoding/VibeContainers"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 73.9,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
           "observationURL": "https://github.com/GenericCoding/VibeContainers"
         }
       ]
@@ -23227,13 +23289,13 @@
       "reputation_score": 84.4,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/ginsudev/WDBFontOverwrite",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-17T23:15:54Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2023-02-09",
       "app_count": 1,
       "release_count": 0,
@@ -23245,13 +23307,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 71.4,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -23942,6 +23997,15 @@
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
           "observationURL": "https://github.com/ginsudev/WDBFontOverwrite"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 84.4,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
+          "observationURL": "https://github.com/ginsudev/WDBFontOverwrite"
         }
       ]
     },
@@ -23955,13 +24019,13 @@
       "reputation_score": 90.9,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/GopeedLab/gopeed",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-12T18:15:03Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2026-03-18",
       "app_count": 1,
       "release_count": 0,
@@ -23973,13 +24037,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 73.9,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -24670,6 +24727,15 @@
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
           "observationURL": "https://github.com/GopeedLab/gopeed"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 90.9,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
+          "observationURL": "https://github.com/GopeedLab/gopeed"
         }
       ]
     },
@@ -24683,13 +24749,13 @@
       "reputation_score": 93.4,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/guardianproject/orbot-apple",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-10-23T22:49:17Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2026-10-13",
       "app_count": 1,
       "release_count": 0,
@@ -25131,6 +25197,15 @@
           "appCount": 1,
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
+          "observationURL": "https://github.com/guardianproject/orbot-apple"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 93.4,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
           "observationURL": "https://github.com/guardianproject/orbot-apple"
         }
       ]
@@ -25569,13 +25644,13 @@
       "reputation_score": 93.7,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/gunnerkidBT/TwitchAdBlock",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-12T18:15:03Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2026-10-24",
       "app_count": 1,
       "release_count": 0,
@@ -25587,13 +25662,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 73.9,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -26283,6 +26351,15 @@
           "appCount": 1,
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
+          "observationURL": "https://github.com/gunnerkidBT/TwitchAdBlock"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 93.7,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
           "observationURL": "https://github.com/gunnerkidBT/TwitchAdBlock"
         }
       ]
@@ -26297,13 +26374,13 @@
       "reputation_score": 88.4,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/hrydgard/ppsspp",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-12T18:15:03Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2026-05-16",
       "app_count": 1,
       "release_count": 0,
@@ -26315,13 +26392,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 73.9,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -27012,6 +27082,15 @@
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
           "observationURL": "https://github.com/hrydgard/ppsspp"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 88.4,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
+          "observationURL": "https://github.com/hrydgard/ppsspp"
         }
       ]
     },
@@ -27025,13 +27104,13 @@
       "reputation_score": 73.7,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://repo.ikghd.me",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-12T18:15:03Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2026-10-22",
       "app_count": 2,
       "release_count": 0,
@@ -27048,13 +27127,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 91.9,
-          "appCount": 2,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -27745,6 +27817,15 @@
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
           "observationURL": "https://repo.ikghd.me"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 73.7,
+          "appCount": 2,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
+          "observationURL": "https://repo.ikghd.me"
         }
       ]
     },
@@ -27758,13 +27839,13 @@
       "reputation_score": 97.4,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/ish-app/ish",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-12T18:15:03Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2026-08-22",
       "app_count": 1,
       "release_count": 0,
@@ -27776,13 +27857,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 73.9,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -28473,6 +28547,15 @@
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
           "observationURL": "https://github.com/ish-app/ish"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 97.4,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
+          "observationURL": "https://github.com/ish-app/ish"
         }
       ]
     },
@@ -28486,13 +28569,13 @@
       "reputation_score": 99.4,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/itzzace/ytkace",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-12T18:15:03Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2026-10-25",
       "app_count": 1,
       "release_count": 0,
@@ -28504,13 +28587,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 87.4,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -29200,6 +29276,15 @@
           "appCount": 1,
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
+          "observationURL": "https://github.com/itzzace/ytkace"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 99.4,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
           "observationURL": "https://github.com/itzzace/ytkace"
         }
       ]
@@ -29214,13 +29299,13 @@
       "reputation_score": 97.4,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/Jellify-Music/App",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-12T18:15:03Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2026-10-17",
       "app_count": 1,
       "release_count": 0,
@@ -29232,13 +29317,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 73.9,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -29928,6 +30006,15 @@
           "appCount": 1,
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
+          "observationURL": "https://github.com/Jellify-Music/App"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 97.4,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
           "observationURL": "https://github.com/Jellify-Music/App"
         }
       ]
@@ -29942,13 +30029,13 @@
       "reputation_score": 78.4,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/JellyBookOrg/JellyBook",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-12T18:15:03Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2026-10-26",
       "app_count": 1,
       "release_count": 0,
@@ -29960,13 +30047,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 73.9,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -30657,6 +30737,15 @@
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
           "observationURL": "https://github.com/JellyBookOrg/JellyBook"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 78.4,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
+          "observationURL": "https://github.com/JellyBookOrg/JellyBook"
         }
       ]
     },
@@ -30670,13 +30759,13 @@
       "reputation_score": 99.4,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/kodjodevf/mangayomi",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-12T18:15:03Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2026-10-12",
       "app_count": 1,
       "release_count": 0,
@@ -30688,13 +30777,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 96.9,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -31384,6 +31466,15 @@
           "appCount": 1,
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
+          "observationURL": "https://github.com/kodjodevf/mangayomi"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 99.4,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
           "observationURL": "https://github.com/kodjodevf/mangayomi"
         }
       ]
@@ -31871,13 +31962,13 @@
       "reputation_score": 82.4,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/leminlimez/Cowabunga",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-17T23:15:54Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2023-05-29",
       "app_count": 1,
       "release_count": 0,
@@ -31889,13 +31980,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 71.4,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -32585,6 +32669,15 @@
           "appCount": 1,
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
+          "observationURL": "https://github.com/leminlimez/Cowabunga"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 82.4,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
           "observationURL": "https://github.com/leminlimez/Cowabunga"
         }
       ]
@@ -32599,13 +32692,13 @@
       "reputation_score": 82.4,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/leminlimez/Helium",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-17T23:15:54Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2024-02-13",
       "app_count": 1,
       "release_count": 0,
@@ -32617,13 +32710,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 71.4,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -33313,6 +33399,15 @@
           "appCount": 1,
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
+          "observationURL": "https://github.com/leminlimez/Helium"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 82.4,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
           "observationURL": "https://github.com/leminlimez/Helium"
         }
       ]
@@ -33327,13 +33422,13 @@
       "reputation_score": 82.4,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/leminlimez/Pocket-Poster",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-17T23:15:54Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2025-08-29",
       "app_count": 1,
       "release_count": 0,
@@ -33345,13 +33440,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 71.4,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -34041,6 +34129,15 @@
           "appCount": 1,
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
+          "observationURL": "https://github.com/leminlimez/Pocket-Poster"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 82.4,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
           "observationURL": "https://github.com/leminlimez/Pocket-Poster"
         }
       ]
@@ -34055,13 +34152,13 @@
       "reputation_score": 66.4,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/leminlimez/SecondHand",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-17T23:15:54Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2024-12-31",
       "app_count": 1,
       "release_count": 0,
@@ -34073,13 +34170,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 71.4,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -34769,6 +34859,15 @@
           "appCount": 1,
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
+          "observationURL": "https://github.com/leminlimez/SecondHand"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 66.4,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
           "observationURL": "https://github.com/leminlimez/SecondHand"
         }
       ]
@@ -34783,13 +34882,13 @@
       "reputation_score": 85.9,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/Lessica/TrollFools",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-15T06:46:36Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2026-10-11",
       "app_count": 1,
       "release_count": 0,
@@ -34801,13 +34900,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 73.9,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -35497,6 +35589,15 @@
           "appCount": 1,
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
+          "observationURL": "https://github.com/Lessica/TrollFools"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 85.9,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
           "observationURL": "https://github.com/Lessica/TrollFools"
         }
       ]
@@ -35511,13 +35612,13 @@
       "reputation_score": 73.4,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/level3tjg/RedditFilter",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-12T18:15:03Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2025-09-26",
       "app_count": 1,
       "release_count": 0,
@@ -35529,13 +35630,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 73.9,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -36225,6 +36319,15 @@
           "appCount": 1,
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
+          "observationURL": "https://github.com/level3tjg/RedditFilter"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 73.4,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
           "observationURL": "https://github.com/level3tjg/RedditFilter"
         }
       ]
@@ -36239,13 +36342,13 @@
       "reputation_score": 78.4,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/LIJI32/SameBoy",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-12T18:15:03Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2026-10-09",
       "app_count": 1,
       "release_count": 0,
@@ -36257,13 +36360,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 73.9,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -36954,6 +37050,15 @@
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
           "observationURL": "https://github.com/LIJI32/SameBoy"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 78.4,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
+          "observationURL": "https://github.com/LIJI32/SameBoy"
         }
       ]
     },
@@ -36967,13 +37072,13 @@
       "reputation_score": 80.9,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/LiveContainer/LiveContainer",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-12T18:15:03Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2026-07-17",
       "app_count": 1,
       "release_count": 0,
@@ -36985,13 +37090,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 73.9,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -37682,6 +37780,15 @@
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
           "observationURL": "https://github.com/LiveContainer/LiveContainer"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 80.9,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
+          "observationURL": "https://github.com/LiveContainer/LiveContainer"
         }
       ]
     },
@@ -37695,13 +37802,13 @@
       "reputation_score": 78.4,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/lo-cafe/winston",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-12T18:15:03Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2024-06-24",
       "app_count": 1,
       "release_count": 0,
@@ -37713,13 +37820,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 71.4,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -38409,6 +38509,15 @@
           "appCount": 1,
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
+          "observationURL": "https://github.com/lo-cafe/winston"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 78.4,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
           "observationURL": "https://github.com/lo-cafe/winston"
         }
       ]
@@ -38423,13 +38532,13 @@
       "reputation_score": 90.9,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/lotusprey/otraku",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-12T18:15:03Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2026-09-22",
       "app_count": 1,
       "release_count": 0,
@@ -38441,13 +38550,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 73.9,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -39137,6 +39239,15 @@
           "appCount": 1,
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
+          "observationURL": "https://github.com/lotusprey/otraku"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 90.9,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
           "observationURL": "https://github.com/lotusprey/otraku"
         }
       ]
@@ -39151,13 +39262,13 @@
       "reputation_score": 78.4,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/Lrdsnow/PureKFD",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-12T18:15:03Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2024-11-23",
       "app_count": 1,
       "release_count": 0,
@@ -39169,13 +39280,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 71.4,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -39865,6 +39969,15 @@
           "appCount": 1,
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
+          "observationURL": "https://github.com/Lrdsnow/PureKFD"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 78.4,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
           "observationURL": "https://github.com/Lrdsnow/PureKFD"
         }
       ]
@@ -39879,13 +39992,13 @@
       "reputation_score": 93.4,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/Manic-EMU/ManicEMU",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-12T18:15:03Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2026-09-18",
       "app_count": 1,
       "release_count": 0,
@@ -39897,13 +40010,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 73.9,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -40593,6 +40699,15 @@
           "appCount": 1,
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
+          "observationURL": "https://github.com/Manic-EMU/ManicEMU"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 93.4,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
           "observationURL": "https://github.com/Manic-EMU/ManicEMU"
         }
       ]
@@ -40607,13 +40722,13 @@
       "reputation_score": 91.9,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/Mark02-2012/MaxMusic",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-12T18:15:03Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2026-09-15",
       "app_count": 1,
       "release_count": 0,
@@ -40625,13 +40740,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 91.9,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -41321,6 +41429,15 @@
           "appCount": 1,
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
+          "observationURL": "https://github.com/Mark02-2012/MaxMusic"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 91.9,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
           "observationURL": "https://github.com/Mark02-2012/MaxMusic"
         }
       ]
@@ -41335,13 +41452,13 @@
       "reputation_score": 82.4,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/matteozappia/DynamicCow",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-17T23:15:54Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2023-02-02",
       "app_count": 1,
       "release_count": 0,
@@ -41353,13 +41470,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 71.4,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -42049,6 +42159,15 @@
           "appCount": 1,
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
+          "observationURL": "https://github.com/matteozappia/DynamicCow"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 82.4,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
           "observationURL": "https://github.com/matteozappia/DynamicCow"
         }
       ]
@@ -42063,13 +42182,13 @@
       "reputation_score": 73.9,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/Michael-128/qBitControl",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-12T18:15:03Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2026-07-23",
       "app_count": 1,
       "release_count": 0,
@@ -42081,13 +42200,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 73.9,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -42777,6 +42889,15 @@
           "appCount": 1,
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
+          "observationURL": "https://github.com/Michael-128/qBitControl"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 73.9,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
           "observationURL": "https://github.com/Michael-128/qBitControl"
         }
       ]
@@ -42791,13 +42912,13 @@
       "reputation_score": 71.4,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/mineek/MuffinStore",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-12T18:15:03Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2026-07-12",
       "app_count": 1,
       "release_count": 0,
@@ -42809,13 +42930,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 73.9,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -43505,6 +43619,15 @@
           "appCount": 1,
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
+          "observationURL": "https://github.com/mineek/MuffinStore"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 71.4,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
           "observationURL": "https://github.com/mineek/MuffinStore"
         }
       ]
@@ -43992,13 +44115,13 @@
       "reputation_score": 94.4,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/minh-ton/reynard-browser",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-17T23:15:54Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2026-10-26",
       "app_count": 1,
       "release_count": 0,
@@ -44010,13 +44133,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 73.9,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -44707,6 +44823,15 @@
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
           "observationURL": "https://github.com/minh-ton/reynard-browser"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 94.4,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
+          "observationURL": "https://github.com/minh-ton/reynard-browser"
         }
       ]
     },
@@ -44720,13 +44845,13 @@
       "reputation_score": 97.4,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/moffatman/chan",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-12T18:15:03Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2026-09-28",
       "app_count": 1,
       "release_count": 0,
@@ -44738,13 +44863,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 73.9,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -45434,6 +45552,15 @@
           "appCount": 1,
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
+          "observationURL": "https://github.com/moffatman/chan"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 97.4,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
           "observationURL": "https://github.com/moffatman/chan"
         }
       ]
@@ -45448,13 +45575,13 @@
       "reputation_score": 93.4,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/monal-im/Monal",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-12T18:15:03Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2026-10-26",
       "app_count": 1,
       "release_count": 0,
@@ -45466,13 +45593,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 73.9,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -46162,6 +46282,15 @@
           "appCount": 1,
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
+          "observationURL": "https://github.com/monal-im/Monal"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 93.4,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
           "observationURL": "https://github.com/monal-im/Monal"
         }
       ]
@@ -46649,13 +46778,13 @@
       "reputation_score": 93.4,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/mongoosemonke504/OnsideTV",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-10-23T22:49:17Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2026-09-28",
       "app_count": 1,
       "release_count": 0,
@@ -47098,6 +47227,15 @@
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
           "observationURL": "https://github.com/mongoosemonke504/OnsideTV"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 93.4,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
+          "observationURL": "https://github.com/mongoosemonke504/OnsideTV"
         }
       ]
     },
@@ -47111,13 +47249,13 @@
       "reputation_score": 96.9,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/mornyeapp/Mornye",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-10-23T22:49:17Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2026-10-23",
       "app_count": 1,
       "release_count": 0,
@@ -47560,6 +47698,15 @@
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
           "observationURL": "https://github.com/mornyeapp/Mornye"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 96.9,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
+          "observationURL": "https://github.com/mornyeapp/Mornye"
         }
       ]
     },
@@ -47573,13 +47720,13 @@
       "reputation_score": 93.7,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/mrdrvt99/YouProEXTRA",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-12T18:15:03Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2026-10-27",
       "app_count": 4,
       "release_count": 0,
@@ -47607,13 +47754,6 @@
       ],
       "history": [
         {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 98.2,
-          "appCount": 4,
-          "verification": "unverified"
-        },
-        {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
           "reputation": 98.2,
@@ -48302,6 +48442,15 @@
           "appCount": 4,
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
+          "observationURL": "https://github.com/mrdrvt99/YouProEXTRA"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 93.7,
+          "appCount": 4,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
           "observationURL": "https://github.com/mrdrvt99/YouProEXTRA"
         }
       ]
@@ -48316,13 +48465,13 @@
       "reputation_score": 94.9,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/mrdrvt99/YTMusicUltimate",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-12T18:15:03Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2026-10-26",
       "app_count": 1,
       "release_count": 0,
@@ -48334,13 +48483,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 91.9,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -49030,6 +49172,15 @@
           "appCount": 1,
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
+          "observationURL": "https://github.com/mrdrvt99/YTMusicUltimate"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 94.9,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
           "observationURL": "https://github.com/mrdrvt99/YTMusicUltimate"
         }
       ]
@@ -49044,13 +49195,13 @@
       "reputation_score": 78.4,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/NeoFreeBird/app",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-12T18:15:03Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2026-10-16",
       "app_count": 1,
       "release_count": 0,
@@ -49062,13 +49213,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 73.9,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -49759,6 +49903,15 @@
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
           "observationURL": "https://github.com/NeoFreeBird/app"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 78.4,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
+          "observationURL": "https://github.com/NeoFreeBird/app"
         }
       ]
     },
@@ -49772,13 +49925,13 @@
       "reputation_score": 71.4,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/NguyenASang/SNMessenger",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-15T06:46:36Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2025-07-29",
       "app_count": 1,
       "release_count": 0,
@@ -49790,13 +49943,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 71.4,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -50487,6 +50633,15 @@
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
           "observationURL": "https://github.com/NguyenASang/SNMessenger"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 71.4,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
+          "observationURL": "https://github.com/NguyenASang/SNMessenger"
         }
       ]
     },
@@ -50500,13 +50655,13 @@
       "reputation_score": 97.4,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/nicegram/Nicegram-iOS",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-17T23:15:54Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2026-10-26",
       "app_count": 1,
       "release_count": 0,
@@ -50518,13 +50673,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 73.9,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -51215,6 +51363,15 @@
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
           "observationURL": "https://github.com/nicegram/Nicegram-iOS"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 97.4,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
+          "observationURL": "https://github.com/nicegram/Nicegram-iOS"
         }
       ]
     },
@@ -51228,13 +51385,13 @@
       "reputation_score": 94.4,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/NuvioMedia/NuvioMobile",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-17T23:15:54Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2026-10-27",
       "app_count": 1,
       "release_count": 0,
@@ -51246,13 +51403,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 91.9,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -51943,6 +52093,15 @@
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
           "observationURL": "https://github.com/NuvioMedia/NuvioMobile"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 94.4,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
+          "observationURL": "https://github.com/NuvioMedia/NuvioMobile"
         }
       ]
     },
@@ -51956,13 +52115,13 @@
       "reputation_score": 83.4,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/Nyasami/Ksign",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-12T18:15:03Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2026-05-24",
       "app_count": 1,
       "release_count": 0,
@@ -51974,13 +52133,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 73.9,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -52670,6 +52822,15 @@
           "appCount": 1,
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
+          "observationURL": "https://github.com/Nyasami/Ksign"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 83.4,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
           "observationURL": "https://github.com/Nyasami/Ksign"
         }
       ]
@@ -52684,13 +52845,13 @@
       "reputation_score": 78.4,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/OatmealDome/dolphin-ios",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-12T18:15:03Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2026-06-20",
       "app_count": 1,
       "release_count": 0,
@@ -52702,13 +52863,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 73.9,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -53398,6 +53552,15 @@
           "appCount": 1,
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
+          "observationURL": "https://github.com/OatmealDome/dolphin-ios"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 78.4,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
           "observationURL": "https://github.com/OatmealDome/dolphin-ios"
         }
       ]
@@ -53412,13 +53575,13 @@
       "reputation_score": 78.4,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/Odyssey-Team/Odyssey",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-12T18:15:03Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2023-04-04",
       "app_count": 1,
       "release_count": 0,
@@ -53430,13 +53593,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 71.4,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -54126,6 +54282,15 @@
           "appCount": 1,
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
+          "observationURL": "https://github.com/Odyssey-Team/Odyssey"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 78.4,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
           "observationURL": "https://github.com/Odyssey-Team/Odyssey"
         }
       ]
@@ -54140,13 +54305,13 @@
       "reputation_score": 78.4,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/Odyssey-Team/Taurine",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-12T18:15:03Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2023-09-23",
       "app_count": 1,
       "release_count": 0,
@@ -54158,13 +54323,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 71.4,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -54854,6 +55012,15 @@
           "appCount": 1,
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
+          "observationURL": "https://github.com/Odyssey-Team/Taurine"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 78.4,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
           "observationURL": "https://github.com/Odyssey-Team/Taurine"
         }
       ]
@@ -54868,13 +55035,13 @@
       "reputation_score": 97.4,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/OnionBrowser/OnionBrowser",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-15T06:46:36Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2026-10-19",
       "app_count": 1,
       "release_count": 0,
@@ -54886,13 +55053,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 73.9,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -55582,6 +55742,15 @@
           "appCount": 1,
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
+          "observationURL": "https://github.com/OnionBrowser/OnionBrowser"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 97.4,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
           "observationURL": "https://github.com/OnionBrowser/OnionBrowser"
         }
       ]
@@ -55596,13 +55765,13 @@
       "reputation_score": 78.4,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/oolxg/Hanami",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-12T18:15:03Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2024-06-03",
       "app_count": 1,
       "release_count": 0,
@@ -55614,13 +55783,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 71.4,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -56310,6 +56472,15 @@
           "appCount": 1,
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
+          "observationURL": "https://github.com/oolxg/Hanami"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 78.4,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
           "observationURL": "https://github.com/oolxg/Hanami"
         }
       ]
@@ -56324,13 +56495,13 @@
       "reputation_score": 97.4,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/opa334/Dopamine",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-12T18:15:03Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2026-10-20",
       "app_count": 1,
       "release_count": 0,
@@ -56342,13 +56513,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 73.9,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -57038,6 +57202,15 @@
           "appCount": 1,
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
+          "observationURL": "https://github.com/opa334/Dopamine"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 97.4,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
           "observationURL": "https://github.com/opa334/Dopamine"
         }
       ]
@@ -57052,13 +57225,13 @@
       "reputation_score": 71.4,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/Provenance-Emu/Provenance",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-12T18:15:03Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2026-03-14",
       "app_count": 1,
       "release_count": 0,
@@ -57070,13 +57243,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 73.9,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -57766,6 +57932,15 @@
           "appCount": 1,
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
+          "observationURL": "https://github.com/Provenance-Emu/Provenance"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 71.4,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
           "observationURL": "https://github.com/Provenance-Emu/Provenance"
         }
       ]
@@ -57780,13 +57955,13 @@
       "reputation_score": 82.4,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/pwn20wndstuff/Undecimus",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-12T18:15:03Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2020-06-09",
       "app_count": 1,
       "release_count": 0,
@@ -57798,13 +57973,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 71.4,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -58494,6 +58662,15 @@
           "appCount": 1,
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
+          "observationURL": "https://github.com/pwn20wndstuff/Undecimus"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 82.4,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
           "observationURL": "https://github.com/pwn20wndstuff/Undecimus"
         }
       ]
@@ -58508,13 +58685,13 @@
       "reputation_score": 94.9,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/pwnapplehat/EscapeOS",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-17T23:15:54Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2026-10-16",
       "app_count": 1,
       "release_count": 0,
@@ -58526,13 +58703,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 73.9,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -59223,6 +59393,15 @@
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
           "observationURL": "https://github.com/pwnapplehat/EscapeOS"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 94.9,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
+          "observationURL": "https://github.com/pwnapplehat/EscapeOS"
         }
       ]
     },
@@ -59236,13 +59415,13 @@
       "reputation_score": 83.4,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/ra1ncord/RainTweak",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-10-25T22:52:52Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2026-09-17",
       "app_count": 1,
       "release_count": 0,
@@ -59621,6 +59800,15 @@
           "appCount": 1,
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
+          "observationURL": "https://github.com/ra1ncord/RainTweak"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 83.4,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
           "observationURL": "https://github.com/ra1ncord/RainTweak"
         }
       ]
@@ -60171,13 +60359,13 @@
       "reputation_score": 84.4,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/RajnishOne/qbitconnect",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-12T18:15:03Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2025-11-02",
       "app_count": 1,
       "release_count": 0,
@@ -60189,13 +60377,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 73.9,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -60886,6 +61067,15 @@
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
           "observationURL": "https://github.com/RajnishOne/qbitconnect"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 84.4,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
+          "observationURL": "https://github.com/RajnishOne/qbitconnect"
         }
       ]
     },
@@ -60899,13 +61089,13 @@
       "reputation_score": 76.4,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/raynmahbub/OmniSource",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-12T18:15:03Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2026-10-03",
       "app_count": 2,
       "release_count": 0,
@@ -60922,13 +61112,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 66.4,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -61619,6 +61802,15 @@
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
           "observationURL": "https://github.com/raynmahbub/OmniSource"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 76.4,
+          "appCount": 2,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
+          "observationURL": "https://github.com/raynmahbub/OmniSource"
         }
       ]
     },
@@ -61632,13 +61824,13 @@
       "reputation_score": 66.4,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/RileyTestut/Delta",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-12T18:15:03Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2024-07-11",
       "app_count": 1,
       "release_count": 0,
@@ -61650,13 +61842,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 71.4,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -62346,6 +62531,15 @@
           "appCount": 1,
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
+          "observationURL": "https://github.com/RileyTestut/Delta"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 66.4,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
           "observationURL": "https://github.com/RileyTestut/Delta"
         }
       ]
@@ -62360,13 +62554,13 @@
       "reputation_score": 87.4,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/rooootdev/lara",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-15T06:46:36Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2026-05-22",
       "app_count": 1,
       "release_count": 0,
@@ -62378,13 +62572,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 73.9,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -63074,6 +63261,15 @@
           "appCount": 1,
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
+          "observationURL": "https://github.com/rooootdev/lara"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 87.4,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
           "observationURL": "https://github.com/rooootdev/lara"
         }
       ]
@@ -63088,13 +63284,13 @@
       "reputation_score": 93.4,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/roothide/Bootstrap",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-12T18:15:03Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2026-06-12",
       "app_count": 1,
       "release_count": 0,
@@ -63106,13 +63302,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 73.9,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -63803,6 +63992,15 @@
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
           "observationURL": "https://github.com/roothide/Bootstrap"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 93.4,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
+          "observationURL": "https://github.com/roothide/Bootstrap"
         }
       ]
     },
@@ -63816,13 +64014,13 @@
       "reputation_score": 93.4,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/roothide/Dopamine-roothide",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-10-23T22:49:17Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2026-10-24",
       "app_count": 1,
       "release_count": 0,
@@ -64264,6 +64462,15 @@
           "appCount": 1,
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
+          "observationURL": "https://github.com/roothide/Dopamine-roothide"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 93.4,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
           "observationURL": "https://github.com/roothide/Dopamine-roothide"
         }
       ]
@@ -64751,13 +64958,13 @@
       "reputation_score": 94.9,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/RyanYuuki/AnymeX",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-12T18:15:03Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2026-10-27",
       "app_count": 1,
       "release_count": 0,
@@ -64769,13 +64976,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 73.9,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -65465,6 +65665,15 @@
           "appCount": 1,
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
+          "observationURL": "https://github.com/RyanYuuki/AnymeX"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 94.9,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
           "observationURL": "https://github.com/RyanYuuki/AnymeX"
         }
       ]
@@ -65479,13 +65688,13 @@
       "reputation_score": 73.9,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://source.ryuksign.com/duplicate",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-12T18:15:03Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2026-10-03",
       "app_count": 1,
       "release_count": 0,
@@ -65497,13 +65706,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 66.4,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -66193,6 +66395,15 @@
           "appCount": 1,
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
+          "observationURL": "https://source.ryuksign.com/duplicate"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 73.9,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
           "observationURL": "https://source.ryuksign.com/duplicate"
         }
       ]
@@ -66207,13 +66418,13 @@
       "reputation_score": 73.9,
       "health_status": "offline",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://source.ryuksign.com/ig410",
         "health": "offline"
       },
       "uptime": null,
       "first_seen": "2026-09-12T18:15:03Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2026-07-25",
       "app_count": 1,
       "release_count": 0,
@@ -66225,13 +66436,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 66.4,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -66922,6 +67126,15 @@
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
           "observationURL": "https://source.ryuksign.com/ig410"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "offline",
+          "reputation": 73.9,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
+          "observationURL": "https://source.ryuksign.com/ig410"
         }
       ]
     },
@@ -66935,13 +67148,13 @@
       "reputation_score": 82.4,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/s8ngyu/Mugunghwa",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-17T23:15:54Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2022-11-10",
       "app_count": 1,
       "release_count": 0,
@@ -66953,13 +67166,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 71.4,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -67649,6 +67855,15 @@
           "appCount": 1,
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
+          "observationURL": "https://github.com/s8ngyu/Mugunghwa"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 82.4,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
           "observationURL": "https://github.com/s8ngyu/Mugunghwa"
         }
       ]
@@ -67663,13 +67878,13 @@
       "reputation_score": 93.7,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/saber-notes/saber",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-12T18:15:03Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2026-10-26",
       "app_count": 1,
       "release_count": 0,
@@ -67681,13 +67896,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 73.9,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -68378,6 +68586,15 @@
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
           "observationURL": "https://github.com/saber-notes/saber"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 93.7,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
+          "observationURL": "https://github.com/saber-notes/saber"
         }
       ]
     },
@@ -68391,13 +68608,13 @@
       "reputation_score": 84.4,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/SerotoninApp/Serotonin",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-10-23T22:49:17Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2024-01-17",
       "app_count": 1,
       "release_count": 0,
@@ -68840,6 +69057,15 @@
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
           "observationURL": "https://github.com/SerotoninApp/Serotonin"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 84.4,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
+          "observationURL": "https://github.com/SerotoninApp/Serotonin"
         }
       ]
     },
@@ -68853,13 +69079,13 @@
       "reputation_score": 80.9,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/SideStore/SideStore",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-12T18:15:03Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2026-09-15",
       "app_count": 1,
       "release_count": 0,
@@ -68871,13 +69097,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 89.4,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -69568,6 +69787,15 @@
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
           "observationURL": "https://github.com/SideStore/SideStore"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 80.9,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
+          "observationURL": "https://github.com/SideStore/SideStore"
         }
       ]
     },
@@ -69581,13 +69809,13 @@
       "reputation_score": 97.4,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/Soupy-dev/Eclipse",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-10-24T05:19:26Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2026-10-20",
       "app_count": 1,
       "release_count": 0,
@@ -70002,6 +70230,15 @@
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
           "observationURL": "https://github.com/Soupy-dev/Eclipse"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 97.4,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
+          "observationURL": "https://github.com/Soupy-dev/Eclipse"
         }
       ]
     },
@@ -70015,13 +70252,13 @@
       "reputation_score": 84.4,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/sourcelocation/AirTroller",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-17T23:15:54Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2022-11-26",
       "app_count": 1,
       "release_count": 0,
@@ -70033,13 +70270,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 71.4,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -70729,6 +70959,15 @@
           "appCount": 1,
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
+          "observationURL": "https://github.com/sourcelocation/AirTroller"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 84.4,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
           "observationURL": "https://github.com/sourcelocation/AirTroller"
         }
       ]
@@ -71216,13 +71455,13 @@
       "reputation_score": 89.4,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/StikDebug/StikDebug",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-12T18:15:03Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2026-10-15",
       "app_count": 1,
       "release_count": 0,
@@ -71234,13 +71473,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 73.9,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -71930,6 +72162,15 @@
           "appCount": 1,
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
+          "observationURL": "https://github.com/StikDebug/StikDebug"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 89.4,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
           "observationURL": "https://github.com/StikDebug/StikDebug"
         }
       ]
@@ -71944,13 +72185,13 @@
       "reputation_score": 71.4,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/StikEMU/StikNES-2.0",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-12T18:15:03Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2025-02-23",
       "app_count": 1,
       "release_count": 0,
@@ -71962,13 +72203,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 71.4,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -72659,6 +72893,15 @@
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
           "observationURL": "https://github.com/StikEMU/StikNES-2.0"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 71.4,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
+          "observationURL": "https://github.com/StikEMU/StikNES-2.0"
         }
       ]
     },
@@ -72672,13 +72915,13 @@
       "reputation_score": 85.9,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/streamyfin/streamyfin",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-10-23T22:49:17Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2026-10-16",
       "app_count": 1,
       "release_count": 0,
@@ -73121,6 +73364,15 @@
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
           "observationURL": "https://github.com/streamyfin/streamyfin"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 85.9,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
+          "observationURL": "https://github.com/streamyfin/streamyfin"
         }
       ]
     },
@@ -73134,13 +73386,13 @@
       "reputation_score": 83.4,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/team-spotube/spotube",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-10-23T22:49:17Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2026-06-05",
       "app_count": 1,
       "release_count": 0,
@@ -73583,6 +73835,15 @@
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
           "observationURL": "https://github.com/team-spotube/spotube"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 83.4,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
+          "observationURL": "https://github.com/team-spotube/spotube"
         }
       ]
     },
@@ -73596,13 +73857,13 @@
       "reputation_score": 88.4,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/thunder-app/thunder",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-12T18:15:03Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2026-01-07",
       "app_count": 1,
       "release_count": 0,
@@ -73614,13 +73875,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 73.9,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -74310,6 +74564,15 @@
           "appCount": 1,
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
+          "observationURL": "https://github.com/thunder-app/thunder"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 88.4,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
           "observationURL": "https://github.com/thunder-app/thunder"
         }
       ]
@@ -74324,13 +74587,13 @@
       "reputation_score": 90.9,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/Torrekie/Battman",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-17T23:15:54Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2026-10-14",
       "app_count": 1,
       "release_count": 0,
@@ -74342,13 +74605,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 73.9,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -75038,6 +75294,15 @@
           "appCount": 1,
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
+          "observationURL": "https://github.com/Torrekie/Battman"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 90.9,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
           "observationURL": "https://github.com/Torrekie/Battman"
         }
       ]
@@ -75052,13 +75317,13 @@
       "reputation_score": 80.9,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/utmapp/UTM",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-12T18:15:03Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2026-10-17",
       "app_count": 1,
       "release_count": 0,
@@ -75070,13 +75335,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 73.9,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -75766,6 +76024,15 @@
           "appCount": 1,
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
+          "observationURL": "https://github.com/utmapp/UTM"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 80.9,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
           "observationURL": "https://github.com/utmapp/UTM"
         }
       ]
@@ -75780,13 +76047,13 @@
       "reputation_score": 93.4,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/vcmi/vcmi",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-12T18:15:03Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2026-08-15",
       "app_count": 1,
       "release_count": 0,
@@ -75798,13 +76065,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 73.9,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -76494,6 +76754,15 @@
           "appCount": 1,
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
+          "observationURL": "https://github.com/vcmi/vcmi"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 93.4,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
           "observationURL": "https://github.com/vcmi/vcmi"
         }
       ]
@@ -76508,13 +76777,13 @@
       "reputation_score": 97.4,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/xenios-jp/XeniOS",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-12T18:15:03Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2026-06-08",
       "app_count": 1,
       "release_count": 0,
@@ -76526,13 +76795,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 73.9,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -77222,6 +77484,15 @@
           "appCount": 1,
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
+          "observationURL": "https://github.com/xenios-jp/XeniOS"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 97.4,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
           "observationURL": "https://github.com/xenios-jp/XeniOS"
         }
       ]
@@ -77236,13 +77507,13 @@
       "reputation_score": 83.4,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/XITRIX/iTorrent",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-12T18:15:03Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2026-07-19",
       "app_count": 1,
       "release_count": 0,
@@ -77254,13 +77525,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 73.9,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -77950,6 +78214,15 @@
           "appCount": 1,
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
+          "observationURL": "https://github.com/XITRIX/iTorrent"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 83.4,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
           "observationURL": "https://github.com/XITRIX/iTorrent"
         }
       ]
@@ -77964,13 +78237,13 @@
       "reputation_score": 92.4,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/YangJiiii/3105",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-17T23:15:54Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2026-09-14",
       "app_count": 1,
       "release_count": 0,
@@ -77982,13 +78255,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 73.9,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -78678,6 +78944,15 @@
           "appCount": 1,
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
+          "observationURL": "https://github.com/YangJiiii/3105"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 92.4,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
           "observationURL": "https://github.com/YangJiiii/3105"
         }
       ]
@@ -78692,13 +78967,13 @@
       "reputation_score": 78.4,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/yattee/yattee",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-12T18:15:03Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2024-01-28",
       "app_count": 1,
       "release_count": 0,
@@ -78710,13 +78985,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 71.4,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -79406,6 +79674,15 @@
           "appCount": 1,
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
+          "observationURL": "https://github.com/yattee/yattee"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 78.4,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
           "observationURL": "https://github.com/yattee/yattee"
         }
       ]
@@ -79420,13 +79697,13 @@
       "reputation_score": 78.4,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/yoshisuga/MAME4iOS",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-12T18:15:03Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2022-12-12",
       "app_count": 1,
       "release_count": 0,
@@ -79438,13 +79715,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 71.4,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -80134,6 +80404,15 @@
           "appCount": 1,
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
+          "observationURL": "https://github.com/yoshisuga/MAME4iOS"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 78.4,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
           "observationURL": "https://github.com/yoshisuga/MAME4iOS"
         }
       ]
@@ -80148,13 +80427,13 @@
       "reputation_score": 97.4,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/yuroyami/syncplay-mobile",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-12T18:15:03Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2026-10-01",
       "app_count": 1,
       "release_count": 0,
@@ -80166,13 +80445,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 73.9,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -80862,6 +81134,15 @@
           "appCount": 1,
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
+          "observationURL": "https://github.com/yuroyami/syncplay-mobile"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 97.4,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
           "observationURL": "https://github.com/yuroyami/syncplay-mobile"
         }
       ]
@@ -80876,13 +81157,13 @@
       "reputation_score": 97.4,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/ZeusLN/zeus",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-12T18:15:03Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2026-10-12",
       "app_count": 1,
       "release_count": 0,
@@ -80894,13 +81175,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 73.9,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -81591,6 +81865,15 @@
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
           "observationURL": "https://github.com/ZeusLN/zeus"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 97.4,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
+          "observationURL": "https://github.com/ZeusLN/zeus"
         }
       ]
     },
@@ -81604,13 +81887,13 @@
       "reputation_score": 66.4,
       "health_status": "online",
       "last_health_observation": {
-        "at": "2026-11-29T09:55:01Z",
+        "at": "2026-11-30T10:19:22Z",
         "url": "https://github.com/zydeco/minivmac4ios",
         "health": "online"
       },
       "uptime": null,
       "first_seen": "2026-09-12T18:15:03Z",
-      "last_seen": "2026-11-29T09:55:01Z",
+      "last_seen": "2026-11-30T10:19:22Z",
       "last_sync": "2024-07-09",
       "app_count": 1,
       "release_count": 0,
@@ -81622,13 +81905,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-09-20T11:43:45Z",
-          "health": "unknown",
-          "reputation": 71.4,
-          "appCount": 1,
-          "verification": "unverified"
-        },
         {
           "at": "2026-09-21T13:12:19Z",
           "health": "unknown",
@@ -82318,6 +82594,15 @@
           "appCount": 1,
           "verification": "unverified",
           "observedAt": "2026-11-29T09:55:01Z",
+          "observationURL": "https://github.com/zydeco/minivmac4ios"
+        },
+        {
+          "at": "2026-11-30T10:19:22Z",
+          "health": "online",
+          "reputation": 66.4,
+          "appCount": 1,
+          "verification": "unverified",
+          "observedAt": "2026-11-30T10:19:22Z",
           "observationURL": "https://github.com/zydeco/minivmac4ios"
         }
       ]
