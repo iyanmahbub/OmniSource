@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-23",
+  "generatedAt": "2026-11-30",
   "totals": {
     "apps": 128,
     "verified": 105,
@@ -11,7 +11,7 @@
     "official": 107,
     "communityBuilds": 21,
     "unknownProvenance": 0,
-    "avgTrustScore": 7.77,
+    "avgTrustScore": 7.82,
     "trustLevels": [
       "Verified",
       "Trusted",
@@ -1377,7 +1377,7 @@
         "catalog attributes the source to the project's release channel (altstore)"
       ],
       "downloadURL": "https://ikghd.site/ipa/Instagram_452.0_iNKillerPlus_5.3.ipa",
-      "trustScore": 5.4,
+      "trustScore": 6.5,
       "trustBadge": "Community"
     },
     {
@@ -3477,7 +3477,7 @@
         "catalog attributes the source to the project's release channel (altstore)"
       ],
       "downloadURL": "https://ikghd.site/ipa/TikTok_47.4_TTKillerPlus_2.3.ipa",
-      "trustScore": 5.4,
+      "trustScore": 6.5,
       "trustBadge": "Community"
     },
     {
@@ -4017,8 +4017,8 @@
         "catalog lists a community source (altstore); the project and IPA publisher may differ"
       ],
       "downloadURL": "https://pub-dd800571175348b6a2745b3396360028.r2.dev/Infuse-8.5.9-Infuse-Plus.ipa",
-      "trustScore": 4.4,
-      "trustBadge": "Experimental"
+      "trustScore": 5.5,
+      "trustBadge": "Community"
     },
     {
       "app": "iqface",
@@ -4184,8 +4184,8 @@
         "catalog lists a community source (altstore); the project and IPA publisher may differ"
       ],
       "downloadURL": "https://pub-dd800571175348b6a2745b3396360028.r2.dev/SoundCloud-8.84.0-NexaSC.ipa",
-      "trustScore": 4.9,
-      "trustBadge": "Experimental"
+      "trustScore": 6.0,
+      "trustBadge": "Community"
     },
     {
       "app": "ryukgram",
@@ -4261,7 +4261,7 @@
         "failed or unknown check: integrity mismatch"
       ],
       "downloadURL": "https://pub-dd800571175348b6a2745b3396360028.r2.dev/Instagram-453.0.0-Sparkle.ipa",
-      "trustScore": 2.4,
+      "trustScore": 3.5,
       "trustBadge": "Experimental"
     },
     {
@@ -4378,8 +4378,8 @@
         "catalog lists a community source (altstore); the project and IPA publisher may differ"
       ],
       "downloadURL": "https://pub-dd800571175348b6a2745b3396360028.r2.dev/Threads-453.0-ThreadSaver.ipa",
-      "trustScore": 4.4,
-      "trustBadge": "Experimental"
+      "trustScore": 5.5,
+      "trustBadge": "Community"
     },
     {
       "app": "turrit-mxgram",
@@ -4569,7 +4569,7 @@
         "catalog lists a community source (github-release); the project and IPA publisher may differ"
       ],
       "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/youmod-ipa2/YouMod_21.43.5_2.0.0.ipa",
-      "trustScore": 6.7,
+      "trustScore": 7.0,
       "trustBadge": "Community"
     },
     {
@@ -4606,7 +4606,7 @@
         "catalog lists a community source (github-release); the project and IPA publisher may differ"
       ],
       "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/youproextra-ipa2/YouProExtra_21.43.5_1.3.1.ipa",
-      "trustScore": 8.7,
+      "trustScore": 9.0,
       "trustBadge": "Trusted"
     },
     {

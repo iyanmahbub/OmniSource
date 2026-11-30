@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-23",
+  "generatedAt": "2026-11-30",
   "count": 111,
   "feed": {
     "name": "OmniSource",
@@ -147,10 +147,10 @@
       ],
       "appCount": 13,
       "verifiedApps": 0,
-      "healthScore": 58.8,
-      "score": 79.5,
+      "healthScore": 65.9,
+      "score": 87.9,
       "status": "Warning",
-      "level": "RELIABLE",
+      "level": "TRUSTED",
       "updateFrequencyDays": 8.1,
       "lastUpdate": "2026-10-27"
     },
@@ -1196,10 +1196,10 @@
       ],
       "appCount": 2,
       "verifiedApps": 2,
-      "healthScore": 56.0,
-      "score": 73.7,
-      "status": "Community Verified",
-      "level": "RELIABLE",
+      "healthScore": 79.0,
+      "score": 92.4,
+      "status": "Verified",
+      "level": "TRUSTED",
       "updateFrequencyDays": 11.0,
       "lastUpdate": "2026-10-22"
     },
@@ -1996,8 +1996,8 @@
       ],
       "appCount": 4,
       "verifiedApps": 0,
-      "healthScore": 78.5,
-      "score": 93.7,
+      "healthScore": 81.5,
+      "score": 96.2,
       "status": "Warning",
       "level": "TRUSTED",
       "updateFrequencyDays": 11.1,
@@ -2373,9 +2373,9 @@
       "appCount": 1,
       "verifiedApps": 1,
       "healthScore": 77.0,
-      "score": 71.4,
-      "status": "Community Verified",
-      "level": "RELIABLE",
+      "score": 68.9,
+      "status": "Maintained",
+      "level": "AVERAGE",
       "updateFrequencyDays": 240.6,
       "lastUpdate": "2026-03-14",
       "feedURL": "https://raynmahbub.github.io/OmniSource/feeds/provenance.json"
@@ -3074,7 +3074,7 @@
       "appCount": 1,
       "verifiedApps": 1,
       "healthScore": 79.0,
-      "score": 90.9,
+      "score": 88.4,
       "status": "Verified",
       "level": "TRUSTED",
       "updateFrequencyDays": 54.6,
@@ -3374,9 +3374,10 @@
   ],
   "statuses": {
     "Warning": 9,
-    "Verified": 42,
+    "Verified": 43,
     "Inactive": 22,
-    "Community Verified": 26,
-    "Deprecated": 12
+    "Community Verified": 24,
+    "Deprecated": 12,
+    "Maintained": 1
   }
 }

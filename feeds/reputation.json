@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-23",
+  "generatedAt": "2026-11-30",
   "count": 111,
   "levels": [
     "TRUSTED",
@@ -43,16 +43,16 @@
         "jsonValidity": 100.0,
         "uptime": 100.0,
         "updateFrequencyDays": 4.8,
-        "lastReleaseDaysAgo": 42,
+        "lastReleaseDaysAgo": 49,
         "brokenLinks": 0,
         "releasesPastYear": 12,
         "metadataCompleteness": 96,
-        "probes": 5
+        "probes": 0
       },
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 290.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 4.8,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -76,16 +76,16 @@
         "jsonValidity": 100.0,
         "uptime": 100.0,
         "updateFrequencyDays": 6.3,
-        "lastReleaseDaysAgo": 29,
+        "lastReleaseDaysAgo": 36,
         "brokenLinks": 0,
         "releasesPastYear": 11,
         "metadataCompleteness": 96,
-        "probes": 2
+        "probes": 0
       },
       "metrics": {
         "uptime": 100.0,
-        "probes": 2,
-        "averageLatencyMs": 295.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 6.3,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -109,16 +109,16 @@
         "jsonValidity": 100.0,
         "uptime": 100.0,
         "updateFrequencyDays": 5.3,
-        "lastReleaseDaysAgo": 67,
+        "lastReleaseDaysAgo": 74,
         "brokenLinks": 0,
         "releasesPastYear": 11,
         "metadataCompleteness": 96,
-        "probes": 5
+        "probes": 0
       },
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 248.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 5.3,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -142,16 +142,16 @@
         "jsonValidity": 100.0,
         "uptime": 100.0,
         "updateFrequencyDays": 20.4,
-        "lastReleaseDaysAgo": 42,
+        "lastReleaseDaysAgo": 49,
         "brokenLinks": 0,
         "releasesPastYear": 12,
         "metadataCompleteness": 96,
-        "probes": 5
+        "probes": 0
       },
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 280.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 20.4,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -175,16 +175,16 @@
         "jsonValidity": 100.0,
         "uptime": 100.0,
         "updateFrequencyDays": 28.8,
-        "lastReleaseDaysAgo": 53,
+        "lastReleaseDaysAgo": 60,
         "brokenLinks": 0,
         "releasesPastYear": 11,
         "metadataCompleteness": 96,
-        "probes": 5
+        "probes": 0
       },
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 306.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 28.8,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -208,16 +208,16 @@
         "jsonValidity": 100.0,
         "uptime": 100.0,
         "updateFrequencyDays": 15.3,
-        "lastReleaseDaysAgo": 168,
+        "lastReleaseDaysAgo": 175,
         "brokenLinks": 0,
         "releasesPastYear": 7,
         "metadataCompleteness": 96,
-        "probes": 5
+        "probes": 0
       },
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 283.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 15.3,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -241,16 +241,16 @@
         "jsonValidity": 100.0,
         "uptime": 100.0,
         "updateFrequencyDays": 13.6,
-        "lastReleaseDaysAgo": 34,
+        "lastReleaseDaysAgo": 41,
         "brokenLinks": 0,
         "releasesPastYear": 12,
         "metadataCompleteness": 96,
-        "probes": 6
+        "probes": 0
       },
       "metrics": {
         "uptime": 100.0,
-        "probes": 6,
-        "averageLatencyMs": 291.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 13.6,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -274,16 +274,16 @@
         "jsonValidity": 100.0,
         "uptime": 100.0,
         "updateFrequencyDays": 25.8,
-        "lastReleaseDaysAgo": 34,
+        "lastReleaseDaysAgo": 41,
         "brokenLinks": 0,
         "releasesPastYear": 12,
         "metadataCompleteness": 96,
-        "probes": 5
+        "probes": 0
       },
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 247.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 25.8,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -307,16 +307,16 @@
         "jsonValidity": 100.0,
         "uptime": 100.0,
         "updateFrequencyDays": 22.5,
-        "lastReleaseDaysAgo": 35,
+        "lastReleaseDaysAgo": 42,
         "brokenLinks": 0,
         "releasesPastYear": 12,
         "metadataCompleteness": 96,
-        "probes": 5
+        "probes": 0
       },
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 286.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 22.5,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -340,16 +340,16 @@
         "jsonValidity": 100.0,
         "uptime": 100.0,
         "updateFrequencyDays": 12.6,
-        "lastReleaseDaysAgo": 28,
+        "lastReleaseDaysAgo": 35,
         "brokenLinks": 0,
         "releasesPastYear": 12,
         "metadataCompleteness": 96,
-        "probes": 5
+        "probes": 0
       },
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 306.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 12.6,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -373,16 +373,16 @@
         "jsonValidity": 100.0,
         "uptime": 100.0,
         "updateFrequencyDays": 26.1,
-        "lastReleaseDaysAgo": 56,
+        "lastReleaseDaysAgo": 63,
         "brokenLinks": 0,
         "releasesPastYear": 12,
         "metadataCompleteness": 96,
-        "probes": 5
+        "probes": 0
       },
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 294.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 26.1,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -406,16 +406,16 @@
         "jsonValidity": 100.0,
         "uptime": 100.0,
         "updateFrequencyDays": 11.0,
-        "lastReleaseDaysAgo": 37,
+        "lastReleaseDaysAgo": 44,
         "brokenLinks": 0,
         "releasesPastYear": 12,
         "metadataCompleteness": 96,
-        "probes": 5
+        "probes": 0
       },
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 306.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 11.0,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -439,16 +439,16 @@
         "jsonValidity": 100.0,
         "uptime": 100.0,
         "updateFrequencyDays": 23.5,
-        "lastReleaseDaysAgo": 93,
+        "lastReleaseDaysAgo": 100,
         "brokenLinks": 0,
         "releasesPastYear": 12,
         "metadataCompleteness": 96,
-        "probes": 5
+        "probes": 0
       },
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 280.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 23.5,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -472,16 +472,16 @@
         "jsonValidity": 100.0,
         "uptime": 100.0,
         "updateFrequencyDays": 10.8,
-        "lastReleaseDaysAgo": 35,
+        "lastReleaseDaysAgo": 42,
         "brokenLinks": 0,
         "releasesPastYear": 12,
         "metadataCompleteness": 96,
-        "probes": 5
+        "probes": 0
       },
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 289.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 10.8,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -505,16 +505,16 @@
         "jsonValidity": 100.0,
         "uptime": 100.0,
         "updateFrequencyDays": 28.9,
-        "lastReleaseDaysAgo": 42,
+        "lastReleaseDaysAgo": 49,
         "brokenLinks": 0,
         "releasesPastYear": 10,
         "metadataCompleteness": 96,
-        "probes": 5
+        "probes": 0
       },
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 300.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 28.9,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -538,16 +538,16 @@
         "jsonValidity": 100.0,
         "uptime": 100.0,
         "updateFrequencyDays": 22.5,
-        "lastReleaseDaysAgo": 76,
+        "lastReleaseDaysAgo": 83,
         "brokenLinks": 0,
         "releasesPastYear": 12,
         "metadataCompleteness": 96,
-        "probes": 5
+        "probes": 0
       },
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 292.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 22.5,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -571,16 +571,16 @@
         "jsonValidity": 100.0,
         "uptime": 100.0,
         "updateFrequencyDays": 14.9,
-        "lastReleaseDaysAgo": 71,
+        "lastReleaseDaysAgo": 78,
         "brokenLinks": 0,
         "releasesPastYear": 12,
         "metadataCompleteness": 96,
-        "probes": 5
+        "probes": 0
       },
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 295.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 14.9,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -604,16 +604,16 @@
         "jsonValidity": 100.0,
         "uptime": 100.0,
         "updateFrequencyDays": 3.0,
-        "lastReleaseDaysAgo": 31,
+        "lastReleaseDaysAgo": 38,
         "brokenLinks": 0,
         "releasesPastYear": 5,
         "metadataCompleteness": 96,
-        "probes": 6
+        "probes": 0
       },
       "metrics": {
         "uptime": 100.0,
-        "probes": 6,
-        "averageLatencyMs": 289.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 3.0,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -637,20 +637,56 @@
         "jsonValidity": 100.0,
         "uptime": 100.0,
         "updateFrequencyDays": 6.1,
-        "lastReleaseDaysAgo": 28,
+        "lastReleaseDaysAgo": 35,
         "brokenLinks": 2,
         "releasesPastYear": 12,
         "metadataCompleteness": 96,
-        "probes": 5
+        "probes": 0
       },
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 301.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 6.1,
         "brokenReleases": 2,
         "currentlyReachable": "1/1",
         "legacyScore": 68.87
+      }
+    },
+    {
+      "id": "mrdrvt99/YouProEXTRA",
+      "source": "mrdrvt99/YouProEXTRA",
+      "publisher": "mrdrvt99/YouProEXTRA",
+      "homepage": "https://github.com/mrdrvt99/YouProEXTRA",
+      "sourceURL": "https://github.com/mrdrvt99/YouProEXTRA",
+      "apps": [
+        "ytlite",
+        "youpro",
+        "ytkp",
+        "youmod"
+      ],
+      "score": 96.2,
+      "level": "TRUSTED",
+      "status": "Warning",
+      "lastUpdate": "2026-10-27",
+      "signals": {
+        "jsonValidity": 100.0,
+        "uptime": 100.0,
+        "updateFrequencyDays": 11.1,
+        "lastReleaseDaysAgo": 34,
+        "brokenLinks": 1,
+        "releasesPastYear": 14,
+        "metadataCompleteness": 96,
+        "probes": 0
+      },
+      "metrics": {
+        "uptime": 100.0,
+        "probes": 0,
+        "averageLatencyMs": null,
+        "averageUpdateGapDays": 11.1,
+        "brokenReleases": 1,
+        "currentlyReachable": "4/4",
+        "legacyScore": 71.43
       }
     },
     {
@@ -670,16 +706,16 @@
         "jsonValidity": 100.0,
         "uptime": 100.0,
         "updateFrequencyDays": 17.1,
-        "lastReleaseDaysAgo": 27,
+        "lastReleaseDaysAgo": 34,
         "brokenLinks": 2,
         "releasesPastYear": 12,
         "metadataCompleteness": 96,
-        "probes": 2
+        "probes": 0
       },
       "metrics": {
         "uptime": 100.0,
-        "probes": 2,
-        "averageLatencyMs": 370.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 17.1,
         "brokenReleases": 2,
         "currentlyReachable": "1/1",
@@ -703,16 +739,16 @@
         "jsonValidity": 100.0,
         "uptime": 100.0,
         "updateFrequencyDays": 15.8,
-        "lastReleaseDaysAgo": 38,
+        "lastReleaseDaysAgo": 45,
         "brokenLinks": 0,
         "releasesPastYear": 5,
         "metadataCompleteness": 96,
-        "probes": 5
+        "probes": 0
       },
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 292.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 15.8,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -736,16 +772,16 @@
         "jsonValidity": 100.0,
         "uptime": 100.0,
         "updateFrequencyDays": 20.8,
-        "lastReleaseDaysAgo": 28,
+        "lastReleaseDaysAgo": 35,
         "brokenLinks": 0,
         "releasesPastYear": 5,
         "metadataCompleteness": 96,
-        "probes": 5
+        "probes": 0
       },
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 301.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 20.8,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -769,16 +805,16 @@
         "jsonValidity": 100.0,
         "uptime": 100.0,
         "updateFrequencyDays": 9.9,
-        "lastReleaseDaysAgo": 29,
+        "lastReleaseDaysAgo": 36,
         "brokenLinks": 2,
         "releasesPastYear": 12,
         "metadataCompleteness": 96,
-        "probes": 2
+        "probes": 0
       },
       "metrics": {
         "uptime": 100.0,
-        "probes": 2,
-        "averageLatencyMs": 348.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 9.9,
         "brokenReleases": 2,
         "currentlyReachable": "1/1",
@@ -802,16 +838,16 @@
         "jsonValidity": 100.0,
         "uptime": 100.0,
         "updateFrequencyDays": 2.6,
-        "lastReleaseDaysAgo": 27,
+        "lastReleaseDaysAgo": 34,
         "brokenLinks": 7,
         "releasesPastYear": 12,
         "metadataCompleteness": 96,
-        "probes": 5
+        "probes": 0
       },
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 261.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 2.6,
         "brokenReleases": 7,
         "currentlyReachable": "1/1",
@@ -835,16 +871,16 @@
         "jsonValidity": 100.0,
         "uptime": 100.0,
         "updateFrequencyDays": 5.2,
-        "lastReleaseDaysAgo": 28,
+        "lastReleaseDaysAgo": 35,
         "brokenLinks": 4,
         "releasesPastYear": 12,
         "metadataCompleteness": 96,
-        "probes": 5
+        "probes": 0
       },
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 280.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 5.2,
         "brokenReleases": 4,
         "currentlyReachable": "1/1",
@@ -868,56 +904,20 @@
         "jsonValidity": 100.0,
         "uptime": 100.0,
         "updateFrequencyDays": 14.4,
-        "lastReleaseDaysAgo": 28,
+        "lastReleaseDaysAgo": 35,
         "brokenLinks": 3,
         "releasesPastYear": 12,
         "metadataCompleteness": 96,
-        "probes": 2
+        "probes": 0
       },
       "metrics": {
         "uptime": 100.0,
-        "probes": 2,
-        "averageLatencyMs": 354.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 14.4,
         "brokenReleases": 3,
         "currentlyReachable": "1/1",
         "legacyScore": 64.98
-      }
-    },
-    {
-      "id": "mrdrvt99/YouProEXTRA",
-      "source": "mrdrvt99/YouProEXTRA",
-      "publisher": "mrdrvt99/YouProEXTRA",
-      "homepage": "https://github.com/mrdrvt99/YouProEXTRA",
-      "sourceURL": "https://github.com/mrdrvt99/YouProEXTRA",
-      "apps": [
-        "ytlite",
-        "youpro",
-        "ytkp",
-        "youmod"
-      ],
-      "score": 93.7,
-      "level": "TRUSTED",
-      "status": "Warning",
-      "lastUpdate": "2026-10-27",
-      "signals": {
-        "jsonValidity": 100.0,
-        "uptime": 90.0,
-        "updateFrequencyDays": 11.1,
-        "lastReleaseDaysAgo": 27,
-        "brokenLinks": 1,
-        "releasesPastYear": 14,
-        "metadataCompleteness": 96,
-        "probes": 20
-      },
-      "metrics": {
-        "uptime": 90.0,
-        "probes": 20,
-        "averageLatencyMs": 277.8,
-        "averageUpdateGapDays": 11.1,
-        "brokenReleases": 1,
-        "currentlyReachable": "4/4",
-        "legacyScore": 71.43
       }
     },
     {
@@ -937,16 +937,16 @@
         "jsonValidity": 100.0,
         "uptime": 100.0,
         "updateFrequencyDays": 17.0,
-        "lastReleaseDaysAgo": 30,
+        "lastReleaseDaysAgo": 37,
         "brokenLinks": 3,
         "releasesPastYear": 11,
         "metadataCompleteness": 96,
-        "probes": 2
+        "probes": 0
       },
       "metrics": {
         "uptime": 100.0,
-        "probes": 2,
-        "averageLatencyMs": 313.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 17.0,
         "brokenReleases": 3,
         "currentlyReachable": "1/1",
@@ -970,16 +970,16 @@
         "jsonValidity": 100.0,
         "uptime": 100.0,
         "updateFrequencyDays": 52.9,
-        "lastReleaseDaysAgo": 100,
+        "lastReleaseDaysAgo": 107,
         "brokenLinks": 0,
         "releasesPastYear": 6,
         "metadataCompleteness": 96,
-        "probes": 5
+        "probes": 0
       },
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 279.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 52.9,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -1003,16 +1003,16 @@
         "jsonValidity": 100.0,
         "uptime": 100.0,
         "updateFrequencyDays": 34.3,
-        "lastReleaseDaysAgo": 30,
+        "lastReleaseDaysAgo": 37,
         "brokenLinks": 0,
         "releasesPastYear": 7,
         "metadataCompleteness": 96,
-        "probes": 3
+        "probes": 0
       },
       "metrics": {
         "uptime": 100.0,
-        "probes": 3,
-        "averageLatencyMs": 292.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 34.3,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -1036,16 +1036,16 @@
         "jsonValidity": 100.0,
         "uptime": 100.0,
         "updateFrequencyDays": 52.5,
-        "lastReleaseDaysAgo": 164,
+        "lastReleaseDaysAgo": 171,
         "brokenLinks": 0,
         "releasesPastYear": 8,
         "metadataCompleteness": 96,
-        "probes": 5
+        "probes": 0
       },
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 298.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 52.5,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -1069,16 +1069,16 @@
         "jsonValidity": 100.0,
         "uptime": 100.0,
         "updateFrequencyDays": 48.3,
-        "lastReleaseDaysAgo": 56,
+        "lastReleaseDaysAgo": 63,
         "brokenLinks": 0,
         "releasesPastYear": 7,
         "metadataCompleteness": 96,
-        "probes": 6
+        "probes": 0
       },
       "metrics": {
         "uptime": 100.0,
-        "probes": 6,
-        "averageLatencyMs": 309.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 48.3,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -1102,16 +1102,16 @@
         "jsonValidity": 100.0,
         "uptime": 100.0,
         "updateFrequencyDays": 47.7,
-        "lastReleaseDaysAgo": 28,
+        "lastReleaseDaysAgo": 35,
         "brokenLinks": 0,
         "releasesPastYear": 8,
         "metadataCompleteness": 96,
-        "probes": 5
+        "probes": 0
       },
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 317.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 47.7,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -1135,16 +1135,16 @@
         "jsonValidity": 100.0,
         "uptime": 100.0,
         "updateFrequencyDays": 32.3,
-        "lastReleaseDaysAgo": 66,
+        "lastReleaseDaysAgo": 73,
         "brokenLinks": 0,
-        "releasesPastYear": 9,
+        "releasesPastYear": 8,
         "metadataCompleteness": 96,
-        "probes": 5
+        "probes": 0
       },
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 270.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 32.3,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -1168,16 +1168,16 @@
         "jsonValidity": 100.0,
         "uptime": 100.0,
         "updateFrequencyDays": 33.1,
-        "lastReleaseDaysAgo": 41,
+        "lastReleaseDaysAgo": 48,
         "brokenLinks": 0,
-        "releasesPastYear": 10,
+        "releasesPastYear": 9,
         "metadataCompleteness": 96,
-        "probes": 5
+        "probes": 0
       },
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 287.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 33.1,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -1201,16 +1201,16 @@
         "jsonValidity": 100.0,
         "uptime": 100.0,
         "updateFrequencyDays": 50.6,
-        "lastReleaseDaysAgo": 76,
+        "lastReleaseDaysAgo": 83,
         "brokenLinks": 0,
         "releasesPastYear": 7,
         "metadataCompleteness": 96,
-        "probes": 5
+        "probes": 0
       },
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 297.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 50.6,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -1234,16 +1234,16 @@
         "jsonValidity": 100.0,
         "uptime": 100.0,
         "updateFrequencyDays": 51.6,
-        "lastReleaseDaysAgo": 38,
+        "lastReleaseDaysAgo": 45,
         "brokenLinks": 0,
         "releasesPastYear": 7,
         "metadataCompleteness": 96,
-        "probes": 5
+        "probes": 0
       },
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 292.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 51.6,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -1267,20 +1267,54 @@
         "jsonValidity": 100.0,
         "uptime": 100.0,
         "updateFrequencyDays": 10.3,
-        "lastReleaseDaysAgo": 70,
+        "lastReleaseDaysAgo": 77,
         "brokenLinks": 0,
         "releasesPastYear": 4,
         "metadataCompleteness": 96,
-        "probes": 5
+        "probes": 0
       },
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 272.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 10.3,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
         "legacyScore": 74.54
+      }
+    },
+    {
+      "id": "https://repo.ikghd.me/repo.json",
+      "source": "iKarwan (repo.ikghd.me)",
+      "publisher": "iKarwan (repo.ikghd.me)",
+      "homepage": "https://repo.ikghd.me",
+      "sourceURL": "https://repo.ikghd.me",
+      "apps": [
+        "inkillerplus",
+        "ttkillerplus"
+      ],
+      "score": 92.4,
+      "level": "TRUSTED",
+      "status": "Verified",
+      "lastUpdate": "2026-10-22",
+      "signals": {
+        "jsonValidity": 100.0,
+        "uptime": 100.0,
+        "updateFrequencyDays": 11.0,
+        "lastReleaseDaysAgo": 39,
+        "brokenLinks": 0,
+        "releasesPastYear": 4,
+        "metadataCompleteness": 96,
+        "probes": 0
+      },
+      "metrics": {
+        "uptime": 100.0,
+        "probes": 0,
+        "averageLatencyMs": null,
+        "averageUpdateGapDays": 11.0,
+        "brokenReleases": 0,
+        "currentlyReachable": "2/2",
+        "legacyScore": 74.44
       }
     },
     {
@@ -1300,16 +1334,16 @@
         "jsonValidity": 100.0,
         "uptime": 100.0,
         "updateFrequencyDays": 23.8,
-        "lastReleaseDaysAgo": 249,
+        "lastReleaseDaysAgo": 256,
         "brokenLinks": 0,
         "releasesPastYear": 4,
         "metadataCompleteness": 96,
-        "probes": 5
+        "probes": 0
       },
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 299.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 23.8,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -1333,53 +1367,20 @@
         "jsonValidity": 100.0,
         "uptime": 100.0,
         "updateFrequencyDays": 7.0,
-        "lastReleaseDaysAgo": 69,
+        "lastReleaseDaysAgo": 76,
         "brokenLinks": 0,
         "releasesPastYear": 3,
         "metadataCompleteness": 96,
-        "probes": 5
+        "probes": 0
       },
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 288.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 7.0,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
         "legacyScore": 75.0
-      }
-    },
-    {
-      "id": "Torrekie/Battman",
-      "source": "Torrekie/Battman",
-      "publisher": "Torrekie/Battman",
-      "homepage": "https://github.com/Torrekie/Battman",
-      "sourceURL": "https://github.com/Torrekie/Battman",
-      "apps": [
-        "battman"
-      ],
-      "score": 90.9,
-      "level": "TRUSTED",
-      "status": "Verified",
-      "lastUpdate": "2026-10-14",
-      "signals": {
-        "jsonValidity": 100.0,
-        "uptime": 100.0,
-        "updateFrequencyDays": 54.6,
-        "lastReleaseDaysAgo": 40,
-        "brokenLinks": 0,
-        "releasesPastYear": 5,
-        "metadataCompleteness": 96,
-        "probes": 5
-      },
-      "metrics": {
-        "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 319.0,
-        "averageUpdateGapDays": 54.6,
-        "brokenReleases": 0,
-        "currentlyReachable": "1/1",
-        "legacyScore": 68.39
       }
     },
     {
@@ -1399,16 +1400,16 @@
         "jsonValidity": 100.0,
         "uptime": 100.0,
         "updateFrequencyDays": 57.2,
-        "lastReleaseDaysAgo": 62,
+        "lastReleaseDaysAgo": 69,
         "brokenLinks": 0,
         "releasesPastYear": 5,
         "metadataCompleteness": 96,
-        "probes": 3
+        "probes": 0
       },
       "metrics": {
         "uptime": 100.0,
-        "probes": 3,
-        "averageLatencyMs": 355.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 57.2,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -1432,16 +1433,16 @@
         "jsonValidity": 100.0,
         "uptime": 100.0,
         "updateFrequencyDays": 36.2,
-        "lastReleaseDaysAgo": 250,
+        "lastReleaseDaysAgo": 257,
         "brokenLinks": 0,
         "releasesPastYear": 5,
         "metadataCompleteness": 96,
-        "probes": 5
+        "probes": 0
       },
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 246.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 36.2,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -1465,16 +1466,16 @@
         "jsonValidity": 100.0,
         "uptime": 100.0,
         "updateFrequencyDays": 35.5,
-        "lastReleaseDaysAgo": 141,
+        "lastReleaseDaysAgo": 148,
         "brokenLinks": 0,
         "releasesPastYear": 5,
         "metadataCompleteness": 96,
-        "probes": 5
+        "probes": 0
       },
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 273.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 35.5,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -1498,20 +1499,53 @@
         "jsonValidity": 100.0,
         "uptime": 100.0,
         "updateFrequencyDays": 3.0,
-        "lastReleaseDaysAgo": 39,
+        "lastReleaseDaysAgo": 46,
         "brokenLinks": 0,
         "releasesPastYear": 2,
         "metadataCompleteness": 96,
-        "probes": 5
+        "probes": 0
       },
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 226.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 3.0,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
         "legacyScore": 74.44
+      }
+    },
+    {
+      "id": "Torrekie/Battman",
+      "source": "Torrekie/Battman",
+      "publisher": "Torrekie/Battman",
+      "homepage": "https://github.com/Torrekie/Battman",
+      "sourceURL": "https://github.com/Torrekie/Battman",
+      "apps": [
+        "battman"
+      ],
+      "score": 88.4,
+      "level": "TRUSTED",
+      "status": "Verified",
+      "lastUpdate": "2026-10-14",
+      "signals": {
+        "jsonValidity": 100.0,
+        "uptime": 100.0,
+        "updateFrequencyDays": 54.6,
+        "lastReleaseDaysAgo": 47,
+        "brokenLinks": 0,
+        "releasesPastYear": 4,
+        "metadataCompleteness": 96,
+        "probes": 0
+      },
+      "metrics": {
+        "uptime": 100.0,
+        "probes": 0,
+        "averageLatencyMs": null,
+        "averageUpdateGapDays": 54.6,
+        "brokenReleases": 0,
+        "currentlyReachable": "1/1",
+        "legacyScore": 68.39
       }
     },
     {
@@ -1531,16 +1565,16 @@
         "jsonValidity": 100.0,
         "uptime": 100.0,
         "updateFrequencyDays": 45.9,
-        "lastReleaseDaysAgo": 320,
+        "lastReleaseDaysAgo": 327,
         "brokenLinks": 0,
         "releasesPastYear": 4,
         "metadataCompleteness": 96,
-        "probes": 5
+        "probes": 0
       },
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 319.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 45.9,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -1564,911 +1598,20 @@
         "jsonValidity": 100.0,
         "uptime": 100.0,
         "updateFrequencyDays": 76.2,
-        "lastReleaseDaysAgo": 191,
+        "lastReleaseDaysAgo": 198,
         "brokenLinks": 0,
         "releasesPastYear": 4,
         "metadataCompleteness": 96,
-        "probes": 5
+        "probes": 0
       },
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 272.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 76.2,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
         "legacyScore": 65.38
-      }
-    },
-    {
-      "id": "rooootdev/lara",
-      "source": "rooootdev/lara",
-      "publisher": "rooootdev/lara",
-      "homepage": "https://github.com/rooootdev/lara",
-      "sourceURL": "https://github.com/rooootdev/lara",
-      "apps": [
-        "lara"
-      ],
-      "score": 87.4,
-      "level": "TRUSTED",
-      "status": "Verified",
-      "lastUpdate": "2026-05-22",
-      "signals": {
-        "jsonValidity": 100.0,
-        "uptime": 100.0,
-        "updateFrequencyDays": 21.0,
-        "lastReleaseDaysAgo": 185,
-        "brokenLinks": 0,
-        "releasesPastYear": 2,
-        "metadataCompleteness": 96,
-        "probes": 5
-      },
-      "metrics": {
-        "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 295.0,
-        "averageUpdateGapDays": 21.0,
-        "brokenReleases": 0,
-        "currentlyReachable": "1/1",
-        "legacyScore": 73.06
-      }
-    },
-    {
-      "id": "streamyfin/streamyfin",
-      "source": "streamyfin/streamyfin",
-      "publisher": "streamyfin/streamyfin",
-      "homepage": "https://github.com/streamyfin/streamyfin",
-      "sourceURL": "https://github.com/streamyfin/streamyfin",
-      "apps": [
-        "streamyfin"
-      ],
-      "score": 85.9,
-      "level": "TRUSTED",
-      "status": "Verified",
-      "lastUpdate": "2026-10-16",
-      "signals": {
-        "jsonValidity": 100.0,
-        "uptime": 100.0,
-        "updateFrequencyDays": 68.0,
-        "lastReleaseDaysAgo": 38,
-        "brokenLinks": 0,
-        "releasesPastYear": 3,
-        "metadataCompleteness": 96,
-        "probes": 5
-      },
-      "metrics": {
-        "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 318.0,
-        "averageUpdateGapDays": 68.0,
-        "brokenReleases": 0,
-        "currentlyReachable": "1/1",
-        "legacyScore": 66.53
-      }
-    },
-    {
-      "id": "Lessica/TrollFools",
-      "source": "Lessica/TrollFools",
-      "publisher": "Lessica/TrollFools",
-      "homepage": "https://github.com/Lessica/TrollFools",
-      "sourceURL": "https://github.com/Lessica/TrollFools",
-      "apps": [
-        "trollfools"
-      ],
-      "score": 85.9,
-      "level": "TRUSTED",
-      "status": "Verified",
-      "lastUpdate": "2026-10-11",
-      "signals": {
-        "jsonValidity": 100.0,
-        "uptime": 100.0,
-        "updateFrequencyDays": 53.5,
-        "lastReleaseDaysAgo": 43,
-        "brokenLinks": 0,
-        "releasesPastYear": 3,
-        "metadataCompleteness": 96,
-        "probes": 5
-      },
-      "metrics": {
-        "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 261.0,
-        "averageUpdateGapDays": 53.5,
-        "brokenReleases": 0,
-        "currentlyReachable": "1/1",
-        "legacyScore": 68.54
-      }
-    },
-    {
-      "id": "sourcelocation/AirTroller",
-      "source": "sourcelocation/AirTroller",
-      "publisher": "sourcelocation/AirTroller",
-      "homepage": "https://github.com/sourcelocation/AirTroller",
-      "sourceURL": "https://github.com/sourcelocation/AirTroller",
-      "apps": [
-        "airtroller"
-      ],
-      "score": 84.4,
-      "level": "RELIABLE",
-      "status": "Inactive",
-      "lastUpdate": "2022-11-26",
-      "signals": {
-        "jsonValidity": 100.0,
-        "uptime": 100.0,
-        "updateFrequencyDays": 1.0,
-        "lastReleaseDaysAgo": 1458,
-        "brokenLinks": 0,
-        "releasesPastYear": 0,
-        "metadataCompleteness": 96,
-        "probes": 5
-      },
-      "metrics": {
-        "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 309.0,
-        "averageUpdateGapDays": 1.0,
-        "brokenReleases": 0,
-        "currentlyReachable": "1/1",
-        "legacyScore": 74.17
-      }
-    },
-    {
-      "id": "SerotoninApp/Serotonin",
-      "source": "SerotoninApp/Serotonin",
-      "publisher": "SerotoninApp/Serotonin",
-      "homepage": "https://github.com/SerotoninApp/Serotonin",
-      "sourceURL": "https://github.com/SerotoninApp/Serotonin",
-      "apps": [
-        "serotonin"
-      ],
-      "score": 84.4,
-      "level": "RELIABLE",
-      "status": "Deprecated",
-      "lastUpdate": "2024-01-17",
-      "signals": {
-        "jsonValidity": 100.0,
-        "uptime": 100.0,
-        "updateFrequencyDays": 4.5,
-        "lastReleaseDaysAgo": 1041,
-        "brokenLinks": 0,
-        "releasesPastYear": 0,
-        "metadataCompleteness": 96,
-        "probes": 5
-      },
-      "metrics": {
-        "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 311.0,
-        "averageUpdateGapDays": 4.5,
-        "brokenReleases": 0,
-        "currentlyReachable": "1/1",
-        "legacyScore": 74.65
-      }
-    },
-    {
-      "id": "RajnishOne/qbitconnect",
-      "source": "RajnishOne/qbitconnect",
-      "publisher": "RajnishOne/qbitconnect",
-      "homepage": "https://github.com/RajnishOne/qbitconnect",
-      "sourceURL": "https://github.com/RajnishOne/qbitconnect",
-      "apps": [
-        "qbitconnect"
-      ],
-      "score": 84.4,
-      "level": "RELIABLE",
-      "status": "Inactive",
-      "lastUpdate": "2025-11-02",
-      "signals": {
-        "jsonValidity": 100.0,
-        "uptime": 100.0,
-        "updateFrequencyDays": 3.0,
-        "lastReleaseDaysAgo": 386,
-        "brokenLinks": 0,
-        "releasesPastYear": 0,
-        "metadataCompleteness": 96,
-        "probes": 5
-      },
-      "metrics": {
-        "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 318.0,
-        "averageUpdateGapDays": 3.0,
-        "brokenReleases": 0,
-        "currentlyReachable": "1/1",
-        "legacyScore": 74.44
-      }
-    },
-    {
-      "id": "ginsudev/WDBFontOverwrite",
-      "source": "ginsudev/WDBFontOverwrite",
-      "publisher": "ginsudev/WDBFontOverwrite",
-      "homepage": "https://github.com/ginsudev/WDBFontOverwrite",
-      "sourceURL": "https://github.com/ginsudev/WDBFontOverwrite",
-      "apps": [
-        "wdbfontoverwrite"
-      ],
-      "score": 84.4,
-      "level": "RELIABLE",
-      "status": "Deprecated",
-      "lastUpdate": "2023-02-09",
-      "signals": {
-        "jsonValidity": 100.0,
-        "uptime": 100.0,
-        "updateFrequencyDays": 4.1,
-        "lastReleaseDaysAgo": 1383,
-        "brokenLinks": 0,
-        "releasesPastYear": 0,
-        "metadataCompleteness": 96,
-        "probes": 5
-      },
-      "metrics": {
-        "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 292.0,
-        "averageUpdateGapDays": 4.1,
-        "brokenReleases": 0,
-        "currentlyReachable": "1/1",
-        "legacyScore": 74.6
-      }
-    },
-    {
-      "id": "DevelopCubeLab/EnableQUIC",
-      "source": "DevelopCubeLab/EnableQUIC",
-      "publisher": "DevelopCubeLab/EnableQUIC",
-      "homepage": "https://github.com/DevelopCubeLab/EnableQUIC",
-      "sourceURL": "https://github.com/DevelopCubeLab/EnableQUIC",
-      "apps": [
-        "enablequic"
-      ],
-      "score": 84.4,
-      "level": "RELIABLE",
-      "status": "Inactive",
-      "lastUpdate": "2025-02-21",
-      "signals": {
-        "jsonValidity": 100.0,
-        "uptime": 100.0,
-        "updateFrequencyDays": 3.0,
-        "lastReleaseDaysAgo": 640,
-        "brokenLinks": 0,
-        "releasesPastYear": 0,
-        "metadataCompleteness": 96,
-        "probes": 5
-      },
-      "metrics": {
-        "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 319.0,
-        "averageUpdateGapDays": 3.0,
-        "brokenReleases": 0,
-        "currentlyReachable": "1/1",
-        "legacyScore": 74.44
-      }
-    },
-    {
-      "id": "Avangelista/StatusMagic",
-      "source": "Avangelista/StatusMagic",
-      "publisher": "Avangelista/StatusMagic",
-      "homepage": "https://github.com/Avangelista/StatusMagic",
-      "sourceURL": "https://github.com/Avangelista/StatusMagic",
-      "apps": [
-        "statusmagic"
-      ],
-      "score": 84.4,
-      "level": "RELIABLE",
-      "status": "Deprecated",
-      "lastUpdate": "2023-02-08",
-      "signals": {
-        "jsonValidity": 100.0,
-        "uptime": 100.0,
-        "updateFrequencyDays": 2.0,
-        "lastReleaseDaysAgo": 1384,
-        "brokenLinks": 0,
-        "releasesPastYear": 0,
-        "metadataCompleteness": 96,
-        "probes": 5
-      },
-      "metrics": {
-        "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 341.0,
-        "averageUpdateGapDays": 2.0,
-        "brokenReleases": 0,
-        "currentlyReachable": "1/1",
-        "legacyScore": 74.31
-      }
-    },
-    {
-      "id": "Avangelista/CarTube",
-      "source": "Avangelista/CarTube",
-      "publisher": "Avangelista/CarTube",
-      "homepage": "https://github.com/Avangelista/CarTube",
-      "sourceURL": "https://github.com/Avangelista/CarTube",
-      "apps": [
-        "cartube"
-      ],
-      "score": 84.4,
-      "level": "RELIABLE",
-      "status": "Inactive",
-      "lastUpdate": "2023-01-23",
-      "signals": {
-        "jsonValidity": 100.0,
-        "uptime": 100.0,
-        "updateFrequencyDays": 6.5,
-        "lastReleaseDaysAgo": 1400,
-        "brokenLinks": 0,
-        "releasesPastYear": 0,
-        "metadataCompleteness": 96,
-        "probes": 5
-      },
-      "metrics": {
-        "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 296.0,
-        "averageUpdateGapDays": 6.5,
-        "brokenReleases": 0,
-        "currentlyReachable": "1/1",
-        "legacyScore": 74.93
-      }
-    },
-    {
-      "id": "XITRIX/iTorrent",
-      "source": "XITRIX/iTorrent",
-      "publisher": "XITRIX/iTorrent",
-      "homepage": "https://github.com/XITRIX/iTorrent",
-      "sourceURL": "https://github.com/XITRIX/iTorrent",
-      "apps": [
-        "itorrent"
-      ],
-      "score": 83.4,
-      "level": "RELIABLE",
-      "status": "Community Verified",
-      "lastUpdate": "2026-07-19",
-      "signals": {
-        "jsonValidity": 100.0,
-        "uptime": 100.0,
-        "updateFrequencyDays": 66.9,
-        "lastReleaseDaysAgo": 127,
-        "brokenLinks": 0,
-        "releasesPastYear": 2,
-        "metadataCompleteness": 96,
-        "probes": 5
-      },
-      "metrics": {
-        "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 269.0,
-        "averageUpdateGapDays": 66.9,
-        "brokenReleases": 0,
-        "currentlyReachable": "1/1",
-        "legacyScore": 66.68
-      }
-    },
-    {
-      "id": "team-spotube/spotube",
-      "source": "team-spotube/spotube",
-      "publisher": "team-spotube/spotube",
-      "homepage": "https://github.com/team-spotube/spotube",
-      "sourceURL": "https://github.com/team-spotube/spotube",
-      "apps": [
-        "spotube"
-      ],
-      "score": 83.4,
-      "level": "RELIABLE",
-      "status": "Community Verified",
-      "lastUpdate": "2026-06-05",
-      "signals": {
-        "jsonValidity": 100.0,
-        "uptime": 100.0,
-        "updateFrequencyDays": 60.3,
-        "lastReleaseDaysAgo": 171,
-        "brokenLinks": 0,
-        "releasesPastYear": 2,
-        "metadataCompleteness": 96,
-        "probes": 5
-      },
-      "metrics": {
-        "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 264.0,
-        "averageUpdateGapDays": 60.3,
-        "brokenReleases": 0,
-        "currentlyReachable": "1/1",
-        "legacyScore": 67.6
-      }
-    },
-    {
-      "id": "ra1ncord/RainTweak",
-      "source": "raincord/RainTweak (Codeberg)",
-      "publisher": "raincord/RainTweak (Codeberg)",
-      "homepage": "https://github.com/ra1ncord/RainTweak",
-      "sourceURL": "https://github.com/ra1ncord/RainTweak",
-      "apps": [
-        "raintweak"
-      ],
-      "score": 83.4,
-      "level": "RELIABLE",
-      "status": "Community Verified",
-      "lastUpdate": "2026-09-17",
-      "signals": {
-        "jsonValidity": 100.0,
-        "uptime": 100.0,
-        "updateFrequencyDays": 90.0,
-        "lastReleaseDaysAgo": 67,
-        "brokenLinks": 0,
-        "releasesPastYear": 2,
-        "metadataCompleteness": 96,
-        "probes": 5
-      },
-      "metrics": {
-        "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 299.0,
-        "averageUpdateGapDays": 90.0,
-        "brokenReleases": 0,
-        "currentlyReachable": "1/1",
-        "legacyScore": 63.47
-      }
-    },
-    {
-      "id": "Nyasami/Ksign",
-      "source": "Nyasami/Ksign",
-      "publisher": "Nyasami/Ksign",
-      "homepage": "https://github.com/Nyasami/Ksign",
-      "sourceURL": "https://github.com/Nyasami/Ksign",
-      "apps": [
-        "ksign"
-      ],
-      "score": 83.4,
-      "level": "RELIABLE",
-      "status": "Community Verified",
-      "lastUpdate": "2026-05-24",
-      "signals": {
-        "jsonValidity": 100.0,
-        "uptime": 100.0,
-        "updateFrequencyDays": 40.3,
-        "lastReleaseDaysAgo": 183,
-        "brokenLinks": 0,
-        "releasesPastYear": 2,
-        "metadataCompleteness": 96,
-        "probes": 5
-      },
-      "metrics": {
-        "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 252.0,
-        "averageUpdateGapDays": 40.3,
-        "brokenReleases": 0,
-        "currentlyReachable": "1/1",
-        "legacyScore": 70.37
-      }
-    },
-    {
-      "id": "cranci1/Sora",
-      "source": "cranci1/Sora",
-      "publisher": "cranci1/Sora",
-      "homepage": "https://github.com/cranci1/Sora",
-      "sourceURL": "https://github.com/cranci1/Sora",
-      "apps": [
-        "sora"
-      ],
-      "score": 83.4,
-      "level": "RELIABLE",
-      "status": "Community Verified",
-      "lastUpdate": "2026-08-20",
-      "signals": {
-        "jsonValidity": 100.0,
-        "uptime": 100.0,
-        "updateFrequencyDays": 74.5,
-        "lastReleaseDaysAgo": 95,
-        "brokenLinks": 0,
-        "releasesPastYear": 2,
-        "metadataCompleteness": 96,
-        "probes": 5
-      },
-      "metrics": {
-        "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 287.0,
-        "averageUpdateGapDays": 74.5,
-        "brokenReleases": 0,
-        "currentlyReachable": "1/1",
-        "legacyScore": 65.62
-      }
-    },
-    {
-      "id": "Bartuzen/qBitController",
-      "source": "Bartuzen/qBitController",
-      "publisher": "Bartuzen/qBitController",
-      "homepage": "https://github.com/Bartuzen/qBitController",
-      "sourceURL": "https://github.com/Bartuzen/qBitController",
-      "apps": [
-        "qbitcontroller"
-      ],
-      "score": 83.4,
-      "level": "RELIABLE",
-      "status": "Community Verified",
-      "lastUpdate": "2026-07-28",
-      "signals": {
-        "jsonValidity": 100.0,
-        "uptime": 100.0,
-        "updateFrequencyDays": 55.1,
-        "lastReleaseDaysAgo": 118,
-        "brokenLinks": 0,
-        "releasesPastYear": 2,
-        "metadataCompleteness": 96,
-        "probes": 5
-      },
-      "metrics": {
-        "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 325.0,
-        "averageUpdateGapDays": 55.1,
-        "brokenReleases": 0,
-        "currentlyReachable": "1/1",
-        "legacyScore": 68.31
-      }
-    },
-    {
-      "id": "s8ngyu/Mugunghwa",
-      "source": "s8ngyu/Mugunghwa",
-      "publisher": "s8ngyu/Mugunghwa",
-      "homepage": "https://github.com/s8ngyu/Mugunghwa",
-      "sourceURL": "https://github.com/s8ngyu/Mugunghwa",
-      "apps": [
-        "mugunghwa"
-      ],
-      "score": 82.4,
-      "level": "RELIABLE",
-      "status": "Deprecated",
-      "lastUpdate": "2022-11-10",
-      "signals": {
-        "jsonValidity": 100.0,
-        "uptime": 100.0,
-        "updateFrequencyDays": 13.2,
-        "lastReleaseDaysAgo": 1474,
-        "brokenLinks": 0,
-        "releasesPastYear": 0,
-        "metadataCompleteness": 96,
-        "probes": 5
-      },
-      "metrics": {
-        "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 302.0,
-        "averageUpdateGapDays": 13.2,
-        "brokenReleases": 0,
-        "currentlyReachable": "1/1",
-        "legacyScore": 74.13
-      }
-    },
-    {
-      "id": "pwn20wndstuff/Undecimus",
-      "source": "pwn20wndstuff/Undecimus",
-      "publisher": "pwn20wndstuff/Undecimus",
-      "homepage": "https://github.com/pwn20wndstuff/Undecimus",
-      "sourceURL": "https://github.com/pwn20wndstuff/Undecimus",
-      "apps": [
-        "unc0ver"
-      ],
-      "score": 82.4,
-      "level": "RELIABLE",
-      "status": "Deprecated",
-      "lastUpdate": "2020-06-09",
-      "signals": {
-        "jsonValidity": 100.0,
-        "uptime": 100.0,
-        "updateFrequencyDays": 8.5,
-        "lastReleaseDaysAgo": 2358,
-        "brokenLinks": 0,
-        "releasesPastYear": 0,
-        "metadataCompleteness": 96,
-        "probes": 5
-      },
-      "metrics": {
-        "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 281.0,
-        "averageUpdateGapDays": 8.5,
-        "brokenReleases": 0,
-        "currentlyReachable": "1/1",
-        "legacyScore": 74.79
-      }
-    },
-    {
-      "id": "matteozappia/DynamicCow",
-      "source": "matteozappia/DynamicCow",
-      "publisher": "matteozappia/DynamicCow",
-      "homepage": "https://github.com/matteozappia/DynamicCow",
-      "sourceURL": "https://github.com/matteozappia/DynamicCow",
-      "apps": [
-        "dynamiccow"
-      ],
-      "score": 82.4,
-      "level": "RELIABLE",
-      "status": "Deprecated",
-      "lastUpdate": "2023-02-02",
-      "signals": {
-        "jsonValidity": 100.0,
-        "uptime": 100.0,
-        "updateFrequencyDays": 25.0,
-        "lastReleaseDaysAgo": 1390,
-        "brokenLinks": 0,
-        "releasesPastYear": 0,
-        "metadataCompleteness": 96,
-        "probes": 5
-      },
-      "metrics": {
-        "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 287.0,
-        "averageUpdateGapDays": 25.0,
-        "brokenReleases": 0,
-        "currentlyReachable": "1/1",
-        "legacyScore": 72.5
-      }
-    },
-    {
-      "id": "leminlimez/Pocket-Poster",
-      "source": "leminlimez/Pocket-Poster",
-      "publisher": "leminlimez/Pocket-Poster",
-      "homepage": "https://github.com/leminlimez/Pocket-Poster",
-      "sourceURL": "https://github.com/leminlimez/Pocket-Poster",
-      "apps": [
-        "pocketposter"
-      ],
-      "score": 82.4,
-      "level": "RELIABLE",
-      "status": "Inactive",
-      "lastUpdate": "2025-08-29",
-      "signals": {
-        "jsonValidity": 100.0,
-        "uptime": 100.0,
-        "updateFrequencyDays": 20.5,
-        "lastReleaseDaysAgo": 451,
-        "brokenLinks": 0,
-        "releasesPastYear": 0,
-        "metadataCompleteness": 96,
-        "probes": 5
-      },
-      "metrics": {
-        "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 280.0,
-        "averageUpdateGapDays": 20.5,
-        "brokenReleases": 0,
-        "currentlyReachable": "1/1",
-        "legacyScore": 73.12
-      }
-    },
-    {
-      "id": "leminlimez/Helium",
-      "source": "leminlimez/Helium",
-      "publisher": "leminlimez/Helium",
-      "homepage": "https://github.com/leminlimez/Helium",
-      "sourceURL": "https://github.com/leminlimez/Helium",
-      "apps": [
-        "helium"
-      ],
-      "score": 82.4,
-      "level": "RELIABLE",
-      "status": "Deprecated",
-      "lastUpdate": "2024-02-13",
-      "signals": {
-        "jsonValidity": 100.0,
-        "uptime": 100.0,
-        "updateFrequencyDays": 19.8,
-        "lastReleaseDaysAgo": 1014,
-        "brokenLinks": 0,
-        "releasesPastYear": 0,
-        "metadataCompleteness": 96,
-        "probes": 5
-      },
-      "metrics": {
-        "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 335.0,
-        "averageUpdateGapDays": 19.8,
-        "brokenReleases": 0,
-        "currentlyReachable": "1/1",
-        "legacyScore": 73.22
-      }
-    },
-    {
-      "id": "leminlimez/Cowabunga",
-      "source": "leminlimez/Cowabunga",
-      "publisher": "leminlimez/Cowabunga",
-      "homepage": "https://github.com/leminlimez/Cowabunga",
-      "sourceURL": "https://github.com/leminlimez/Cowabunga",
-      "apps": [
-        "cowabunga"
-      ],
-      "score": 82.4,
-      "level": "RELIABLE",
-      "status": "Deprecated",
-      "lastUpdate": "2023-05-29",
-      "signals": {
-        "jsonValidity": 100.0,
-        "uptime": 100.0,
-        "updateFrequencyDays": 8.4,
-        "lastReleaseDaysAgo": 1274,
-        "brokenLinks": 0,
-        "releasesPastYear": 0,
-        "metadataCompleteness": 96,
-        "probes": 5
-      },
-      "metrics": {
-        "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 294.0,
-        "averageUpdateGapDays": 8.4,
-        "brokenReleases": 0,
-        "currentlyReachable": "1/1",
-        "legacyScore": 74.81
-      }
-    },
-    {
-      "id": "DevelopCubeLab/BatteryInfo",
-      "source": "DevelopCubeLab/BatteryInfo",
-      "publisher": "DevelopCubeLab/BatteryInfo",
-      "homepage": "https://github.com/DevelopCubeLab/BatteryInfo",
-      "sourceURL": "https://github.com/DevelopCubeLab/BatteryInfo",
-      "apps": [
-        "batteryinfo"
-      ],
-      "score": 82.4,
-      "level": "RELIABLE",
-      "status": "Inactive",
-      "lastUpdate": "2025-07-09",
-      "signals": {
-        "jsonValidity": 100.0,
-        "uptime": 100.0,
-        "updateFrequencyDays": 27.0,
-        "lastReleaseDaysAgo": 502,
-        "brokenLinks": 0,
-        "releasesPastYear": 0,
-        "metadataCompleteness": 96,
-        "probes": 5
-      },
-      "metrics": {
-        "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 326.0,
-        "averageUpdateGapDays": 27.0,
-        "brokenReleases": 0,
-        "currentlyReachable": "1/1",
-        "legacyScore": 72.22
-      }
-    },
-    {
-      "id": "utmapp/UTM",
-      "source": "utmapp/UTM",
-      "publisher": "utmapp/UTM",
-      "homepage": "https://github.com/utmapp/UTM",
-      "sourceURL": "https://github.com/utmapp/UTM",
-      "apps": [
-        "utm"
-      ],
-      "score": 80.9,
-      "level": "RELIABLE",
-      "status": "Community Verified",
-      "lastUpdate": "2026-10-17",
-      "signals": {
-        "jsonValidity": 100.0,
-        "uptime": 100.0,
-        "updateFrequencyDays": 91.1,
-        "lastReleaseDaysAgo": 37,
-        "brokenLinks": 0,
-        "releasesPastYear": 3,
-        "metadataCompleteness": 96,
-        "probes": 5
-      },
-      "metrics": {
-        "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 262.0,
-        "averageUpdateGapDays": 91.1,
-        "brokenReleases": 0,
-        "currentlyReachable": "1/1",
-        "legacyScore": 63.32
-      }
-    },
-    {
-      "id": "SideStore/SideStore",
-      "source": "SideStore/SideStore",
-      "publisher": "SideStore/SideStore",
-      "homepage": "https://github.com/SideStore/SideStore",
-      "sourceURL": "https://github.com/SideStore/SideStore",
-      "apps": [
-        "sidestore"
-      ],
-      "score": 80.9,
-      "level": "RELIABLE",
-      "status": "Community Verified",
-      "lastUpdate": "2026-09-15",
-      "signals": {
-        "jsonValidity": 100.0,
-        "uptime": 100.0,
-        "updateFrequencyDays": 93.0,
-        "lastReleaseDaysAgo": 69,
-        "brokenLinks": 0,
-        "releasesPastYear": 3,
-        "metadataCompleteness": 96,
-        "probes": 5
-      },
-      "metrics": {
-        "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 226.0,
-        "averageUpdateGapDays": 93.0,
-        "brokenReleases": 0,
-        "currentlyReachable": "1/1",
-        "legacyScore": 63.06
-      }
-    },
-    {
-      "id": "LiveContainer/LiveContainer",
-      "source": "LiveContainer/LiveContainer",
-      "publisher": "LiveContainer/LiveContainer",
-      "homepage": "https://github.com/LiveContainer/LiveContainer",
-      "sourceURL": "https://github.com/LiveContainer/LiveContainer",
-      "apps": [
-        "livecontainer"
-      ],
-      "score": 80.9,
-      "level": "RELIABLE",
-      "status": "Community Verified",
-      "lastUpdate": "2026-07-17",
-      "signals": {
-        "jsonValidity": 100.0,
-        "uptime": 100.0,
-        "updateFrequencyDays": 137.0,
-        "lastReleaseDaysAgo": 129,
-        "brokenLinks": 0,
-        "releasesPastYear": 3,
-        "metadataCompleteness": 96,
-        "probes": 5
-      },
-      "metrics": {
-        "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 223.0,
-        "averageUpdateGapDays": 137.0,
-        "brokenReleases": 0,
-        "currentlyReachable": "1/1",
-        "legacyScore": 56.94
-      }
-    },
-    {
-      "id": "chatsen/chatsen",
-      "source": "chatsen/chatsen",
-      "publisher": "chatsen/chatsen",
-      "homepage": "https://github.com/chatsen/chatsen",
-      "sourceURL": "https://github.com/chatsen/chatsen",
-      "apps": [
-        "chatsen"
-      ],
-      "score": 80.9,
-      "level": "RELIABLE",
-      "status": "Community Verified",
-      "lastUpdate": "2026-08-12",
-      "signals": {
-        "jsonValidity": 100.0,
-        "uptime": 100.0,
-        "updateFrequencyDays": 129.4,
-        "lastReleaseDaysAgo": 103,
-        "brokenLinks": 0,
-        "releasesPastYear": 3,
-        "metadataCompleteness": 96,
-        "probes": 5
-      },
-      "metrics": {
-        "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 345.0,
-        "averageUpdateGapDays": 129.4,
-        "brokenReleases": 0,
-        "currentlyReachable": "1/1",
-        "legacyScore": 58.01
       }
     },
     {
@@ -2492,28 +1635,919 @@
         "ime",
         "turrit-mxgram"
       ],
-      "score": 79.5,
-      "level": "RELIABLE",
+      "score": 87.9,
+      "level": "TRUSTED",
       "status": "Warning",
       "lastUpdate": "2026-10-27",
       "signals": {
         "jsonValidity": 100.0,
-        "uptime": 43.24,
+        "uptime": 76.92,
         "updateFrequencyDays": 8.1,
-        "lastReleaseDaysAgo": 27,
+        "lastReleaseDaysAgo": 34,
         "brokenLinks": 3,
         "releasesPastYear": 35,
         "metadataCompleteness": 96,
-        "probes": 37
+        "probes": 0
       },
       "metrics": {
-        "uptime": 43.24,
-        "probes": 37,
-        "averageLatencyMs": 111.2,
+        "uptime": 76.92,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 8.1,
         "brokenReleases": 0,
         "currentlyReachable": "10/13",
-        "legacyScore": 56.47
+        "legacyScore": 63.31
+      }
+    },
+    {
+      "id": "rooootdev/lara",
+      "source": "rooootdev/lara",
+      "publisher": "rooootdev/lara",
+      "homepage": "https://github.com/rooootdev/lara",
+      "sourceURL": "https://github.com/rooootdev/lara",
+      "apps": [
+        "lara"
+      ],
+      "score": 87.4,
+      "level": "TRUSTED",
+      "status": "Verified",
+      "lastUpdate": "2026-05-22",
+      "signals": {
+        "jsonValidity": 100.0,
+        "uptime": 100.0,
+        "updateFrequencyDays": 21.0,
+        "lastReleaseDaysAgo": 192,
+        "brokenLinks": 0,
+        "releasesPastYear": 2,
+        "metadataCompleteness": 96,
+        "probes": 0
+      },
+      "metrics": {
+        "uptime": 100.0,
+        "probes": 0,
+        "averageLatencyMs": null,
+        "averageUpdateGapDays": 21.0,
+        "brokenReleases": 0,
+        "currentlyReachable": "1/1",
+        "legacyScore": 73.06
+      }
+    },
+    {
+      "id": "streamyfin/streamyfin",
+      "source": "streamyfin/streamyfin",
+      "publisher": "streamyfin/streamyfin",
+      "homepage": "https://github.com/streamyfin/streamyfin",
+      "sourceURL": "https://github.com/streamyfin/streamyfin",
+      "apps": [
+        "streamyfin"
+      ],
+      "score": 85.9,
+      "level": "TRUSTED",
+      "status": "Verified",
+      "lastUpdate": "2026-10-16",
+      "signals": {
+        "jsonValidity": 100.0,
+        "uptime": 100.0,
+        "updateFrequencyDays": 68.0,
+        "lastReleaseDaysAgo": 45,
+        "brokenLinks": 0,
+        "releasesPastYear": 3,
+        "metadataCompleteness": 96,
+        "probes": 0
+      },
+      "metrics": {
+        "uptime": 100.0,
+        "probes": 0,
+        "averageLatencyMs": null,
+        "averageUpdateGapDays": 68.0,
+        "brokenReleases": 0,
+        "currentlyReachable": "1/1",
+        "legacyScore": 66.53
+      }
+    },
+    {
+      "id": "Lessica/TrollFools",
+      "source": "Lessica/TrollFools",
+      "publisher": "Lessica/TrollFools",
+      "homepage": "https://github.com/Lessica/TrollFools",
+      "sourceURL": "https://github.com/Lessica/TrollFools",
+      "apps": [
+        "trollfools"
+      ],
+      "score": 85.9,
+      "level": "TRUSTED",
+      "status": "Verified",
+      "lastUpdate": "2026-10-11",
+      "signals": {
+        "jsonValidity": 100.0,
+        "uptime": 100.0,
+        "updateFrequencyDays": 53.5,
+        "lastReleaseDaysAgo": 50,
+        "brokenLinks": 0,
+        "releasesPastYear": 3,
+        "metadataCompleteness": 96,
+        "probes": 0
+      },
+      "metrics": {
+        "uptime": 100.0,
+        "probes": 0,
+        "averageLatencyMs": null,
+        "averageUpdateGapDays": 53.5,
+        "brokenReleases": 0,
+        "currentlyReachable": "1/1",
+        "legacyScore": 68.54
+      }
+    },
+    {
+      "id": "sourcelocation/AirTroller",
+      "source": "sourcelocation/AirTroller",
+      "publisher": "sourcelocation/AirTroller",
+      "homepage": "https://github.com/sourcelocation/AirTroller",
+      "sourceURL": "https://github.com/sourcelocation/AirTroller",
+      "apps": [
+        "airtroller"
+      ],
+      "score": 84.4,
+      "level": "RELIABLE",
+      "status": "Inactive",
+      "lastUpdate": "2022-11-26",
+      "signals": {
+        "jsonValidity": 100.0,
+        "uptime": 100.0,
+        "updateFrequencyDays": 1.0,
+        "lastReleaseDaysAgo": 1465,
+        "brokenLinks": 0,
+        "releasesPastYear": 0,
+        "metadataCompleteness": 96,
+        "probes": 0
+      },
+      "metrics": {
+        "uptime": 100.0,
+        "probes": 0,
+        "averageLatencyMs": null,
+        "averageUpdateGapDays": 1.0,
+        "brokenReleases": 0,
+        "currentlyReachable": "1/1",
+        "legacyScore": 74.17
+      }
+    },
+    {
+      "id": "SerotoninApp/Serotonin",
+      "source": "SerotoninApp/Serotonin",
+      "publisher": "SerotoninApp/Serotonin",
+      "homepage": "https://github.com/SerotoninApp/Serotonin",
+      "sourceURL": "https://github.com/SerotoninApp/Serotonin",
+      "apps": [
+        "serotonin"
+      ],
+      "score": 84.4,
+      "level": "RELIABLE",
+      "status": "Deprecated",
+      "lastUpdate": "2024-01-17",
+      "signals": {
+        "jsonValidity": 100.0,
+        "uptime": 100.0,
+        "updateFrequencyDays": 4.5,
+        "lastReleaseDaysAgo": 1048,
+        "brokenLinks": 0,
+        "releasesPastYear": 0,
+        "metadataCompleteness": 96,
+        "probes": 0
+      },
+      "metrics": {
+        "uptime": 100.0,
+        "probes": 0,
+        "averageLatencyMs": null,
+        "averageUpdateGapDays": 4.5,
+        "brokenReleases": 0,
+        "currentlyReachable": "1/1",
+        "legacyScore": 74.65
+      }
+    },
+    {
+      "id": "RajnishOne/qbitconnect",
+      "source": "RajnishOne/qbitconnect",
+      "publisher": "RajnishOne/qbitconnect",
+      "homepage": "https://github.com/RajnishOne/qbitconnect",
+      "sourceURL": "https://github.com/RajnishOne/qbitconnect",
+      "apps": [
+        "qbitconnect"
+      ],
+      "score": 84.4,
+      "level": "RELIABLE",
+      "status": "Inactive",
+      "lastUpdate": "2025-11-02",
+      "signals": {
+        "jsonValidity": 100.0,
+        "uptime": 100.0,
+        "updateFrequencyDays": 3.0,
+        "lastReleaseDaysAgo": 393,
+        "brokenLinks": 0,
+        "releasesPastYear": 0,
+        "metadataCompleteness": 96,
+        "probes": 0
+      },
+      "metrics": {
+        "uptime": 100.0,
+        "probes": 0,
+        "averageLatencyMs": null,
+        "averageUpdateGapDays": 3.0,
+        "brokenReleases": 0,
+        "currentlyReachable": "1/1",
+        "legacyScore": 74.44
+      }
+    },
+    {
+      "id": "ginsudev/WDBFontOverwrite",
+      "source": "ginsudev/WDBFontOverwrite",
+      "publisher": "ginsudev/WDBFontOverwrite",
+      "homepage": "https://github.com/ginsudev/WDBFontOverwrite",
+      "sourceURL": "https://github.com/ginsudev/WDBFontOverwrite",
+      "apps": [
+        "wdbfontoverwrite"
+      ],
+      "score": 84.4,
+      "level": "RELIABLE",
+      "status": "Deprecated",
+      "lastUpdate": "2023-02-09",
+      "signals": {
+        "jsonValidity": 100.0,
+        "uptime": 100.0,
+        "updateFrequencyDays": 4.1,
+        "lastReleaseDaysAgo": 1390,
+        "brokenLinks": 0,
+        "releasesPastYear": 0,
+        "metadataCompleteness": 96,
+        "probes": 0
+      },
+      "metrics": {
+        "uptime": 100.0,
+        "probes": 0,
+        "averageLatencyMs": null,
+        "averageUpdateGapDays": 4.1,
+        "brokenReleases": 0,
+        "currentlyReachable": "1/1",
+        "legacyScore": 74.6
+      }
+    },
+    {
+      "id": "DevelopCubeLab/EnableQUIC",
+      "source": "DevelopCubeLab/EnableQUIC",
+      "publisher": "DevelopCubeLab/EnableQUIC",
+      "homepage": "https://github.com/DevelopCubeLab/EnableQUIC",
+      "sourceURL": "https://github.com/DevelopCubeLab/EnableQUIC",
+      "apps": [
+        "enablequic"
+      ],
+      "score": 84.4,
+      "level": "RELIABLE",
+      "status": "Inactive",
+      "lastUpdate": "2025-02-21",
+      "signals": {
+        "jsonValidity": 100.0,
+        "uptime": 100.0,
+        "updateFrequencyDays": 3.0,
+        "lastReleaseDaysAgo": 647,
+        "brokenLinks": 0,
+        "releasesPastYear": 0,
+        "metadataCompleteness": 96,
+        "probes": 0
+      },
+      "metrics": {
+        "uptime": 100.0,
+        "probes": 0,
+        "averageLatencyMs": null,
+        "averageUpdateGapDays": 3.0,
+        "brokenReleases": 0,
+        "currentlyReachable": "1/1",
+        "legacyScore": 74.44
+      }
+    },
+    {
+      "id": "Avangelista/StatusMagic",
+      "source": "Avangelista/StatusMagic",
+      "publisher": "Avangelista/StatusMagic",
+      "homepage": "https://github.com/Avangelista/StatusMagic",
+      "sourceURL": "https://github.com/Avangelista/StatusMagic",
+      "apps": [
+        "statusmagic"
+      ],
+      "score": 84.4,
+      "level": "RELIABLE",
+      "status": "Deprecated",
+      "lastUpdate": "2023-02-08",
+      "signals": {
+        "jsonValidity": 100.0,
+        "uptime": 100.0,
+        "updateFrequencyDays": 2.0,
+        "lastReleaseDaysAgo": 1391,
+        "brokenLinks": 0,
+        "releasesPastYear": 0,
+        "metadataCompleteness": 96,
+        "probes": 0
+      },
+      "metrics": {
+        "uptime": 100.0,
+        "probes": 0,
+        "averageLatencyMs": null,
+        "averageUpdateGapDays": 2.0,
+        "brokenReleases": 0,
+        "currentlyReachable": "1/1",
+        "legacyScore": 74.31
+      }
+    },
+    {
+      "id": "Avangelista/CarTube",
+      "source": "Avangelista/CarTube",
+      "publisher": "Avangelista/CarTube",
+      "homepage": "https://github.com/Avangelista/CarTube",
+      "sourceURL": "https://github.com/Avangelista/CarTube",
+      "apps": [
+        "cartube"
+      ],
+      "score": 84.4,
+      "level": "RELIABLE",
+      "status": "Inactive",
+      "lastUpdate": "2023-01-23",
+      "signals": {
+        "jsonValidity": 100.0,
+        "uptime": 100.0,
+        "updateFrequencyDays": 6.5,
+        "lastReleaseDaysAgo": 1407,
+        "brokenLinks": 0,
+        "releasesPastYear": 0,
+        "metadataCompleteness": 96,
+        "probes": 0
+      },
+      "metrics": {
+        "uptime": 100.0,
+        "probes": 0,
+        "averageLatencyMs": null,
+        "averageUpdateGapDays": 6.5,
+        "brokenReleases": 0,
+        "currentlyReachable": "1/1",
+        "legacyScore": 74.93
+      }
+    },
+    {
+      "id": "XITRIX/iTorrent",
+      "source": "XITRIX/iTorrent",
+      "publisher": "XITRIX/iTorrent",
+      "homepage": "https://github.com/XITRIX/iTorrent",
+      "sourceURL": "https://github.com/XITRIX/iTorrent",
+      "apps": [
+        "itorrent"
+      ],
+      "score": 83.4,
+      "level": "RELIABLE",
+      "status": "Community Verified",
+      "lastUpdate": "2026-07-19",
+      "signals": {
+        "jsonValidity": 100.0,
+        "uptime": 100.0,
+        "updateFrequencyDays": 66.9,
+        "lastReleaseDaysAgo": 134,
+        "brokenLinks": 0,
+        "releasesPastYear": 2,
+        "metadataCompleteness": 96,
+        "probes": 0
+      },
+      "metrics": {
+        "uptime": 100.0,
+        "probes": 0,
+        "averageLatencyMs": null,
+        "averageUpdateGapDays": 66.9,
+        "brokenReleases": 0,
+        "currentlyReachable": "1/1",
+        "legacyScore": 66.68
+      }
+    },
+    {
+      "id": "team-spotube/spotube",
+      "source": "team-spotube/spotube",
+      "publisher": "team-spotube/spotube",
+      "homepage": "https://github.com/team-spotube/spotube",
+      "sourceURL": "https://github.com/team-spotube/spotube",
+      "apps": [
+        "spotube"
+      ],
+      "score": 83.4,
+      "level": "RELIABLE",
+      "status": "Community Verified",
+      "lastUpdate": "2026-06-05",
+      "signals": {
+        "jsonValidity": 100.0,
+        "uptime": 100.0,
+        "updateFrequencyDays": 60.3,
+        "lastReleaseDaysAgo": 178,
+        "brokenLinks": 0,
+        "releasesPastYear": 2,
+        "metadataCompleteness": 96,
+        "probes": 0
+      },
+      "metrics": {
+        "uptime": 100.0,
+        "probes": 0,
+        "averageLatencyMs": null,
+        "averageUpdateGapDays": 60.3,
+        "brokenReleases": 0,
+        "currentlyReachable": "1/1",
+        "legacyScore": 67.6
+      }
+    },
+    {
+      "id": "ra1ncord/RainTweak",
+      "source": "raincord/RainTweak (Codeberg)",
+      "publisher": "raincord/RainTweak (Codeberg)",
+      "homepage": "https://github.com/ra1ncord/RainTweak",
+      "sourceURL": "https://github.com/ra1ncord/RainTweak",
+      "apps": [
+        "raintweak"
+      ],
+      "score": 83.4,
+      "level": "RELIABLE",
+      "status": "Community Verified",
+      "lastUpdate": "2026-09-17",
+      "signals": {
+        "jsonValidity": 100.0,
+        "uptime": 100.0,
+        "updateFrequencyDays": 90.0,
+        "lastReleaseDaysAgo": 74,
+        "brokenLinks": 0,
+        "releasesPastYear": 2,
+        "metadataCompleteness": 96,
+        "probes": 0
+      },
+      "metrics": {
+        "uptime": 100.0,
+        "probes": 0,
+        "averageLatencyMs": null,
+        "averageUpdateGapDays": 90.0,
+        "brokenReleases": 0,
+        "currentlyReachable": "1/1",
+        "legacyScore": 63.47
+      }
+    },
+    {
+      "id": "Nyasami/Ksign",
+      "source": "Nyasami/Ksign",
+      "publisher": "Nyasami/Ksign",
+      "homepage": "https://github.com/Nyasami/Ksign",
+      "sourceURL": "https://github.com/Nyasami/Ksign",
+      "apps": [
+        "ksign"
+      ],
+      "score": 83.4,
+      "level": "RELIABLE",
+      "status": "Community Verified",
+      "lastUpdate": "2026-05-24",
+      "signals": {
+        "jsonValidity": 100.0,
+        "uptime": 100.0,
+        "updateFrequencyDays": 40.3,
+        "lastReleaseDaysAgo": 190,
+        "brokenLinks": 0,
+        "releasesPastYear": 2,
+        "metadataCompleteness": 96,
+        "probes": 0
+      },
+      "metrics": {
+        "uptime": 100.0,
+        "probes": 0,
+        "averageLatencyMs": null,
+        "averageUpdateGapDays": 40.3,
+        "brokenReleases": 0,
+        "currentlyReachable": "1/1",
+        "legacyScore": 70.37
+      }
+    },
+    {
+      "id": "cranci1/Sora",
+      "source": "cranci1/Sora",
+      "publisher": "cranci1/Sora",
+      "homepage": "https://github.com/cranci1/Sora",
+      "sourceURL": "https://github.com/cranci1/Sora",
+      "apps": [
+        "sora"
+      ],
+      "score": 83.4,
+      "level": "RELIABLE",
+      "status": "Community Verified",
+      "lastUpdate": "2026-08-20",
+      "signals": {
+        "jsonValidity": 100.0,
+        "uptime": 100.0,
+        "updateFrequencyDays": 74.5,
+        "lastReleaseDaysAgo": 102,
+        "brokenLinks": 0,
+        "releasesPastYear": 2,
+        "metadataCompleteness": 96,
+        "probes": 0
+      },
+      "metrics": {
+        "uptime": 100.0,
+        "probes": 0,
+        "averageLatencyMs": null,
+        "averageUpdateGapDays": 74.5,
+        "brokenReleases": 0,
+        "currentlyReachable": "1/1",
+        "legacyScore": 65.62
+      }
+    },
+    {
+      "id": "Bartuzen/qBitController",
+      "source": "Bartuzen/qBitController",
+      "publisher": "Bartuzen/qBitController",
+      "homepage": "https://github.com/Bartuzen/qBitController",
+      "sourceURL": "https://github.com/Bartuzen/qBitController",
+      "apps": [
+        "qbitcontroller"
+      ],
+      "score": 83.4,
+      "level": "RELIABLE",
+      "status": "Community Verified",
+      "lastUpdate": "2026-07-28",
+      "signals": {
+        "jsonValidity": 100.0,
+        "uptime": 100.0,
+        "updateFrequencyDays": 55.1,
+        "lastReleaseDaysAgo": 125,
+        "brokenLinks": 0,
+        "releasesPastYear": 2,
+        "metadataCompleteness": 96,
+        "probes": 0
+      },
+      "metrics": {
+        "uptime": 100.0,
+        "probes": 0,
+        "averageLatencyMs": null,
+        "averageUpdateGapDays": 55.1,
+        "brokenReleases": 0,
+        "currentlyReachable": "1/1",
+        "legacyScore": 68.31
+      }
+    },
+    {
+      "id": "s8ngyu/Mugunghwa",
+      "source": "s8ngyu/Mugunghwa",
+      "publisher": "s8ngyu/Mugunghwa",
+      "homepage": "https://github.com/s8ngyu/Mugunghwa",
+      "sourceURL": "https://github.com/s8ngyu/Mugunghwa",
+      "apps": [
+        "mugunghwa"
+      ],
+      "score": 82.4,
+      "level": "RELIABLE",
+      "status": "Deprecated",
+      "lastUpdate": "2022-11-10",
+      "signals": {
+        "jsonValidity": 100.0,
+        "uptime": 100.0,
+        "updateFrequencyDays": 13.2,
+        "lastReleaseDaysAgo": 1481,
+        "brokenLinks": 0,
+        "releasesPastYear": 0,
+        "metadataCompleteness": 96,
+        "probes": 0
+      },
+      "metrics": {
+        "uptime": 100.0,
+        "probes": 0,
+        "averageLatencyMs": null,
+        "averageUpdateGapDays": 13.2,
+        "brokenReleases": 0,
+        "currentlyReachable": "1/1",
+        "legacyScore": 74.13
+      }
+    },
+    {
+      "id": "pwn20wndstuff/Undecimus",
+      "source": "pwn20wndstuff/Undecimus",
+      "publisher": "pwn20wndstuff/Undecimus",
+      "homepage": "https://github.com/pwn20wndstuff/Undecimus",
+      "sourceURL": "https://github.com/pwn20wndstuff/Undecimus",
+      "apps": [
+        "unc0ver"
+      ],
+      "score": 82.4,
+      "level": "RELIABLE",
+      "status": "Deprecated",
+      "lastUpdate": "2020-06-09",
+      "signals": {
+        "jsonValidity": 100.0,
+        "uptime": 100.0,
+        "updateFrequencyDays": 8.5,
+        "lastReleaseDaysAgo": 2365,
+        "brokenLinks": 0,
+        "releasesPastYear": 0,
+        "metadataCompleteness": 96,
+        "probes": 0
+      },
+      "metrics": {
+        "uptime": 100.0,
+        "probes": 0,
+        "averageLatencyMs": null,
+        "averageUpdateGapDays": 8.5,
+        "brokenReleases": 0,
+        "currentlyReachable": "1/1",
+        "legacyScore": 74.79
+      }
+    },
+    {
+      "id": "matteozappia/DynamicCow",
+      "source": "matteozappia/DynamicCow",
+      "publisher": "matteozappia/DynamicCow",
+      "homepage": "https://github.com/matteozappia/DynamicCow",
+      "sourceURL": "https://github.com/matteozappia/DynamicCow",
+      "apps": [
+        "dynamiccow"
+      ],
+      "score": 82.4,
+      "level": "RELIABLE",
+      "status": "Deprecated",
+      "lastUpdate": "2023-02-02",
+      "signals": {
+        "jsonValidity": 100.0,
+        "uptime": 100.0,
+        "updateFrequencyDays": 25.0,
+        "lastReleaseDaysAgo": 1397,
+        "brokenLinks": 0,
+        "releasesPastYear": 0,
+        "metadataCompleteness": 96,
+        "probes": 0
+      },
+      "metrics": {
+        "uptime": 100.0,
+        "probes": 0,
+        "averageLatencyMs": null,
+        "averageUpdateGapDays": 25.0,
+        "brokenReleases": 0,
+        "currentlyReachable": "1/1",
+        "legacyScore": 72.5
+      }
+    },
+    {
+      "id": "leminlimez/Pocket-Poster",
+      "source": "leminlimez/Pocket-Poster",
+      "publisher": "leminlimez/Pocket-Poster",
+      "homepage": "https://github.com/leminlimez/Pocket-Poster",
+      "sourceURL": "https://github.com/leminlimez/Pocket-Poster",
+      "apps": [
+        "pocketposter"
+      ],
+      "score": 82.4,
+      "level": "RELIABLE",
+      "status": "Inactive",
+      "lastUpdate": "2025-08-29",
+      "signals": {
+        "jsonValidity": 100.0,
+        "uptime": 100.0,
+        "updateFrequencyDays": 20.5,
+        "lastReleaseDaysAgo": 458,
+        "brokenLinks": 0,
+        "releasesPastYear": 0,
+        "metadataCompleteness": 96,
+        "probes": 0
+      },
+      "metrics": {
+        "uptime": 100.0,
+        "probes": 0,
+        "averageLatencyMs": null,
+        "averageUpdateGapDays": 20.5,
+        "brokenReleases": 0,
+        "currentlyReachable": "1/1",
+        "legacyScore": 73.12
+      }
+    },
+    {
+      "id": "leminlimez/Helium",
+      "source": "leminlimez/Helium",
+      "publisher": "leminlimez/Helium",
+      "homepage": "https://github.com/leminlimez/Helium",
+      "sourceURL": "https://github.com/leminlimez/Helium",
+      "apps": [
+        "helium"
+      ],
+      "score": 82.4,
+      "level": "RELIABLE",
+      "status": "Deprecated",
+      "lastUpdate": "2024-02-13",
+      "signals": {
+        "jsonValidity": 100.0,
+        "uptime": 100.0,
+        "updateFrequencyDays": 19.8,
+        "lastReleaseDaysAgo": 1021,
+        "brokenLinks": 0,
+        "releasesPastYear": 0,
+        "metadataCompleteness": 96,
+        "probes": 0
+      },
+      "metrics": {
+        "uptime": 100.0,
+        "probes": 0,
+        "averageLatencyMs": null,
+        "averageUpdateGapDays": 19.8,
+        "brokenReleases": 0,
+        "currentlyReachable": "1/1",
+        "legacyScore": 73.22
+      }
+    },
+    {
+      "id": "leminlimez/Cowabunga",
+      "source": "leminlimez/Cowabunga",
+      "publisher": "leminlimez/Cowabunga",
+      "homepage": "https://github.com/leminlimez/Cowabunga",
+      "sourceURL": "https://github.com/leminlimez/Cowabunga",
+      "apps": [
+        "cowabunga"
+      ],
+      "score": 82.4,
+      "level": "RELIABLE",
+      "status": "Deprecated",
+      "lastUpdate": "2023-05-29",
+      "signals": {
+        "jsonValidity": 100.0,
+        "uptime": 100.0,
+        "updateFrequencyDays": 8.4,
+        "lastReleaseDaysAgo": 1281,
+        "brokenLinks": 0,
+        "releasesPastYear": 0,
+        "metadataCompleteness": 96,
+        "probes": 0
+      },
+      "metrics": {
+        "uptime": 100.0,
+        "probes": 0,
+        "averageLatencyMs": null,
+        "averageUpdateGapDays": 8.4,
+        "brokenReleases": 0,
+        "currentlyReachable": "1/1",
+        "legacyScore": 74.81
+      }
+    },
+    {
+      "id": "DevelopCubeLab/BatteryInfo",
+      "source": "DevelopCubeLab/BatteryInfo",
+      "publisher": "DevelopCubeLab/BatteryInfo",
+      "homepage": "https://github.com/DevelopCubeLab/BatteryInfo",
+      "sourceURL": "https://github.com/DevelopCubeLab/BatteryInfo",
+      "apps": [
+        "batteryinfo"
+      ],
+      "score": 82.4,
+      "level": "RELIABLE",
+      "status": "Inactive",
+      "lastUpdate": "2025-07-09",
+      "signals": {
+        "jsonValidity": 100.0,
+        "uptime": 100.0,
+        "updateFrequencyDays": 27.0,
+        "lastReleaseDaysAgo": 509,
+        "brokenLinks": 0,
+        "releasesPastYear": 0,
+        "metadataCompleteness": 96,
+        "probes": 0
+      },
+      "metrics": {
+        "uptime": 100.0,
+        "probes": 0,
+        "averageLatencyMs": null,
+        "averageUpdateGapDays": 27.0,
+        "brokenReleases": 0,
+        "currentlyReachable": "1/1",
+        "legacyScore": 72.22
+      }
+    },
+    {
+      "id": "utmapp/UTM",
+      "source": "utmapp/UTM",
+      "publisher": "utmapp/UTM",
+      "homepage": "https://github.com/utmapp/UTM",
+      "sourceURL": "https://github.com/utmapp/UTM",
+      "apps": [
+        "utm"
+      ],
+      "score": 80.9,
+      "level": "RELIABLE",
+      "status": "Community Verified",
+      "lastUpdate": "2026-10-17",
+      "signals": {
+        "jsonValidity": 100.0,
+        "uptime": 100.0,
+        "updateFrequencyDays": 91.1,
+        "lastReleaseDaysAgo": 44,
+        "brokenLinks": 0,
+        "releasesPastYear": 3,
+        "metadataCompleteness": 96,
+        "probes": 0
+      },
+      "metrics": {
+        "uptime": 100.0,
+        "probes": 0,
+        "averageLatencyMs": null,
+        "averageUpdateGapDays": 91.1,
+        "brokenReleases": 0,
+        "currentlyReachable": "1/1",
+        "legacyScore": 63.32
+      }
+    },
+    {
+      "id": "SideStore/SideStore",
+      "source": "SideStore/SideStore",
+      "publisher": "SideStore/SideStore",
+      "homepage": "https://github.com/SideStore/SideStore",
+      "sourceURL": "https://github.com/SideStore/SideStore",
+      "apps": [
+        "sidestore"
+      ],
+      "score": 80.9,
+      "level": "RELIABLE",
+      "status": "Community Verified",
+      "lastUpdate": "2026-09-15",
+      "signals": {
+        "jsonValidity": 100.0,
+        "uptime": 100.0,
+        "updateFrequencyDays": 93.0,
+        "lastReleaseDaysAgo": 76,
+        "brokenLinks": 0,
+        "releasesPastYear": 3,
+        "metadataCompleteness": 96,
+        "probes": 0
+      },
+      "metrics": {
+        "uptime": 100.0,
+        "probes": 0,
+        "averageLatencyMs": null,
+        "averageUpdateGapDays": 93.0,
+        "brokenReleases": 0,
+        "currentlyReachable": "1/1",
+        "legacyScore": 63.06
+      }
+    },
+    {
+      "id": "LiveContainer/LiveContainer",
+      "source": "LiveContainer/LiveContainer",
+      "publisher": "LiveContainer/LiveContainer",
+      "homepage": "https://github.com/LiveContainer/LiveContainer",
+      "sourceURL": "https://github.com/LiveContainer/LiveContainer",
+      "apps": [
+        "livecontainer"
+      ],
+      "score": 80.9,
+      "level": "RELIABLE",
+      "status": "Community Verified",
+      "lastUpdate": "2026-07-17",
+      "signals": {
+        "jsonValidity": 100.0,
+        "uptime": 100.0,
+        "updateFrequencyDays": 137.0,
+        "lastReleaseDaysAgo": 136,
+        "brokenLinks": 0,
+        "releasesPastYear": 3,
+        "metadataCompleteness": 96,
+        "probes": 0
+      },
+      "metrics": {
+        "uptime": 100.0,
+        "probes": 0,
+        "averageLatencyMs": null,
+        "averageUpdateGapDays": 137.0,
+        "brokenReleases": 0,
+        "currentlyReachable": "1/1",
+        "legacyScore": 56.94
+      }
+    },
+    {
+      "id": "chatsen/chatsen",
+      "source": "chatsen/chatsen",
+      "publisher": "chatsen/chatsen",
+      "homepage": "https://github.com/chatsen/chatsen",
+      "sourceURL": "https://github.com/chatsen/chatsen",
+      "apps": [
+        "chatsen"
+      ],
+      "score": 80.9,
+      "level": "RELIABLE",
+      "status": "Community Verified",
+      "lastUpdate": "2026-08-12",
+      "signals": {
+        "jsonValidity": 100.0,
+        "uptime": 100.0,
+        "updateFrequencyDays": 129.4,
+        "lastReleaseDaysAgo": 110,
+        "brokenLinks": 0,
+        "releasesPastYear": 3,
+        "metadataCompleteness": 96,
+        "probes": 0
+      },
+      "metrics": {
+        "uptime": 100.0,
+        "probes": 0,
+        "averageLatencyMs": null,
+        "averageUpdateGapDays": 129.4,
+        "brokenReleases": 0,
+        "currentlyReachable": "1/1",
+        "legacyScore": 58.01
       }
     },
     {
@@ -2533,16 +2567,16 @@
         "jsonValidity": 100.0,
         "uptime": 100.0,
         "updateFrequencyDays": 70.2,
-        "lastReleaseDaysAgo": 1442,
+        "lastReleaseDaysAgo": 1449,
         "brokenLinks": 0,
         "releasesPastYear": 0,
         "metadataCompleteness": 96,
-        "probes": 5
+        "probes": 0
       },
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 298.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 70.2,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -2566,16 +2600,16 @@
         "jsonValidity": 100.0,
         "uptime": 100.0,
         "updateFrequencyDays": 67.1,
-        "lastReleaseDaysAgo": 1030,
+        "lastReleaseDaysAgo": 1037,
         "brokenLinks": 0,
         "releasesPastYear": 0,
         "metadataCompleteness": 96,
-        "probes": 5
+        "probes": 0
       },
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 263.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 67.1,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -2599,16 +2633,16 @@
         "jsonValidity": 100.0,
         "uptime": 100.0,
         "updateFrequencyDays": 41.1,
-        "lastReleaseDaysAgo": 903,
+        "lastReleaseDaysAgo": 910,
         "brokenLinks": 0,
         "releasesPastYear": 0,
         "metadataCompleteness": 96,
-        "probes": 5
+        "probes": 0
       },
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 299.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 41.1,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -2632,16 +2666,16 @@
         "jsonValidity": 100.0,
         "uptime": 100.0,
         "updateFrequencyDays": 75.8,
-        "lastReleaseDaysAgo": 1157,
+        "lastReleaseDaysAgo": 1164,
         "brokenLinks": 0,
         "releasesPastYear": 0,
         "metadataCompleteness": 96,
-        "probes": 5
+        "probes": 0
       },
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 282.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 75.8,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -2665,16 +2699,16 @@
         "jsonValidity": 100.0,
         "uptime": 100.0,
         "updateFrequencyDays": 84.7,
-        "lastReleaseDaysAgo": 1329,
+        "lastReleaseDaysAgo": 1336,
         "brokenLinks": 0,
         "releasesPastYear": 0,
         "metadataCompleteness": 96,
-        "probes": 5
+        "probes": 0
       },
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 288.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 84.7,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -2698,16 +2732,16 @@
         "jsonValidity": 100.0,
         "uptime": 100.0,
         "updateFrequencyDays": 112.8,
-        "lastReleaseDaysAgo": 156,
+        "lastReleaseDaysAgo": 163,
         "brokenLinks": 0,
         "releasesPastYear": 2,
         "metadataCompleteness": 96,
-        "probes": 5
+        "probes": 0
       },
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 276.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 112.8,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -2731,16 +2765,16 @@
         "jsonValidity": 100.0,
         "uptime": 100.0,
         "updateFrequencyDays": 90.7,
-        "lastReleaseDaysAgo": 38,
+        "lastReleaseDaysAgo": 45,
         "brokenLinks": 0,
         "releasesPastYear": 2,
         "metadataCompleteness": 96,
-        "probes": 3
+        "probes": 0
       },
       "metrics": {
         "uptime": 100.0,
-        "probes": 3,
-        "averageLatencyMs": 286.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 90.7,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -2764,16 +2798,16 @@
         "jsonValidity": 100.0,
         "uptime": 100.0,
         "updateFrequencyDays": 31.9,
-        "lastReleaseDaysAgo": 730,
+        "lastReleaseDaysAgo": 737,
         "brokenLinks": 0,
         "releasesPastYear": 0,
         "metadataCompleteness": 96,
-        "probes": 5
+        "probes": 0
       },
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 309.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 31.9,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -2797,16 +2831,16 @@
         "jsonValidity": 100.0,
         "uptime": 100.0,
         "updateFrequencyDays": 32.4,
-        "lastReleaseDaysAgo": 882,
+        "lastReleaseDaysAgo": 889,
         "brokenLinks": 0,
         "releasesPastYear": 0,
         "metadataCompleteness": 96,
-        "probes": 5
+        "probes": 0
       },
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 321.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 32.4,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -2830,16 +2864,16 @@
         "jsonValidity": 100.0,
         "uptime": 100.0,
         "updateFrequencyDays": 93.5,
-        "lastReleaseDaysAgo": 45,
+        "lastReleaseDaysAgo": 52,
         "brokenLinks": 0,
         "releasesPastYear": 2,
         "metadataCompleteness": 96,
-        "probes": 5
+        "probes": 0
       },
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 303.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 93.5,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -2863,16 +2897,16 @@
         "jsonValidity": 100.0,
         "uptime": 100.0,
         "updateFrequencyDays": 124.5,
-        "lastReleaseDaysAgo": 28,
+        "lastReleaseDaysAgo": 35,
         "brokenLinks": 0,
         "releasesPastYear": 2,
         "metadataCompleteness": 96,
-        "probes": 5
+        "probes": 0
       },
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 308.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 124.5,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -2896,16 +2930,16 @@
         "jsonValidity": 100.0,
         "uptime": 100.0,
         "updateFrequencyDays": 34.6,
-        "lastReleaseDaysAgo": 629,
+        "lastReleaseDaysAgo": 636,
         "brokenLinks": 0,
         "releasesPastYear": 0,
         "metadataCompleteness": 96,
-        "probes": 5
+        "probes": 0
       },
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 312.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 34.6,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -2929,16 +2963,16 @@
         "jsonValidity": 100.0,
         "uptime": 100.0,
         "updateFrequencyDays": 64.0,
-        "lastReleaseDaysAgo": 558,
+        "lastReleaseDaysAgo": 565,
         "brokenLinks": 0,
         "releasesPastYear": 0,
         "metadataCompleteness": 96,
-        "probes": 5
+        "probes": 0
       },
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 330.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 64.0,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -2963,20 +2997,20 @@
         "jsonValidity": 100.0,
         "uptime": 100.0,
         "updateFrequencyDays": null,
-        "lastReleaseDaysAgo": 51,
+        "lastReleaseDaysAgo": 58,
         "brokenLinks": 0,
         "releasesPastYear": 2,
         "metadataCompleteness": 96,
-        "probes": 10
+        "probes": 0
       },
       "metrics": {
         "uptime": 100.0,
-        "probes": 10,
-        "averageLatencyMs": 666.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": null,
         "brokenReleases": 0,
         "currentlyReachable": "2/2",
-        "legacyScore": 55.0
+        "legacyScore": 50.0
       }
     },
     {
@@ -2996,16 +3030,16 @@
         "jsonValidity": 100.0,
         "uptime": 100.0,
         "updateFrequencyDays": 121.0,
-        "lastReleaseDaysAgo": 316,
+        "lastReleaseDaysAgo": 323,
         "brokenLinks": 0,
         "releasesPastYear": 1,
         "metadataCompleteness": 96,
-        "probes": 5
+        "probes": 0
       },
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 297.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 121.0,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -3029,16 +3063,16 @@
         "jsonValidity": 100.0,
         "uptime": 100.0,
         "updateFrequencyDays": 100.3,
-        "lastReleaseDaysAgo": 125,
+        "lastReleaseDaysAgo": 132,
         "brokenLinks": 0,
         "releasesPastYear": 1,
         "metadataCompleteness": 96,
-        "probes": 5
+        "probes": 0
       },
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 307.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 100.3,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -3062,16 +3096,16 @@
         "jsonValidity": 100.0,
         "uptime": 100.0,
         "updateFrequencyDays": 53.7,
-        "lastReleaseDaysAgo": 802,
+        "lastReleaseDaysAgo": 809,
         "brokenLinks": 2,
         "releasesPastYear": 0,
         "metadataCompleteness": 96,
-        "probes": 5
+        "probes": 0
       },
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 257.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 53.7,
         "brokenReleases": 2,
         "currentlyReachable": "1/1",
@@ -3095,16 +3129,16 @@
         "jsonValidity": 100.0,
         "uptime": 100.0,
         "updateFrequencyDays": null,
-        "lastReleaseDaysAgo": 121,
+        "lastReleaseDaysAgo": 128,
         "brokenLinks": 0,
         "releasesPastYear": 1,
         "metadataCompleteness": 96,
-        "probes": 5
+        "probes": 0
       },
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 494.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": null,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -3128,16 +3162,16 @@
         "jsonValidity": 100.0,
         "uptime": 100.0,
         "updateFrequencyDays": null,
-        "lastReleaseDaysAgo": 51,
+        "lastReleaseDaysAgo": 58,
         "brokenLinks": 0,
         "releasesPastYear": 1,
         "metadataCompleteness": 96,
-        "probes": 5
+        "probes": 0
       },
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 505.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": null,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -3161,16 +3195,16 @@
         "jsonValidity": 100.0,
         "uptime": 100.0,
         "updateFrequencyDays": null,
-        "lastReleaseDaysAgo": 123,
+        "lastReleaseDaysAgo": 130,
         "brokenLinks": 0,
         "releasesPastYear": 1,
         "metadataCompleteness": 96,
-        "probes": 5
+        "probes": 0
       },
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 333.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": null,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -3194,16 +3228,16 @@
         "jsonValidity": 100.0,
         "uptime": 100.0,
         "updateFrequencyDays": null,
-        "lastReleaseDaysAgo": 87,
+        "lastReleaseDaysAgo": 94,
         "brokenLinks": 0,
         "releasesPastYear": 1,
         "metadataCompleteness": 96,
-        "probes": 5
+        "probes": 0
       },
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 302.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": null,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -3227,16 +3261,16 @@
         "jsonValidity": 100.0,
         "uptime": 100.0,
         "updateFrequencyDays": null,
-        "lastReleaseDaysAgo": 31,
+        "lastReleaseDaysAgo": 38,
         "brokenLinks": 0,
         "releasesPastYear": 1,
         "metadataCompleteness": 96,
-        "probes": 5
+        "probes": 0
       },
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 451.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": null,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -3260,54 +3294,20 @@
         "jsonValidity": 100.0,
         "uptime": 100.0,
         "updateFrequencyDays": null,
-        "lastReleaseDaysAgo": 112,
+        "lastReleaseDaysAgo": 119,
         "brokenLinks": 0,
         "releasesPastYear": 1,
         "metadataCompleteness": 96,
-        "probes": 5
+        "probes": 0
       },
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 340.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": null,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
         "legacyScore": 50.0
-      }
-    },
-    {
-      "id": "https://repo.ikghd.me/repo.json",
-      "source": "iKarwan (repo.ikghd.me)",
-      "publisher": "iKarwan (repo.ikghd.me)",
-      "homepage": "https://repo.ikghd.me",
-      "sourceURL": "https://repo.ikghd.me",
-      "apps": [
-        "inkillerplus",
-        "ttkillerplus"
-      ],
-      "score": 73.7,
-      "level": "RELIABLE",
-      "status": "Community Verified",
-      "lastUpdate": "2026-10-22",
-      "signals": {
-        "jsonValidity": 100.0,
-        "uptime": 25.0,
-        "updateFrequencyDays": 11.0,
-        "lastReleaseDaysAgo": 32,
-        "brokenLinks": 0,
-        "releasesPastYear": 4,
-        "metadataCompleteness": 96,
-        "probes": 8
-      },
-      "metrics": {
-        "uptime": 25.0,
-        "probes": 8,
-        "averageLatencyMs": 292.5,
-        "averageUpdateGapDays": 11.0,
-        "brokenReleases": 0,
-        "currentlyReachable": "2/2",
-        "legacyScore": 36.94
       }
     },
     {
@@ -3327,16 +3327,16 @@
         "jsonValidity": 100.0,
         "uptime": 100.0,
         "updateFrequencyDays": 91.0,
-        "lastReleaseDaysAgo": 423,
+        "lastReleaseDaysAgo": 430,
         "brokenLinks": 0,
         "releasesPastYear": 0,
         "metadataCompleteness": 96,
-        "probes": 5
+        "probes": 0
       },
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 293.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 91.0,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -3360,16 +3360,16 @@
         "jsonValidity": 100.0,
         "uptime": 100.0,
         "updateFrequencyDays": 101.0,
-        "lastReleaseDaysAgo": 545,
+        "lastReleaseDaysAgo": 552,
         "brokenLinks": 0,
         "releasesPastYear": 0,
         "metadataCompleteness": 96,
-        "probes": 5
+        "probes": 0
       },
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 357.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 101.0,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -3393,16 +3393,16 @@
         "jsonValidity": 100.0,
         "uptime": 100.0,
         "updateFrequencyDays": 172.0,
-        "lastReleaseDaysAgo": 559,
+        "lastReleaseDaysAgo": 566,
         "brokenLinks": 0,
         "releasesPastYear": 0,
         "metadataCompleteness": 96,
-        "probes": 5
+        "probes": 0
       },
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 306.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 172.0,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -3426,50 +3426,17 @@
         "jsonValidity": 100.0,
         "uptime": 100.0,
         "updateFrequencyDays": null,
-        "lastReleaseDaysAgo": 638,
+        "lastReleaseDaysAgo": 645,
         "brokenLinks": 0,
         "releasesPastYear": 0,
         "metadataCompleteness": 96,
-        "probes": 5
+        "probes": 0
       },
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 292.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": null,
-        "brokenReleases": 0,
-        "currentlyReachable": "1/1",
-        "legacyScore": 50.0
-      }
-    },
-    {
-      "id": "Provenance-Emu/Provenance",
-      "source": "Provenance-Emu/Provenance",
-      "publisher": "Provenance-Emu/Provenance",
-      "homepage": "https://github.com/Provenance-Emu/Provenance",
-      "sourceURL": "https://github.com/Provenance-Emu/Provenance",
-      "apps": [
-        "provenance"
-      ],
-      "score": 71.4,
-      "level": "RELIABLE",
-      "status": "Community Verified",
-      "lastUpdate": "2026-03-14",
-      "signals": {
-        "jsonValidity": 100.0,
-        "uptime": 100.0,
-        "updateFrequencyDays": 240.6,
-        "lastReleaseDaysAgo": 254,
-        "brokenLinks": 0,
-        "releasesPastYear": 2,
-        "metadataCompleteness": 96,
-        "probes": 5
-      },
-      "metrics": {
-        "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 294.0,
-        "averageUpdateGapDays": 240.6,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
         "legacyScore": 50.0
@@ -3492,16 +3459,16 @@
         "jsonValidity": 100.0,
         "uptime": 100.0,
         "updateFrequencyDays": null,
-        "lastReleaseDaysAgo": 482,
+        "lastReleaseDaysAgo": 489,
         "brokenLinks": 0,
         "releasesPastYear": 0,
         "metadataCompleteness": 96,
-        "probes": 5
+        "probes": 0
       },
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 300.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": null,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -3525,16 +3492,16 @@
         "jsonValidity": 100.0,
         "uptime": 100.0,
         "updateFrequencyDays": 224.7,
-        "lastReleaseDaysAgo": 134,
+        "lastReleaseDaysAgo": 141,
         "brokenLinks": 0,
         "releasesPastYear": 2,
         "metadataCompleteness": 96,
-        "probes": 5
+        "probes": 0
       },
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 281.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 224.7,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -3558,16 +3525,16 @@
         "jsonValidity": 100.0,
         "uptime": 100.0,
         "updateFrequencyDays": null,
-        "lastReleaseDaysAgo": 1070,
+        "lastReleaseDaysAgo": 1077,
         "brokenLinks": 0,
         "releasesPastYear": 0,
         "metadataCompleteness": 96,
-        "probes": 5
+        "probes": 0
       },
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 315.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": null,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -3591,17 +3558,50 @@
         "jsonValidity": 100.0,
         "uptime": 100.0,
         "updateFrequencyDays": null,
-        "lastReleaseDaysAgo": 1046,
+        "lastReleaseDaysAgo": 1053,
         "brokenLinks": 0,
         "releasesPastYear": 0,
         "metadataCompleteness": 96,
-        "probes": 5
+        "probes": 0
       },
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 300.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": null,
+        "brokenReleases": 0,
+        "currentlyReachable": "1/1",
+        "legacyScore": 50.0
+      }
+    },
+    {
+      "id": "Provenance-Emu/Provenance",
+      "source": "Provenance-Emu/Provenance",
+      "publisher": "Provenance-Emu/Provenance",
+      "homepage": "https://github.com/Provenance-Emu/Provenance",
+      "sourceURL": "https://github.com/Provenance-Emu/Provenance",
+      "apps": [
+        "provenance"
+      ],
+      "score": 68.9,
+      "level": "AVERAGE",
+      "status": "Maintained",
+      "lastUpdate": "2026-03-14",
+      "signals": {
+        "jsonValidity": 100.0,
+        "uptime": 100.0,
+        "updateFrequencyDays": 240.6,
+        "lastReleaseDaysAgo": 261,
+        "brokenLinks": 0,
+        "releasesPastYear": 1,
+        "metadataCompleteness": 96,
+        "probes": 0
+      },
+      "metrics": {
+        "uptime": 100.0,
+        "probes": 0,
+        "averageLatencyMs": null,
+        "averageUpdateGapDays": 240.6,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
         "legacyScore": 50.0
@@ -3624,16 +3624,16 @@
         "jsonValidity": 100.0,
         "uptime": 100.0,
         "updateFrequencyDays": 775.0,
-        "lastReleaseDaysAgo": 867,
+        "lastReleaseDaysAgo": 874,
         "brokenLinks": 0,
         "releasesPastYear": 0,
         "metadataCompleteness": 96,
-        "probes": 5
+        "probes": 0
       },
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 317.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 775.0,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -3657,16 +3657,16 @@
         "jsonValidity": 100.0,
         "uptime": 100.0,
         "updateFrequencyDays": 194.2,
-        "lastReleaseDaysAgo": 865,
+        "lastReleaseDaysAgo": 872,
         "brokenLinks": 0,
         "releasesPastYear": 0,
         "metadataCompleteness": 96,
-        "probes": 5
+        "probes": 0
       },
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 281.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 194.2,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -3690,16 +3690,16 @@
         "jsonValidity": 100.0,
         "uptime": 100.0,
         "updateFrequencyDays": 223.0,
-        "lastReleaseDaysAgo": 692,
+        "lastReleaseDaysAgo": 699,
         "brokenLinks": 0,
         "releasesPastYear": 0,
         "metadataCompleteness": 96,
-        "probes": 5
+        "probes": 0
       },
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 322.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 223.0,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",

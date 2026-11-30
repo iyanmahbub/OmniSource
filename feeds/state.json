@@ -826,7 +826,7 @@
   },
   "analyticsHistory": [
     {
-      "date": "2026-11-23",
+      "date": "2026-11-30",
       "apps": 128,
       "sources": 111,
       "verified": 105,
@@ -12799,8 +12799,8 @@
       "expectedSize": 226667533,
       "ok": false,
       "detail": "verification unavailable: HTTP Error 404: Not Found",
-      "at": "2026-11-23",
-      "durationMs": 118
+      "at": "2026-11-30",
+      "durationMs": 162
     },
     "integrity": {
       "verified": true,
@@ -14211,8 +14211,8 @@
       "expectedSize": 148174542,
       "ok": false,
       "detail": "verification unavailable: HTTP Error 404: Not Found",
-      "at": "2026-11-23",
-      "durationMs": 100
+      "at": "2026-11-30",
+      "durationMs": 98
     },
     "integrity": {
       "verified": true,
@@ -14745,8 +14745,8 @@
       "expectedSize": 273276588,
       "ok": false,
       "detail": "verification unavailable: HTTP Error 404: Not Found",
-      "at": "2026-11-23",
-      "durationMs": 368
+      "at": "2026-11-30",
+      "durationMs": 568
     },
     "releaseDates": [
       "2026-10-14",
@@ -14982,8 +14982,8 @@
       "expectedSize": 241651824,
       "ok": false,
       "detail": "verification unavailable: HTTP Error 404: Not Found",
-      "at": "2026-11-23",
-      "durationMs": 126
+      "at": "2026-11-30",
+      "durationMs": 149
     },
     "releaseDates": [
       "2026-10-18",
@@ -20529,7 +20529,7 @@
       "expectedSize": 125027873,
       "ok": false,
       "detail": "verification unavailable: HTTP Error 404: Not Found",
-      "at": "2026-11-23",
+      "at": "2026-11-30",
       "durationMs": 98
     },
     "lastError": "all sources failed: altstore:https://raw.githubusercontent.com/927tx/IPA-Vault/main/ipavaultsource.json error: feed no longer contains tracked app 'com.facebook.Messenger.flow'"
@@ -30080,8 +30080,8 @@
       "expectedSize": 359508400,
       "ok": false,
       "detail": "verification unavailable: HTTP Error 404: Not Found",
-      "at": "2026-11-23",
-      "durationMs": 115
+      "at": "2026-11-30",
+      "durationMs": 94
     },
     "releaseDates": [
       "2026-10-13",
@@ -35374,8 +35374,8 @@
       "expectedSize": 13543234,
       "ok": false,
       "detail": "verification unavailable: HTTP Error 404: Not Found",
-      "at": "2026-11-23",
-      "durationMs": 200
+      "at": "2026-11-30",
+      "durationMs": 641
     }
   },
   "stiknes": {

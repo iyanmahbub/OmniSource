@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-23",
+  "generatedAt": "2026-11-30",
   "totals": {
     "sources": 128,
-    "healthy": 77,
-    "degraded": 48,
+    "healthy": 76,
+    "degraded": 49,
     "unavailable": 3,
     "unknown": 0
   },
@@ -12,7 +12,7 @@
     "status": "degraded",
     "lastBuild": "2026-10-28",
     "appsTotal": 128,
-    "appsHealthy": 77,
+    "appsHealthy": 76,
     "appsFailing": 5
   },
   "providers": [
@@ -44,7 +44,7 @@
     {
       "provider": "github",
       "apps": 110,
-      "healthy": 63,
+      "healthy": 62,
       "unavailable": 0,
       "lastResolvedFrom": {
         "3105": "github:YangJiiii/3105",
@@ -99,7 +99,6 @@
         "unc0ver": "github:pwn20wndstuff/Undecimus",
         "uprovid": "manual",
         "utm": "github:utmapp/UTM",
-        "vibecontainers": "github:GenericCoding/VibeContainers",
         "voyager": "github:aeharding/voyager",
         "wdbfontoverwrite": "github:ginsudev/WDBFontOverwrite",
         "winston": "github:lo-cafe/winston",
@@ -155,6 +154,7 @@
         "trollinstallerx": "github:alfiecg24/TrollInstallerX",
         "uyouenhanced": "manual",
         "vcmi": "github:vcmi/vcmi",
+        "vibecontainers": "github:GenericCoding/VibeContainers",
         "xenios": "github:xenios-jp/XeniOS",
         "yattee": "github:yattee/yattee"
       }
@@ -6927,109 +6927,6 @@
       ]
     },
     {
-      "id": "vibecontainers",
-      "app": "vibecontainers",
-      "name": "VibeContainers",
-      "source": "GenericCoding/VibeContainers",
-      "sourceURL": "https://github.com/GenericCoding/VibeContainers",
-      "type": "github",
-      "status": "healthy",
-      "reachable": true,
-      "latency": 270,
-      "latencyMs": 270,
-      "checkedAt": "2026-10-28T04:23:28Z",
-      "checkedURL": "https://github.com/GenericCoding/VibeContainers/releases/download/v1.0/VibeContainers-1.0-unsigned.ipa",
-      "lastUpdate": "2026-08-28",
-      "valid": true,
-      "detail": "HTTP 200",
-      "history": [
-        {
-          "at": "2026-10-19",
-          "reachable": true,
-          "latencyMs": 207,
-          "detail": "HTTP 302"
-        },
-        {
-          "at": "2026-10-19",
-          "reachable": true,
-          "latencyMs": 225,
-          "detail": "HTTP 302"
-        },
-        {
-          "at": "2026-10-20",
-          "reachable": true,
-          "latencyMs": 170,
-          "detail": "HTTP 302"
-        },
-        {
-          "at": "2026-10-20",
-          "reachable": true,
-          "latencyMs": 113,
-          "detail": "HTTP 302"
-        },
-        {
-          "at": "2026-10-20",
-          "reachable": true,
-          "latencyMs": 201,
-          "detail": "HTTP 302"
-        },
-        {
-          "at": "2026-10-20",
-          "reachable": true,
-          "latencyMs": 218,
-          "detail": "HTTP 302"
-        },
-        {
-          "at": "2026-10-21",
-          "reachable": true,
-          "latencyMs": 180,
-          "detail": "HTTP 302"
-        },
-        {
-          "at": "2026-10-21",
-          "reachable": true,
-          "latencyMs": 272,
-          "detail": "HTTP 302"
-        },
-        {
-          "at": "2026-10-21",
-          "reachable": true,
-          "latencyMs": 165,
-          "detail": "HTTP 302"
-        },
-        {
-          "at": "2026-10-27T08:13:47Z",
-          "reachable": true,
-          "latencyMs": 341,
-          "detail": "HTTP 200"
-        },
-        {
-          "at": "2026-10-27T14:49:03Z",
-          "reachable": true,
-          "latencyMs": 193,
-          "detail": "HTTP 200"
-        },
-        {
-          "at": "2026-10-27T19:51:41Z",
-          "reachable": true,
-          "latencyMs": 370,
-          "detail": "HTTP 200"
-        },
-        {
-          "at": "2026-10-27T23:33:14Z",
-          "reachable": true,
-          "latencyMs": 339,
-          "detail": "HTTP 200"
-        },
-        {
-          "at": "2026-10-28T04:23:28Z",
-          "reachable": true,
-          "latencyMs": 270,
-          "detail": "HTTP 200"
-        }
-      ]
-    },
-    {
       "id": "voyager",
       "app": "voyager",
       "name": "Voyager",
@@ -13102,6 +12999,109 @@
           "at": "2026-10-28T04:23:28Z",
           "reachable": true,
           "latencyMs": 289,
+          "detail": "HTTP 200"
+        }
+      ]
+    },
+    {
+      "id": "vibecontainers",
+      "app": "vibecontainers",
+      "name": "VibeContainers",
+      "source": "GenericCoding/VibeContainers",
+      "sourceURL": "https://github.com/GenericCoding/VibeContainers",
+      "type": "github",
+      "status": "degraded",
+      "reachable": true,
+      "latency": 270,
+      "latencyMs": 270,
+      "checkedAt": "2026-10-28T04:23:28Z",
+      "checkedURL": "https://github.com/GenericCoding/VibeContainers/releases/download/v1.0/VibeContainers-1.0-unsigned.ipa",
+      "lastUpdate": "2026-08-28",
+      "valid": true,
+      "detail": "HTTP 200",
+      "history": [
+        {
+          "at": "2026-10-19",
+          "reachable": true,
+          "latencyMs": 207,
+          "detail": "HTTP 302"
+        },
+        {
+          "at": "2026-10-19",
+          "reachable": true,
+          "latencyMs": 225,
+          "detail": "HTTP 302"
+        },
+        {
+          "at": "2026-10-20",
+          "reachable": true,
+          "latencyMs": 170,
+          "detail": "HTTP 302"
+        },
+        {
+          "at": "2026-10-20",
+          "reachable": true,
+          "latencyMs": 113,
+          "detail": "HTTP 302"
+        },
+        {
+          "at": "2026-10-20",
+          "reachable": true,
+          "latencyMs": 201,
+          "detail": "HTTP 302"
+        },
+        {
+          "at": "2026-10-20",
+          "reachable": true,
+          "latencyMs": 218,
+          "detail": "HTTP 302"
+        },
+        {
+          "at": "2026-10-21",
+          "reachable": true,
+          "latencyMs": 180,
+          "detail": "HTTP 302"
+        },
+        {
+          "at": "2026-10-21",
+          "reachable": true,
+          "latencyMs": 272,
+          "detail": "HTTP 302"
+        },
+        {
+          "at": "2026-10-21",
+          "reachable": true,
+          "latencyMs": 165,
+          "detail": "HTTP 302"
+        },
+        {
+          "at": "2026-10-27T08:13:47Z",
+          "reachable": true,
+          "latencyMs": 341,
+          "detail": "HTTP 200"
+        },
+        {
+          "at": "2026-10-27T14:49:03Z",
+          "reachable": true,
+          "latencyMs": 193,
+          "detail": "HTTP 200"
+        },
+        {
+          "at": "2026-10-27T19:51:41Z",
+          "reachable": true,
+          "latencyMs": 370,
+          "detail": "HTTP 200"
+        },
+        {
+          "at": "2026-10-27T23:33:14Z",
+          "reachable": true,
+          "latencyMs": 339,
+          "detail": "HTTP 200"
+        },
+        {
+          "at": "2026-10-28T04:23:28Z",
+          "reachable": true,
+          "latencyMs": 270,
           "detail": "HTTP 200"
         }
       ]
