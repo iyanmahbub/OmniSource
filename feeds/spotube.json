@@ -221,7 +221,7 @@
           "sha256": "9ec07f5ff1302567075b3c02cb3a4baac5fa475a65f71a3878f2d78744ba7bc0",
           "downloads": 20194,
           "ipaInspection": {
-            "at": "2026-11-01",
+            "at": "2026-12-01",
             "sha256": "9ec07f5ff1302567075b3c02cb3a4baac5fa475a65f71a3878f2d78744ba7bc0",
             "url": "https://github.com/team-spotube/spotube/releases/download/v5.1.2/Spotube-iOS.ipa",
             "bundleIdentifier": "oss.krtirtho.spotube.stable",

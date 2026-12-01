@@ -65,7 +65,7 @@
           "sha256": "5b8ad2764b075be84b701ec87419476cc0db473d841a846115cc36df19ea274e",
           "downloads": 41,
           "ipaInspection": {
-            "at": "2026-11-01",
+            "at": "2026-12-01",
             "sha256": "5b8ad2764b075be84b701ec87419476cc0db473d841a846115cc36df19ea274e",
             "url": "https://github.com/nicegram/Nicegram-iOS/releases/download/build-727/Nicegram.ipa",
             "bundleIdentifier": "app.nicegram",

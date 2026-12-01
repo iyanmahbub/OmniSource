@@ -1,40 +1,16 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30",
+  "generatedAt": "2026-12-01",
   "totals": {
     "apps": 128,
-    "pass": 110,
-    "warn": 12,
-    "fail": 6,
-    "rejected": 6
+    "pass": 104,
+    "warn": 22,
+    "fail": 2,
+    "rejected": 2
   },
   "rejected": [
     {
       "slug": "dolphinish",
-      "reasons": [
-        "corruptedDownload"
-      ]
-    },
-    {
-      "slug": "swiftgram",
-      "reasons": [
-        "corruptedDownload"
-      ]
-    },
-    {
-      "slug": "telegram-mxgram",
-      "reasons": [
-        "corruptedDownload"
-      ]
-    },
-    {
-      "slug": "sparkle",
-      "reasons": [
-        "corruptedDownload"
-      ]
-    },
-    {
-      "slug": "turrit-mxgram",
       "reasons": [
         "corruptedDownload"
       ]
@@ -94,259 +70,8 @@
         "sha512": "6977dca172960feb611cea309e78c6e0581fd226d508a186bbfb6a4b26804893c3cee3444bbdc54180227e754598a7210c41c1809407e18ee8a05c0afa6c99b8",
         "ok": false,
         "detail": "bundle ID mismatch",
-        "at": "2026-11-01",
-        "durationMs": 179
-      }
-    },
-    {
-      "slug": "sparkle",
-      "name": "Sparkle",
-      "asset": {
-        "sha256": null,
-        "size": 351776283,
-        "releaseId": "453.0.0",
-        "source": "altstore",
-        "downloadUrl": "https://pub-dd800571175348b6a2745b3396360028.r2.dev/Instagram-453.0.0-Sparkle.ipa"
-      },
-      "digestEvidence": {
-        "status": "unavailable",
-        "checkedAt": "",
-        "origin": "unconfirmed"
-      },
-      "checks": {
-        "sizePositive": true,
-        "installable": true,
-        "digestFormat": true,
-        "reachable": true,
-        "corruptedDownload": false
-      },
-      "status": "fail",
-      "fullVerification": {
-        "url": "https://pub-dd800571175348b6a2745b3396360028.r2.dev/Instagram-453.0.0-Sparkle.ipa",
-        "expectedSha256": null,
-        "expectedSha512": null,
-        "expectedSize": 351776283,
-        "ipaInspection": {
-          "bundleIdentifier": "com.burbn.instagram",
-          "expectedBundleIdentifier": "com.burbn.instagram.sparkle",
-          "status": "mismatch",
-          "infoPath": "Payload/Instagram.app/Info.plist",
-          "version": "453.0.0",
-          "build": "1099096960",
-          "minOSVersion": "15.0",
-          "privacyUsageDescriptions": {
-            "NSAppleMusicUsageDescription": "Instagram uses this to connect your Apple Music account so you can add music to your content.",
-            "NSBluetoothAlwaysUsageDescription": "This allows your phone to find and connect to the glasses using a Bluetooth connection.",
-            "NSCalendarsUsageDescription": "This will let Instagram sync events to your calendar.",
-            "NSCalendarsWriteOnlyAccessUsageDescription": "This will let Instagram sync events to your calendar.",
-            "NSCameraUsageDescription": "Instagram uses your device's camera to do things like help you take photos, record videos and use effects.",
-            "NSContactsUsageDescription": "Instagram will use your contacts to suggest people and things you care about, and offer a better service. Your contacts will be periodically synced and securely stored on Instagram’s servers.",
-            "NSFaceIDUsageDescription": "Enable Face ID for quick and secure authentication on Instagram.",
-            "NSFocusStatusUsageDescription": "This allows Instagram to check to see if you’ve been missing notifications from friends. You can always change this later in settings.",
-            "NSLocalNetworkUsageDescription": "Used to discover and connect to compatible streaming devices on your Wi-Fi network.",
-            "NSLocationAlwaysAndWhenInUseUsageDescription": "Instagram uses this to make some features work, personalize content and help people find places. You can change your preferences at any time in your device settings.",
-            "NSLocationUsageDescription": "Instagram uses this to make some features work, personalize content and help people find places. You can change your preferences at any time in your device settings.",
-            "NSLocationWhenInUseUsageDescription": "Instagram uses this to make some features work, personalize content and help people find places. You can change your preferences at any time in your device settings.",
-            "NSMicrophoneUsageDescription": "Instagram uses your device's microphone to do things like help you record videos and preview audio effects.",
-            "NSPhotoLibraryAddUsageDescription": "This lets you save photos and videos to your Camera Roll.",
-            "NSPhotoLibraryUsageDescription": "Instagram uses access to your camera roll to do things like help you share photos and videos to Instagram, apply effects and suggest photos and videos to share.",
-            "NSSpeechRecognitionUsageDescription": "Instagram uses speech recognition to turn what you say into text, so you can speak a message instead of typing it.",
-            "NSUserTrackingUsageDescription": "This helps Instagram personalize ads we show you."
-          },
-          "declaredEntitlements": null,
-          "entitlementsNote": "Not present in a readable packaged plist"
-        },
-        "size": 351776283,
-        "sha256": "67966385bd98adc8863f92d15441ce8ebef644b8e49fdf63fbf7e39bed9dbc23",
-        "sha512": "8520c88640dabf890fced5136b19ed9ce81a42a5a0eba37b470e90bb5bffc00daccc863ccb3f0134e1503c48192fe5f7de8aeb8da6137591415aa85d2115ac6a",
-        "ok": false,
-        "detail": "bundle ID mismatch",
-        "at": "2026-11-01",
-        "durationMs": 15214
-      }
-    },
-    {
-      "slug": "swiftgram",
-      "name": "Swiftgram",
-      "asset": {
-        "sha256": null,
-        "size": 86204831,
-        "releaseId": "13.1.1",
-        "source": "altstore",
-        "downloadUrl": "https://pub-dd800571175348b6a2745b3396360028.r2.dev/Swiftgram-13.1.1-TF-MxGram.ipa"
-      },
-      "digestEvidence": {
-        "status": "unavailable",
-        "checkedAt": "",
-        "origin": "unconfirmed"
-      },
-      "checks": {
-        "sizePositive": true,
-        "installable": true,
-        "digestFormat": true,
-        "reachable": true,
-        "corruptedDownload": false
-      },
-      "status": "fail",
-      "fullVerification": {
-        "url": "https://pub-dd800571175348b6a2745b3396360028.r2.dev/Swiftgram-13.1.1-TF-MxGram.ipa",
-        "expectedSha256": null,
-        "expectedSha512": null,
-        "expectedSize": 86204831,
-        "ipaInspection": {
-          "bundleIdentifier": "app.swiftgram.ios",
-          "expectedBundleIdentifier": "app.swiftgram.ios.mxgram",
-          "status": "mismatch",
-          "infoPath": "Payload/Swiftgram.app/Info.plist",
-          "version": "13.1.1",
-          "build": "344",
-          "minOSVersion": "18.0",
-          "privacyUsageDescriptions": {
-            "NSCameraUsageDescription": "We need this so that you can take and share photos and videos.",
-            "NSContactsUsageDescription": "Swiftgram stores your contacts heavily encrypted in the Telegram cloud to let you connect with your friends across all your devices.",
-            "NSFaceIDUsageDescription": "You can use Face ID to unlock the app.",
-            "NSLocationAlwaysUsageDescription": "When you send your location to your friends, Swiftgram needs access to show them a map. You also need this to send locations from an Apple Watch.",
-            "NSLocationWhenInUseUsageDescription": "When you send your location to your friends, Swiftgram needs access to show them a map.",
-            "NSMicrophoneUsageDescription": "We need this so that you can record and share voice messages and videos with sound.",
-            "NSMotionUsageDescription": "When you send your location to your friends, Swiftgram needs access to show them a map.",
-            "NSPhotoLibraryAddUsageDescription": "We need this so that you can share photos and videos from your photo library.",
-            "NSPhotoLibraryUsageDescription": "We need this so that you can share photos and videos from your photo library.",
-            "NSSiriUsageDescription": "You can use Siri to send messages.",
-            "NSSpeechRecognitionUsageDescription": "We need this to transcribe audio messages on your request."
-          },
-          "declaredEntitlements": null,
-          "entitlementsNote": "Not present in a readable packaged plist"
-        },
-        "size": 86204831,
-        "sha256": "eb8b9afd8996d0d346a051014b8881ac02ced9a2523e547f9367a541deea3de2",
-        "sha512": "6e147a480aaa5c4dbfecded11073ffead565264c352e20df611ae0c36a0a655330829db852a317ef604552a2c5abf84cbc22480228618170f9ddb88026dd15d4",
-        "ok": false,
-        "detail": "bundle ID mismatch",
-        "at": "2026-11-01",
-        "durationMs": 1794
-      }
-    },
-    {
-      "slug": "telegram-mxgram",
-      "name": "Telegram MxGram",
-      "asset": {
-        "sha256": null,
-        "size": 88831869,
-        "releaseId": "13.1.1",
-        "source": "altstore",
-        "downloadUrl": "https://pub-dd800571175348b6a2745b3396360028.r2.dev/Telegram-13.1.1-MxGram.ipa"
-      },
-      "digestEvidence": {
-        "status": "unavailable",
-        "checkedAt": "",
-        "origin": "unconfirmed"
-      },
-      "checks": {
-        "sizePositive": true,
-        "installable": true,
-        "digestFormat": true,
-        "reachable": true,
-        "corruptedDownload": false
-      },
-      "status": "fail",
-      "fullVerification": {
-        "url": "https://pub-dd800571175348b6a2745b3396360028.r2.dev/Telegram-13.1.1-MxGram.ipa",
-        "expectedSha256": null,
-        "expectedSha512": null,
-        "expectedSize": 88831869,
-        "ipaInspection": {
-          "bundleIdentifier": "ph.telegra.Telegraph",
-          "expectedBundleIdentifier": "ph.telegra.Telegraph.mxgram",
-          "status": "mismatch",
-          "infoPath": "Payload/Telegram.app/Info.plist",
-          "version": "13.1.1",
-          "build": "35634",
-          "minOSVersion": "15.0",
-          "privacyUsageDescriptions": {
-            "NSCameraUsageDescription": "We need this so that you can take and share photos and videos.",
-            "NSContactsUsageDescription": "Telegram stores your contacts heavily encrypted in the cloud to let you connect with your friends across all your devices.",
-            "NSFaceIDUsageDescription": "You can use Face ID to unlock the app.",
-            "NSLocationAlwaysUsageDescription": "When you send your location to your friends, Telegram needs access to show them a map. You also need this to send locations from an Apple Watch.",
-            "NSLocationWhenInUseUsageDescription": "When you send your location to your friends, Telegram needs access to show them a map.",
-            "NSMicrophoneUsageDescription": "We need this so that you can record and share voice messages and videos with sound.",
-            "NSMotionUsageDescription": "When you send your location to your friends, Telegram needs access to show them a map.",
-            "NSPhotoLibraryAddUsageDescription": "We need this so that you can share photos and videos from your photo library.",
-            "NSPhotoLibraryUsageDescription": "We need this so that you can share photos and videos from your photo library.",
-            "NSSiriUsageDescription": "You can use Siri to send messages.",
-            "NSSpeechRecognitionUsageDescription": "We need this to transcribe audio messages on your request."
-          },
-          "declaredEntitlements": null,
-          "entitlementsNote": "Not present in a readable packaged plist"
-        },
-        "size": 88831869,
-        "sha256": "a3852810e31d3896316303b97c18b7f153b198cf5723f57373dc071e1a340c92",
-        "sha512": "91fcebe9429437bbcb9d62a60d0f12eb5ce5f6598add52e3d8506ec88e908c0cf03a025b45787047a7f3c82683002a9fdd2339e4dcd6cf96a1f7dfb1d3eeb43c",
-        "ok": false,
-        "detail": "bundle ID mismatch",
-        "at": "2026-11-01",
-        "durationMs": 2811
-      }
-    },
-    {
-      "slug": "turrit-mxgram",
-      "name": "Turrit MxGram",
-      "asset": {
-        "sha256": null,
-        "size": 109989682,
-        "releaseId": "1.5.7",
-        "source": "altstore",
-        "downloadUrl": "https://pub-dd800571175348b6a2745b3396360028.r2.dev/Turrit-1.5.7-MxGram.ipa"
-      },
-      "digestEvidence": {
-        "status": "unavailable",
-        "checkedAt": "",
-        "origin": "unconfirmed"
-      },
-      "checks": {
-        "sizePositive": true,
-        "installable": true,
-        "digestFormat": true,
-        "reachable": true,
-        "corruptedDownload": false
-      },
-      "status": "fail",
-      "fullVerification": {
-        "url": "https://pub-dd800571175348b6a2745b3396360028.r2.dev/Turrit-1.5.7-MxGram.ipa",
-        "expectedSha256": null,
-        "expectedSha512": null,
-        "expectedSize": 109989682,
-        "ipaInspection": {
-          "bundleIdentifier": "com.seastar.turrit",
-          "expectedBundleIdentifier": "com.seastar.turrit.mxgram",
-          "status": "mismatch",
-          "infoPath": "Payload/Turrit.app/Info.plist",
-          "version": "1.5.7",
-          "build": "10397",
-          "minOSVersion": "15.0",
-          "privacyUsageDescriptions": {
-            "NSCameraUsageDescription": "We need this so that you can take and share photos and videos.",
-            "NSContactsUsageDescription": "Turrit uses your contacts to help you find friends who are already using the app. Contact data is processed on-device and is not uploaded to our servers.",
-            "NSFaceIDUsageDescription": "You can use Face ID to unlock the app.",
-            "NSLocationAlwaysAndWhenInUseUsageDescription": "When you choose to share your Live Location with friends in a chat, Turrit needs background access to your location to keep them updated for the duration of the live sharing.",
-            "NSLocationAlwaysUsageDescription": "When you send your location to your friends, Turrit needs access to show them a map. You also need this to send locations from an Apple Watch.",
-            "NSLocationWhenInUseUsageDescription": "When you send your location to your friends, Turrit needs access to show them a map.",
-            "NSMicrophoneUsageDescription": "We need this so that you can record and share voice messages and videos with sound.",
-            "NSMotionUsageDescription": "When you send your location to your friends, Turrit needs access to show them a map.",
-            "NSPhotoLibraryAddUsageDescription": "We need this so that you can share photos and videos from your photo library.",
-            "NSPhotoLibraryUsageDescription": "We need this so that you can share photos and videos from your photo library.",
-            "NSSiriUsageDescription": "You can use Siri to send messages.",
-            "NSSpeechRecognitionUsageDescription": "We need this to transcribe audio messages on your request."
-          },
-          "declaredEntitlements": null,
-          "entitlementsNote": "Not present in a readable packaged plist"
-        },
-        "size": 109989682,
-        "sha256": "a3e3f887781ca05c387561e59323c4834ffae7f7e14c9458a4b8d06c32028fc2",
-        "sha512": "57cc1b8815e7b63b2af6c8b10cb29f665d9474e75f68a5195edc84e4f857d5b2340e42e751aceb8977add64708c50dedbb546bcfe6f3eb33946a3163ba90be38",
-        "ok": false,
-        "detail": "bundle ID mismatch",
-        "at": "2026-11-01",
-        "durationMs": 2284
+        "at": "2026-12-01",
+        "durationMs": 256
       }
     },
     {
@@ -394,8 +119,8 @@
         "sha512": "ee80ab65c4194a925f33753168d2e61e640d4c915db21021a0350f8dcd2b1b9aee1916aac926fc9f42d64d982022e0edb30097240f4c4934cc3e8b5b0f42c8b3",
         "ok": false,
         "detail": "bundle ID mismatch",
-        "at": "2026-11-01",
-        "durationMs": 280
+        "at": "2026-12-01",
+        "durationMs": 1021
       }
     },
     {
@@ -410,7 +135,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -445,8 +170,8 @@
         "sha512": "05764d8fcf6530353d5d2616cd003eb44d4c7d9c65a41654a167faf034c2a7110bf20a70b1c7e542c87e50a6726405cc1521e07e1285177a06cafbd46d3bca1e",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 117
+        "at": "2026-12-01",
+        "durationMs": 224
       }
     },
     {
@@ -461,7 +186,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -497,8 +222,8 @@
         "sha512": "b882ebf3aeedb2cb2bbff04947957841cfb35649ccb8ea2cb8e7c470d9a2a9118e38eabab2ce1486d8371bdd429b642bb7f33d4bd137c786a9774c96ad0642ea",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 187
+        "at": "2026-12-01",
+        "durationMs": 292
       }
     },
     {
@@ -513,7 +238,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -547,8 +272,8 @@
         "sha512": "e28262b59e54da41510e2481438788df4f3a85f82715b881cbdf5d6f06b54cfcd0104d71f729d957f559c50b946fa24a934179e0ebbf88098edaebf8e79d9a19",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 131
+        "at": "2026-12-01",
+        "durationMs": 171
       }
     },
     {
@@ -563,7 +288,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -595,8 +320,8 @@
         "sha512": "7f91369604bf195fd3df564b44df57bc9b68273b6fdc8f02eed059bc1bd82e3a6969cebc33971786185dbadfab3f1462eff939a067c1ad89f8f0c1a9ff3d7d52",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 129
+        "at": "2026-12-01",
+        "durationMs": 267
       }
     },
     {
@@ -611,7 +336,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -645,8 +370,8 @@
         "sha512": "5e898337d68cf562b7987f5a75eb206cc32720398b35d6045459dbe2319f898043dd416313a832586b7a2df0c8d713b4139baa4090d13ac1e90dcfc3bddda715",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 141
+        "at": "2026-12-01",
+        "durationMs": 165
       }
     },
     {
@@ -661,7 +386,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -696,8 +421,8 @@
         "sha512": "b7f509245730583876c315b478f6aa0fbba7c6d442b583a6939d32a6f6a9365d3fb7460cc5f51058ff578a2dc0c0a5e47aeb326d332424ff0b2e55c027656e32",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 278
+        "at": "2026-12-01",
+        "durationMs": 338
       }
     },
     {
@@ -712,7 +437,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -747,8 +472,8 @@
         "sha512": "70d5b42bc0db3a6e6f4b322c23ab94302738249654458be87db494b7de9f7c2be86a7e7a415ab689ef346328433ad3ddd561a0037cc19e7243e6ff9b4905336f",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 501
+        "at": "2026-12-01",
+        "durationMs": 923
       }
     },
     {
@@ -763,7 +488,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -802,8 +527,8 @@
         "sha512": "2ec7e4be5b6abe0111403d1a07be895dec0152922bd395debe3f31c95a19c044f3fcb5b73a001f64082f5a9bbe25fd1aa36230f391d3734d10db414ba7e371ad",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 833
+        "at": "2026-12-01",
+        "durationMs": 1512
       }
     },
     {
@@ -818,7 +543,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -852,8 +577,8 @@
         "sha512": "fa4cb5b360ad5852f2ea913c8bf6bedefdc398c158e2db69723a4b0f7b33c503462ee2f062b10f3a30e632da38ba65efb6366bfe6b0ef9760afe3da9eaa9ff31",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 157
+        "at": "2026-12-01",
+        "durationMs": 380
       }
     },
     {
@@ -868,7 +593,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -900,8 +625,8 @@
         "sha512": "63d4f75e40613fcaf4f6cd4fc9f925ac8faea5bd49877eb50aeab58cf9ab409725f53f6ac5e2f432e376fc76be260ceead8ef62d47bdef14274a454bf27e6a38",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 135
+        "at": "2026-12-01",
+        "durationMs": 260
       }
     },
     {
@@ -916,7 +641,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -948,8 +673,8 @@
         "sha512": "2aea11843727224920a8aea2fdbdcfb08164671c547f13954c7e6cc30cd64149652f0dfa40af72b7cdaf1102399646b19d6ccf07973352b9bb5c86c94c02a187",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 155
+        "at": "2026-12-01",
+        "durationMs": 237
       }
     },
     {
@@ -964,7 +689,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -1011,8 +736,8 @@
         "sha512": "233d5c87691bc6a78ca5e39316133fab9fb0a4bba3be2b7bcc58658927c2dc90a6f6a665fed7bee444405773b11b5793231baea5d32249eabfd332a3dabe6bff",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 890
+        "at": "2026-12-01",
+        "durationMs": 1237
       }
     },
     {
@@ -1027,7 +752,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -1073,8 +798,8 @@
         "sha512": "3c5f52c4234890d9f158d44d50abf571e27f379beed5cdde30cb13ac9763ef71d2f321a2a879622ec1c65362bea9dbebb6375e6158d5eba2c1c4a27316c8a4d4",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 1625
+        "at": "2026-12-01",
+        "durationMs": 1203
       }
     },
     {
@@ -1089,7 +814,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -1126,8 +851,8 @@
         "sha512": "3c83b30d65f66f3a83e870190e95cb0b01272eb55d62accb33d31651b026acec638338dfaa2176716f0e746444f69cc2de962b67b460f7c06f630884ccedabcc",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 254
+        "at": "2026-12-01",
+        "durationMs": 296
       }
     },
     {
@@ -1142,7 +867,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -1174,8 +899,8 @@
         "sha512": "e2689621804093cf7438ba206ac4631aa10bcfcd8c6937f5e19654a104162896fa410de1e99d65c32d4dd36a517e54c8b8ba456245dd8031f113df97edc5c465",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 672
+        "at": "2026-12-01",
+        "durationMs": 416
       }
     },
     {
@@ -1190,7 +915,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -1225,8 +950,8 @@
         "sha512": "8e185c77a064c3fd30e01c9cbf16684940a21e8ab674936ca77f03aa611d51089da78116d04ffe0e55785f9436be9666aa3f1537a73b7057bb8b10997a2ea0bc",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 203
+        "at": "2026-12-01",
+        "durationMs": 233
       }
     },
     {
@@ -1241,7 +966,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -1273,8 +998,8 @@
         "sha512": "0223dba47c4652edc5db25ab05a12da0e36c1aa10508f1a7b2c35095142f6e95171c4d2518d18b8d9ef470f6f67c58fa1d99bbc122f2dc512df1bb296f3867ee",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 121
+        "at": "2026-12-01",
+        "durationMs": 183
       }
     },
     {
@@ -1289,7 +1014,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -1323,8 +1048,8 @@
         "sha512": "01416dc3f752ac12ff8e9b4c226c1625a9012a935d68522273586757f7051fa7a6a6baba9409b8a68708af9b544cf6a7b5970a763ffd5ac1c5c8eb48719552d7",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 133
+        "at": "2026-12-01",
+        "durationMs": 147
       }
     },
     {
@@ -1338,8 +1063,8 @@
         "downloadUrl": "https://apt.cercube.com/files/com.cercube.ios_6.4.2_iphoneos-arm64.deb"
       },
       "digestEvidence": {
-        "status": "matched",
-        "checkedAt": "2026-11-01",
+        "status": "recorded",
+        "checkedAt": "",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -1348,19 +1073,16 @@
         "digestFormat": true,
         "reachable": true
       },
-      "status": "pass",
+      "status": "warn",
       "fullVerification": {
         "url": "https://apt.cercube.com/files/com.cercube.ios_6.4.2_iphoneos-arm64.deb",
         "expectedSha256": "90466884cd675c6753df4bb90af063e8252539b22f403120710b576ef33d5d35",
         "expectedSha512": null,
         "expectedSize": 2056048,
-        "size": 2056048,
-        "sha256": "90466884cd675c6753df4bb90af063e8252539b22f403120710b576ef33d5d35",
-        "sha512": "28e9d317b34c9810b9b5f02863e98731fdb22459f1a76545e39c367264ec70b9abb091a7024368371bc032a97062419c185b5b272411eaddb340b78937c0bb9e",
-        "ok": true,
-        "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 206
+        "ok": false,
+        "detail": "verification unavailable: HTTP Error 404: Not Found",
+        "at": "2026-12-01",
+        "durationMs": 541
       }
     },
     {
@@ -1375,7 +1097,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -1413,8 +1135,8 @@
         "sha512": "8a3079f614dc1a53f8efa24183bac2e9844f74551ab0e06d9f66d9f144aa85b019b51282b209eb36746d309ff3b2801c493dfdbced02ba8bfca4e9a60124368f",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 316
+        "at": "2026-12-01",
+        "durationMs": 622
       }
     },
     {
@@ -1429,7 +1151,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -1464,8 +1186,8 @@
         "sha512": "6f781b6f9b52339e039c9d7f6ec4f0fc23f336742ef251f7b828b7ae26b4a98b7fbc1f61218a06a584431a16f24b813a7c7b3d7154de85435e7c87af36fff52c",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 190
+        "at": "2026-12-01",
+        "durationMs": 229
       }
     },
     {
@@ -1480,7 +1202,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -1521,8 +1243,8 @@
         "sha512": "e8d6889e63ec2e51bea388a16c862012c02953b98ddf10fd72d95fb2e80a59b9325a9175e02a0ad3c13bd13db1d35b271e37de6ac6d27b109fa1d0852205f810",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 408
+        "at": "2026-12-01",
+        "durationMs": 798
       }
     },
     {
@@ -1537,7 +1259,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -1569,8 +1291,8 @@
         "sha512": "27f3ab189f6b2858e834fef5faac978d7260bc241e52b772ecb7da21cdfeda4e1cf3f9fa920f21fac9bf2bb05e13c9e780479c4d1a63089d16f3c72e12067df8",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 200
+        "at": "2026-12-01",
+        "durationMs": 227
       }
     },
     {
@@ -1585,7 +1307,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -1622,8 +1344,8 @@
         "sha512": "8da37e1c4514c1a985c8c4d3e66bb4c8ec8bf0a3e187c3d0c566e5f403800151a492c024078f6c8ed4071a3eb41bf624f13cba1b0bf0697d40f436b2bb2b7bf3",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 156
+        "at": "2026-12-01",
+        "durationMs": 334
       }
     },
     {
@@ -1638,7 +1360,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -1674,8 +1396,8 @@
         "sha512": "b9f899daa5b6c55b8ce7c363d26b9f586242094228cc8da4906560730b051080bdf610872819ee072e7ee7902b3f0e1fef917a1238c23ec419d659168d0fa95f",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 485
+        "at": "2026-12-01",
+        "durationMs": 744
       }
     },
     {
@@ -1690,7 +1412,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -1724,8 +1446,8 @@
         "sha512": "dcae1e8d5e64ec03f21e2ffafed0d967acf27d2f512bf6631581f47a0e5ead9b324fa35a0b20ba8f582f16541baf751a77ed24dd800850863083d64b248ace38",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 311
+        "at": "2026-12-01",
+        "durationMs": 543
       }
     },
     {
@@ -1740,7 +1462,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -1774,8 +1496,8 @@
         "sha512": "19fcbb52203b4e47a788053bd35e561891d0b61e82ddcf5a2bce747f35fae7b9f968830ecce273f88d4ef69be9763292939dad14582131404d00a25381e15cb7",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 368
+        "at": "2026-12-01",
+        "durationMs": 523
       }
     },
     {
@@ -1790,7 +1512,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -1824,8 +1546,8 @@
         "sha512": "de035d1001710ea0f1d27147271f3fc7405305aa9922bfb0b0e137580b57530e4e465cc167e2794ca71f83835d701476acad833563a887abbad66238303ba413",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 146
+        "at": "2026-12-01",
+        "durationMs": 138
       }
     },
     {
@@ -1840,7 +1562,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -1876,8 +1598,8 @@
         "sha512": "94e51bc9e24a0a681399b6e3952c4a5ec9e1d41ac7c4f299459ab6ac9191dca98db8ddcf15aa51dc6f0682f95c79ae11515f2e71d8b0a449197644c35ea04a59",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 413
+        "at": "2026-12-01",
+        "durationMs": 510
       }
     },
     {
@@ -1892,7 +1614,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -1924,8 +1646,8 @@
         "sha512": "140a45606a67b89780d189efea5b80a1e0dfe6851201ddbb246cdf6b8bba62dbdfdd579f8cbd6a99f368b36649ca7425f7cb36a98cd86401d5b04b3330c14472",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 132
+        "at": "2026-12-01",
+        "durationMs": 181
       }
     },
     {
@@ -1940,7 +1662,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -1972,8 +1694,8 @@
         "sha512": "a4ef107c19f6d879a078ab9c2a8d0dc496a2f2692f37387605b85b69397d8bf4e6777bda67e3158c35ba12cab79f1406ff5a056e95ca0072dda7d3ab0614f20f",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 171
+        "at": "2026-12-01",
+        "durationMs": 222
       }
     },
     {
@@ -1988,7 +1710,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -2020,8 +1742,8 @@
         "sha512": "eec1669597ab1b81bc4328f6f001db8fc9db0e72649dc5e3a84a816f8e47756471f7281e7ea83997df4be8d5f84289988186d16a28117b3248a80b4e2a6c7800",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 159
+        "at": "2026-12-01",
+        "durationMs": 226
       }
     },
     {
@@ -2036,7 +1758,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -2068,8 +1790,8 @@
         "sha512": "a63ae726a67dc16c8c03facf99f1deed38c43656934fd0c441ecce1f68e56e553e23f155b231a22a4de142c18f779b6733f9317d1879f852da9fedad5789112b",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 294
+        "at": "2026-12-01",
+        "durationMs": 598
       }
     },
     {
@@ -2101,8 +1823,8 @@
         "expectedSize": 226667533,
         "ok": false,
         "detail": "verification unavailable: HTTP Error 404: Not Found",
-        "at": "2026-11-30",
-        "durationMs": 162
+        "at": "2026-12-01",
+        "durationMs": 101
       }
     },
     {
@@ -2117,7 +1839,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -2151,8 +1873,8 @@
         "sha512": "cf8ee14a0d2a8c362cfd42abeb47fd18e89daa0dc58d490a4716b4694be67f6c64b56b9298a1b018056435fe8e5a1ed68e998c2d41f5b9b396d61588ecc25275",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 207
+        "at": "2026-12-01",
+        "durationMs": 271
       }
     },
     {
@@ -2167,7 +1889,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -2201,8 +1923,8 @@
         "sha512": "b8be761302214dd28e48213caf43118d454d0c6c1495433bed490c8c37cd6656099f59362e02d19ce81682afaabcbf36b53f19101ea55670bc2270ff6ed59c2e",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 147
+        "at": "2026-12-01",
+        "durationMs": 201
       }
     },
     {
@@ -2217,7 +1939,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -2249,8 +1971,8 @@
         "sha512": "28206120f6e3ba4d3b33957ec9babf4d8768c78a996738b9905ded422680fa45091961dc9a3ab8a2e20971890bdd7ce3c71617eb9b2a7e4103ceddadd528dbc1",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 182
+        "at": "2026-12-01",
+        "durationMs": 192
       }
     },
     {
@@ -2282,8 +2004,8 @@
         "expectedSize": 148174542,
         "ok": false,
         "detail": "verification unavailable: HTTP Error 404: Not Found",
-        "at": "2026-11-30",
-        "durationMs": 98
+        "at": "2026-12-01",
+        "durationMs": 118
       }
     },
     {
@@ -2313,34 +2035,10 @@
         "expectedSha256": null,
         "expectedSha512": null,
         "expectedSize": 99818620,
-        "ipaInspection": {
-          "bundleIdentifier": "com.firecore.infuse",
-          "expectedBundleIdentifier": "com.firecore.infuse",
-          "status": "match",
-          "infoPath": "Payload/infuse.app/Info.plist",
-          "version": "8.5.9",
-          "build": "8.5.5799",
-          "minOSVersion": "18.0",
-          "privacyUsageDescriptions": {
-            "NSAppleMusicUsageDescription": "Please allow access in order to show iTunes videos.",
-            "NSBluetoothAlwaysUsageDescription": "Used to discover nearby Cast devices",
-            "NSBluetoothPeripheralUsageDescription": "Used for streaming media to external devices",
-            "NSCameraUsageDescription": "Used for scanning QR codes",
-            "NSFaceIDUsageDescription": "Used for unlocking your device when restrictions are enabled",
-            "NSLocalNetworkUsageDescription": "Used to discover network shares and Google Cast devices in your local network",
-            "NSMicrophoneUsageDescription": "Used for pairing with external devices",
-            "NSPhotoLibraryAddUsageDescription": "Used for saving QR code"
-          },
-          "declaredEntitlements": null,
-          "entitlementsNote": "Not present in a readable packaged plist"
-        },
-        "size": 99818620,
-        "sha256": "77975cfdb47c11e271f6e5a49647b2b0a75584e451fd5f20c6700b8fdcec77c6",
-        "sha512": "8c10eb0e1233348a7f1a84151397b4ae06a5eb1b48b2bfc6adf44f9d4922ec80ab1f65763690cedc6cf879925a087c0306b72217c2d4b9755817b902e893a920",
-        "ok": true,
-        "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 2194
+        "ok": false,
+        "detail": "verification unavailable: HTTP Error 404: Not Found",
+        "at": "2026-12-01",
+        "durationMs": 199
       }
     },
     {
@@ -2372,8 +2070,8 @@
         "expectedSize": 273276588,
         "ok": false,
         "detail": "verification unavailable: HTTP Error 404: Not Found",
-        "at": "2026-11-30",
-        "durationMs": 568
+        "at": "2026-12-01",
+        "durationMs": 289
       }
     },
     {
@@ -2405,8 +2103,8 @@
         "expectedSize": 241651824,
         "ok": false,
         "detail": "verification unavailable: HTTP Error 404: Not Found",
-        "at": "2026-11-30",
-        "durationMs": 149
+        "at": "2026-12-01",
+        "durationMs": 126
       }
     },
     {
@@ -2421,7 +2119,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -2458,8 +2156,8 @@
         "sha512": "6dabf01134b155334f7e8255873c908653a9b875475559bb3298c10bc056e120d05997e09da76a38ab8e3b331b07fd40fd1ea829c682bf389539558cfb9e0df0",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 323
+        "at": "2026-12-01",
+        "durationMs": 161
       }
     },
     {
@@ -2474,7 +2172,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -2508,8 +2206,8 @@
         "sha512": "1ab157d739677214df510f74171061b1bc8a6105cf698cf96d7ed9c504b537fc71b63eb0d66cbb60fa5f2f6dcf5a3e7333c3966fa3014bec28601751923cf955",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 192
+        "at": "2026-12-01",
+        "durationMs": 273
       }
     },
     {
@@ -2524,7 +2222,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -2556,8 +2254,8 @@
         "sha512": "dea33b6b22b75f68f204db98e183ff6c9ed4314d01acfb2513ab7d809470ebd874c365feb75adab0ec3e66b889b45948df26fc89a42d54a16b79a3c5cf882cf9",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 126
+        "at": "2026-12-01",
+        "durationMs": 184
       }
     },
     {
@@ -2572,7 +2270,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -2606,8 +2304,8 @@
         "sha512": "574baf5cdc115d8c7f686147b74e8d5565613004719f7e49cba87b4de76f6326ccb4124b3ad714d4dd91c1e7419eae2163ee3f44e4518260e53c37778905bde0",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 459
+        "at": "2026-12-01",
+        "durationMs": 718
       }
     },
     {
@@ -2622,7 +2320,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -2656,8 +2354,8 @@
         "sha512": "20a580e85b7bb8f187642a3b5d2ee14b9106a5d6056310912d7f1a4fbd4755d572485246bfe322dc2b6343d088557a7c74e8eb5163b50d7361f52053cfb36d88",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 200
+        "at": "2026-12-01",
+        "durationMs": 294
       }
     },
     {
@@ -2672,7 +2370,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -2704,8 +2402,8 @@
         "sha512": "5a3a4a929a3059066aa6675b7cc283f1147018c9acdcb117ec4dc721646f8c867e07c559baa30a0c234e27e2ac66b38ecc6a44517b45183bc082859bd6d2b8ce",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 158
+        "at": "2026-12-01",
+        "durationMs": 246
       }
     },
     {
@@ -2720,7 +2418,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -2752,8 +2450,8 @@
         "sha512": "4b1f5d4c05961f4ae73914c2e7adb0754fb00a2bc7cb52352e29a7fc3262728d2bd4fe66fef771089f8fbd7d167c5723894f0af0b58e5c7efbbb14353be881fa",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 142
+        "at": "2026-12-01",
+        "durationMs": 164
       }
     },
     {
@@ -2768,7 +2466,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -2831,8 +2529,8 @@
         "sha512": "2d61a82e88094e60be2f003c97dec6ecac7b405c5751ab7dffeb09c550c0a4946eb16adfdb5fa249c26e7cc2e99d60d179b57b5d0be79f929ddfd6ed84e95607",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 145
+        "at": "2026-12-01",
+        "durationMs": 165
       }
     },
     {
@@ -2847,7 +2545,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -2881,8 +2579,8 @@
         "sha512": "b7bcd146073aea4b7df214df363d685e89bc3973cab82aa994aee3e1a31da732a409b92af09564c5a9052f806cada2b11f8950d573bdabe83cd10bd0bf7dcc71",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 293
+        "at": "2026-12-01",
+        "durationMs": 414
       }
     },
     {
@@ -2897,7 +2595,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -2933,8 +2631,8 @@
         "sha512": "ec1f396595783c591f588193724800bdb4aa3ec1af7e0f913c51e1f7a207eb9675822e9079de412de0766497b81b1b29072d053f2b179ee3f78ac2c59e191b54",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 481
+        "at": "2026-12-01",
+        "durationMs": 1630
       }
     },
     {
@@ -2949,7 +2647,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -2988,8 +2686,8 @@
         "sha512": "8e3355e2aada07d02c4d607ab47060ee3d464801c2ced973704668f4351e9c47dfc5c36f760a22667be5ff088d837e1c535a04d0700ffcf21cc499d806b13793",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 959
+        "at": "2026-12-01",
+        "durationMs": 3241
       }
     },
     {
@@ -3003,8 +2701,8 @@
         "downloadUrl": "https://github.com/Mark02-2012/MaxMusic/releases/download/MaxMusic_9.37.2_2.4.1_%2893%29/MaxMusic_2.4.1_9.37.2.ipa"
       },
       "digestEvidence": {
-        "status": "matched",
-        "checkedAt": "2026-11-01",
+        "status": "recorded",
+        "checkedAt": "",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -3013,40 +2711,16 @@
         "digestFormat": true,
         "reachable": true
       },
-      "status": "pass",
+      "status": "warn",
       "fullVerification": {
         "url": "https://github.com/Mark02-2012/MaxMusic/releases/download/MaxMusic_9.37.2_2.4.1_%2893%29/MaxMusic_2.4.1_9.37.2.ipa",
         "expectedSha256": "ac9e50e355d6911d01ec31dd405b7ca361490499b91cb68c988fe72427b34413",
         "expectedSha512": null,
         "expectedSize": 106518711,
-        "ipaInspection": {
-          "bundleIdentifier": "com.google.ios.youtubemusic",
-          "expectedBundleIdentifier": "com.google.ios.youtubemusic",
-          "status": "match",
-          "infoPath": "Payload/YouTubeMusic.app/Info.plist",
-          "version": "9.37.2",
-          "build": "9.37.2",
-          "minOSVersion": "16.0",
-          "privacyUsageDescriptions": {
-            "NSBluetoothAlwaysUsageDescription": "YouTube Music uses Bluetooth to locate and connect to Chromecast and other devices.",
-            "NSBluetoothPeripheralUsageDescription": "YouTube Music uses Bluetooth to locate and connect to Chromecast and other devices.",
-            "NSCameraUsageDescription": "To take a profile picture, allow YouTube Music to access your camera.",
-            "NSContactsUsageDescription": "This will allow you to invite your family into your membership plan.",
-            "NSLocalNetworkUsageDescription": "Access to your network allows YouTube Music to discover and connect to devices such as your TV.",
-            "NSMicrophoneUsageDescription": "This lets you include audio with your videos.",
-            "NSPhotoLibraryAddUsageDescription": "To save images, allow YouTube Music to access your photo library.",
-            "NSPhotoLibraryUsageDescription": "To choose a profile picture, allow YouTube Music to access your photos."
-          },
-          "declaredEntitlements": null,
-          "entitlementsNote": "Not present in a readable packaged plist"
-        },
-        "size": 106518711,
-        "sha256": "ac9e50e355d6911d01ec31dd405b7ca361490499b91cb68c988fe72427b34413",
-        "sha512": "354d547a9f48087cd3a2af9d850fa017d6b3c0dd3948fd3d54cce95112bab658f50869db7a8341cac24b4b04a3e4df194c2706ca11833b03e74ea27a3def1023",
-        "ok": true,
-        "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 616
+        "ok": false,
+        "detail": "verification unavailable: HTTP Error 404: Not Found",
+        "at": "2026-12-01",
+        "durationMs": 181
       }
     },
     {
@@ -3061,7 +2735,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -3103,8 +2777,8 @@
         "sha512": "22c467318a245a81a3e4b95f8eddfdfc57d785f22f82ed9726c6a3b23ee2ffdb95765d255bd080ca5ab2d905d5c6072d92f7dd21ec64e82ecac29f2f2ed27e17",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 1543
+        "at": "2026-12-01",
+        "durationMs": 2101
       }
     },
     {
@@ -3136,8 +2810,8 @@
         "expectedSize": 125027873,
         "ok": false,
         "detail": "verification unavailable: HTTP Error 404: Not Found",
-        "at": "2026-11-30",
-        "durationMs": 98
+        "at": "2026-12-01",
+        "durationMs": 117
       }
     },
     {
@@ -3152,7 +2826,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -3184,8 +2858,8 @@
         "sha512": "6d94b07f6e47f9a65adfc88114882633a7da181d7dca3fe7d3cd49140479a47e11d9a62a0ed902d5ede7d7a0e276e9245f34e5423944ab6ef20e41df20fa4a89",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 155
+        "at": "2026-12-01",
+        "durationMs": 201
       }
     },
     {
@@ -3200,7 +2874,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -3239,8 +2913,8 @@
         "sha512": "f361cfb38a733855a4b11430ca098ac35d7adb5826740206c3d53c1f2c03fba19d76dcb73709f81038b5d66a71fb9b8c903632bf0ca118c4d255a21dc3832e31",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 315
+        "at": "2026-12-01",
+        "durationMs": 447
       }
     },
     {
@@ -3270,43 +2944,10 @@
         "expectedSha256": null,
         "expectedSha512": null,
         "expectedSize": 126239167,
-        "ipaInspection": {
-          "bundleIdentifier": "com.facebook.Messenger",
-          "expectedBundleIdentifier": "com.facebook.Messenger",
-          "status": "match",
-          "infoPath": "Payload/Messenger.app/Info.plist",
-          "version": "585.0.0",
-          "build": "1101076820",
-          "minOSVersion": "15.1",
-          "privacyUsageDescriptions": {
-            "NSAppleMusicUsageDescription": "This lets you play Apple Music tracks, add tracks to your music library, and more.",
-            "NSBluetoothAlwaysUsageDescription": "This makes some features work with bluetooth accessories.",
-            "NSBluetoothPeripheralUsageDescription": "This makes some features work with bluetooth accessories.",
-            "NSCalendarsUsageDescription": "This will let Messenger sync events you're hosting or attending to your calendar.",
-            "NSCalendarsWriteOnlyAccessUsageDescription": "This will let Messenger sync events you're hosting or attending to your calendar.",
-            "NSCameraUsageDescription": "Messenger uses your device’s camera so you can do things like take photos, record and stream videos, make video calls, and create and use filters and effects.",
-            "NSContactsUsageDescription": "Allowing access to your address book helps you see the contacts you can choose to add and helps us provide a better service.",
-            "NSFaceIDUsageDescription": "Messenger uses Face ID to unlock the app.",
-            "NSLocationAlwaysAndWhenInUseUsageDescription": "This makes some features work, enables location sharing with friends, and more.",
-            "NSLocationAlwaysUsageDescription": "This makes some features work, enables location sharing with friends, and more.",
-            "NSLocationUsageDescription": "Messenger uses this to provide more relevant and personalized experiences, like live location sharing and suggesting local places.",
-            "NSLocationWhenInUseUsageDescription": "Messenger uses this to provide more relevant and personalized experiences, like live location sharing and suggesting local places.",
-            "NSMicrophoneUsageDescription": "Messenger uses your device’s microphone so you can do things like record video with sound, make voice and video calls, and create voice messages.",
-            "NSPhotoLibraryAddUsageDescription": "This lets you do things like save to your camera roll and enables other features for photos and videos.",
-            "NSPhotoLibraryUsageDescription": "Messenger uses your device’s photo library from your camera roll so you can do things like share photos and videos.",
-            "NSSiriUsageDescription": "This lets you use Siri to do things like make calls and read messages.",
-            "NSSpeechRecognitionUsageDescription": "Messenger will use speech recognition to detect your confirmation."
-          },
-          "declaredEntitlements": null,
-          "entitlementsNote": "Not present in a readable packaged plist"
-        },
-        "size": 126239167,
-        "sha256": "cda83293201b0755e6f9058b6a89b2490044c7d115035a277b111340618f20f0",
-        "sha512": "175d7d31cf57961744c84846248f3268fde9eddc5450f0956e9058eab5d5bfb98d77690f82830d110eec0b6bdf5e30ba9f944d49585de0609755802fc5424e4a",
-        "ok": true,
-        "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 3974
+        "ok": false,
+        "detail": "verification unavailable: HTTP Error 404: Not Found",
+        "at": "2026-12-01",
+        "durationMs": 102
       }
     },
     {
@@ -3321,7 +2962,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -3353,8 +2994,8 @@
         "sha512": "ad210c958585f232be505b246b04eebaf66cb803ce0e968ed7bb3573c2be30239f0d1ebb98ed2077f7bc23de48e8463774e0e3616b754c9a0c43aba4a5028b93",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 115
+        "at": "2026-12-01",
+        "durationMs": 156
       }
     },
     {
@@ -3369,7 +3010,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -3401,8 +3042,8 @@
         "sha512": "4ac8fecf74fa063cf78924c8eeec50d404f470b56e79f58485942400927f99db6c0f915c1fbbe452d82f58ba3e5c29739bf5c26cfc5506de27e1a2f22f620f34",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 185
+        "at": "2026-12-01",
+        "durationMs": 197
       }
     },
     {
@@ -3417,7 +3058,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -3449,8 +3090,8 @@
         "sha512": "7ad545178f8136e064f6c33c471fe11a4e89e5ee5d6e60a708c73bb526e033568779c6bdad5ec9aa75a0379106940fafa29717307ea647bff313b751b046ca76",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 335
+        "at": "2026-12-01",
+        "durationMs": 830
       }
     },
     {
@@ -3465,7 +3106,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -3509,8 +3150,8 @@
         "sha512": "fdc31b4b395a5144b07f112da9baf5fe33d3f69459c7ad918016dd3b471235df58102cb55a27d3d91768f935830416d61d922856eaa94a088d52421815eb4397",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 2893
+        "at": "2026-12-01",
+        "durationMs": 2322
       }
     },
     {
@@ -3540,34 +3181,10 @@
         "expectedSha256": null,
         "expectedSha512": null,
         "expectedSize": 227577628,
-        "ipaInspection": {
-          "bundleIdentifier": "com.soundcloud.TouchApp",
-          "expectedBundleIdentifier": "com.soundcloud.TouchApp",
-          "status": "match",
-          "infoPath": "Payload/SoundCloud.app/Info.plist",
-          "version": "8.84.0",
-          "build": "1262316",
-          "minOSVersion": "16.4",
-          "privacyUsageDescriptions": {
-            "NSBluetoothPeripheralUsageDescription": "SoundCloud would like to use bluetooth.",
-            "NSCameraUsageDescription": "bla-bla-bla",
-            "NSLocalNetworkUsageDescription": "SoundCloud uses the local network to discover Cast-enabled devices on your WiFi network.",
-            "NSMicrophoneUsageDescription": "SoundCloud would like to use the microphone.",
-            "NSPhotoLibraryAddUsageDescription": "SoundCloud would like to access the photos library.",
-            "NSPhotoLibraryUsageDescription": "SoundCloud would like to store a photo.",
-            "NSSiriUsageDescription": "SoundCloud would like to use Siri",
-            "NSUserTrackingUsageDescription": "This helps us personalize your tracks and show ads that match your energy."
-          },
-          "declaredEntitlements": null,
-          "entitlementsNote": "Not present in a readable packaged plist"
-        },
-        "size": 227577628,
-        "sha256": "ebf631e0b830f5dd54574cbd7d3919f0b019ac5a346892217063038b7a231eeb",
-        "sha512": "09c5a98853b6affed46b8b50d6c7e602f0269071cc527238ee60d8136f54b1b95962f4eb827a1f160157c5c3ca56e467708634f8c72beb29b59fbc2915f25216",
-        "ok": true,
-        "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 4616
+        "ok": false,
+        "detail": "verification unavailable: HTTP Error 404: Not Found",
+        "at": "2026-12-01",
+        "durationMs": 101
       }
     },
     {
@@ -3582,7 +3199,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -3627,8 +3244,8 @@
         "sha512": "858cd635f85f6740882dd60391fb8a0b9e703ea2ab1e787746d7d409cd9cdfcf7b59c893d71d9349a678337b0b2957da96b18cd2db3347994e651baa0adf85ca",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 559
+        "at": "2026-12-01",
+        "durationMs": 1724
       }
     },
     {
@@ -3643,7 +3260,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -3677,8 +3294,8 @@
         "sha512": "73fdf280e59ad4af3a7c2d73e27ada6e4c0dfece4eb13f098411d68e3f10eec48b07ceb54a4c4c4429a789bb30f658424deda1df50aec0320c634b215b293dfb",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 351
+        "at": "2026-12-01",
+        "durationMs": 628
       }
     },
     {
@@ -3693,7 +3310,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -3727,8 +3344,8 @@
         "sha512": "5e159afc854537f5f93c47105853987cc367eb978f657ec4ade34905929b90a5b9d463ef55cc430b8eecf761148312830d1e97a0cfc25c33ebc1c9ce62a366a8",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 221
+        "at": "2026-12-01",
+        "durationMs": 281
       }
     },
     {
@@ -3743,7 +3360,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -3779,8 +3396,8 @@
         "sha512": "cdf81fbb9ce916959e021f4b82f334d51dbb369ba0680b4c9be67097b84556776a973cea5365ea5afd4ce85720905ca35fe2d234b40e83e3656501b11617b55c",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 539
+        "at": "2026-12-01",
+        "durationMs": 581
       }
     },
     {
@@ -3795,7 +3412,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -3829,8 +3446,8 @@
         "sha512": "eaf03894cad1e73207f2c1d20be679621fee4aaf34384e8f3fa04d1eed5081fc12f00a44dd1eca78f2fd0cf016d107a4c5fb1ec272d657a02ae2bd69b7b5c34f",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 367
+        "at": "2026-12-01",
+        "durationMs": 836
       }
     },
     {
@@ -3845,7 +3462,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -3879,8 +3496,8 @@
         "sha512": "b9e6fa3b4274c85c4fd4bd6f2ececc975c8e5a639c9c2a5dfcb499489cd0b0183707d881fbec2f592af4cdd67eb21152f786a4e312dc2fb3ba28c3e01449273d",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 161
+        "at": "2026-12-01",
+        "durationMs": 194
       }
     },
     {
@@ -3895,7 +3512,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -3927,8 +3544,8 @@
         "sha512": "4ae7dfc99bea24ae36f4ad6dca96c56adc35f68dccaff4dd74b1e664f1c19d90e66d4923b7666b2287fb745ebb8adb79058250c4a5f6fe2c66a631139742128c",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 330
+        "at": "2026-12-01",
+        "durationMs": 424
       }
     },
     {
@@ -3943,7 +3560,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -3975,8 +3592,8 @@
         "sha512": "cf08a15ef69cc1aae07f1a8419d13b6f68e6b343da47f60d170a851089d07a58a55a08a5fccf2da7b8100a0f06dce67959fd16575ea74b6cece3b0acdb41bfc4",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 186
+        "at": "2026-12-01",
+        "durationMs": 276
       }
     },
     {
@@ -3991,7 +3608,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -4029,8 +3646,8 @@
         "sha512": "c10c6ee4a48e64c1e161bf376b8cd5810e37e68b361ea1f2312bfdaf148725521cb0d71725e0291f0233395951ae0acdf7aba9aa533f26671ea1e68a07b24928",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 304
+        "at": "2026-12-01",
+        "durationMs": 613
       }
     },
     {
@@ -4045,7 +3662,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -4088,8 +3705,8 @@
         "sha512": "7a219752c6fdd3a7a810dce4c0d65b819e84ae471c1d542f17dc837270069b7678084c02391c4305449814488354953ba938e29e80605ca91b20c1934769ce36",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 4289
+        "at": "2026-12-01",
+        "durationMs": 5387
       }
     },
     {
@@ -4104,7 +3721,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -4139,8 +3756,8 @@
         "sha512": "5b05320c98c9fd83f6021cd9b97dcbaaeecc061b462399cefa2a7cae3762641b96841e4b672e96b6b2bdbab1c36d60f5e841aa5de2e75992fe682b5aabdae703",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 167
+        "at": "2026-12-01",
+        "durationMs": 232
       }
     },
     {
@@ -4155,7 +3772,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -4189,8 +3806,8 @@
         "sha512": "76bf59f8139c3e172d2fa6ce65ff63f17268f9a7b924714fa14076e63ed35c1874cd52dae727bd5206bd13e13c08024812992d20824516425314ba19f0e90e01",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 179
+        "at": "2026-12-01",
+        "durationMs": 355
       }
     },
     {
@@ -4205,7 +3822,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -4237,8 +3854,8 @@
         "sha512": "62b579db2527091424b18b50ae6a63789e481bcfc6137fd12e7501f732cd63f6da61c18be3e981d90f275641bec60068ae8a2ee4c4a8a488bbac2936af3d4dd7",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 198
+        "at": "2026-12-01",
+        "durationMs": 206
       }
     },
     {
@@ -4253,7 +3870,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -4285,8 +3902,8 @@
         "sha512": "54d29bafd79f765d9db18f7d928bad0b72e2be74d9b8d7b2a45ede142b21e07b0012f12f0aacf482716cee31d6ce591099c1f3a9f97a6f7277a6a9b08676393a",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 293
+        "at": "2026-12-01",
+        "durationMs": 281
       }
     },
     {
@@ -4301,7 +3918,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -4346,8 +3963,8 @@
         "sha512": "7d3f1eeb033a1978f2a00c672593b60dabeba334e31ca1b9c824fade353d5f62351de4e578e8bd7ac2bd52b7c0cdf484d717fe8fa485a9a36ab1d6efe66a535b",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 480
+        "at": "2026-12-01",
+        "durationMs": 817
       }
     },
     {
@@ -4362,7 +3979,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -4403,8 +4020,8 @@
         "sha512": "610901383abc4d7e0f89a77279c443e0282f63017f8496aec780682b9afd29cfa033b9bbbabf5d7d34507ef39bb1723e62da5966984e5351e6c504d4c19fe666",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 607
+        "at": "2026-12-01",
+        "durationMs": 1112
       }
     },
     {
@@ -4419,7 +4036,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -4457,8 +4074,8 @@
         "sha512": "69ef07651b7089e16d66c4f12d15d54741d74d363cfd907999b24b86c6392dbf558d14042f9409d5dabd96fbc34b4d539448719262e6c2eea0bf025d1800024a",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 550
+        "at": "2026-12-01",
+        "durationMs": 1753
       }
     },
     {
@@ -4490,8 +4107,8 @@
         "expectedSize": 359508400,
         "ok": false,
         "detail": "verification unavailable: HTTP Error 404: Not Found",
-        "at": "2026-11-30",
-        "durationMs": 94
+        "at": "2026-12-01",
+        "durationMs": 96
       }
     },
     {
@@ -4505,8 +4122,8 @@
         "downloadUrl": "https://source.ryuksign.com/ipas/959abf1407579dbd3f46.ipa"
       },
       "digestEvidence": {
-        "status": "matched",
-        "checkedAt": "2026-11-01",
+        "status": "recorded",
+        "checkedAt": "",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -4515,47 +4132,16 @@
         "digestFormat": true,
         "reachable": true
       },
-      "status": "pass",
+      "status": "warn",
       "fullVerification": {
         "url": "https://source.ryuksign.com/ipas/959abf1407579dbd3f46.ipa",
         "expectedSha256": "5e365019d7bf29b3a4ee3064b45f86876c878c52c960daa370b2092328871f9d",
         "expectedSha512": null,
         "expectedSize": 267074754,
-        "ipaInspection": {
-          "bundleIdentifier": "com.burbn.instagram",
-          "expectedBundleIdentifier": "com.burbn.instagram",
-          "status": "match",
-          "infoPath": "Payload/Instagram.app/Info.plist",
-          "version": "410.1.0",
-          "build": "849447290",
-          "minOSVersion": "15.0",
-          "privacyUsageDescriptions": {
-            "NSBluetoothAlwaysUsageDescription": "This allows your phone to find and connect to the glasses using a Bluetooth connection.",
-            "NSCalendarsUsageDescription": "This will let Instagram sync events to your calendar.",
-            "NSCalendarsWriteOnlyAccessUsageDescription": "This will let Instagram sync events to your calendar.",
-            "NSCameraUsageDescription": "Instagram uses your device's camera to do things like help you take photos, record videos and use effects.",
-            "NSContactsUsageDescription": "Instagram will use your contacts to suggest people and things you care about, and offer a better service. Your contacts will be periodically synced and securely stored on Instagram’s servers.",
-            "NSFaceIDUsageDescription": "Enable Face ID for quick and secure authentication on Instagram.",
-            "NSFocusStatusUsageDescription": "This allows Instagram to check to see if you’ve been missing notifications from friends. You can always change this later in settings.",
-            "NSLocalNetworkUsageDescription": "Used to discover and connect to compatible streaming devices on your Wi-Fi network.",
-            "NSLocationAlwaysAndWhenInUseUsageDescription": "Instagram uses this to make some features work, personalize content and help people find places. You can change your preferences at any time in your device settings.",
-            "NSLocationUsageDescription": "Instagram uses this to make some features work, personalize content and help people find places. You can change your preferences at any time in your device settings.",
-            "NSLocationWhenInUseUsageDescription": "Instagram uses this to make some features work, personalize content and help people find places. You can change your preferences at any time in your device settings.",
-            "NSMicrophoneUsageDescription": "Instagram uses your device's microphone to do things like help you record videos and preview audio effects.",
-            "NSPhotoLibraryAddUsageDescription": "This lets you save photos and videos to your Camera Roll.",
-            "NSPhotoLibraryUsageDescription": "Instagram uses access to your camera roll to do things like help you share photos and videos to Instagram, apply effects and suggest photos and videos to share.",
-            "NSUserTrackingUsageDescription": "This helps Instagram personalize ads we show you."
-          },
-          "declaredEntitlements": null,
-          "entitlementsNote": "Not present in a readable packaged plist"
-        },
-        "size": 267074754,
-        "sha256": "5e365019d7bf29b3a4ee3064b45f86876c878c52c960daa370b2092328871f9d",
-        "sha512": "9df7f3f6306316cd2d7166dcb5b4f35649b4095e8623e6442d41b28488d7f221671a0ec8fb428171039cdafde453139be415b654af6fc3391187793543feb440",
-        "ok": true,
-        "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 46210
+        "ok": false,
+        "detail": "verification unavailable: HTTP Error 404: Not Found",
+        "at": "2026-12-01",
+        "durationMs": 411
       }
     },
     {
@@ -4570,7 +4156,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -4618,8 +4204,8 @@
         "sha512": "5fc95cdafc8030ee19dd56e550f4f925c84ad7b06128ec39d29c91d864f8e31f33873e5f3a10b6d138b3bc03d24e7336e3a8db32ae4ebdd76ba7143da41f29ac",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 21640
+        "at": "2026-12-01",
+        "durationMs": 17469
       }
     },
     {
@@ -4634,7 +4220,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -4669,8 +4255,8 @@
         "sha512": "2bb984e4ea908ad94c4bb48d9658bbdadaf097390910736e2a8d3e62f7703d1ae01ce2e392477ac35a33fe3e5700fd1086f24f064fd396b251987efe9353ee47",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 343
+        "at": "2026-12-01",
+        "durationMs": 541
       }
     },
     {
@@ -4685,7 +4271,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -4720,8 +4306,8 @@
         "sha512": "0594d95904f7a4bd548cb4d7c520009d0c116a6e8c65ac94e43f416e75ad63763cccb3533c0cca530cf0a132034c914b3748bcad88b4a8ce45efceb3720e2e29",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 135
+        "at": "2026-12-01",
+        "durationMs": 168
       }
     },
     {
@@ -4736,7 +4322,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -4772,8 +4358,8 @@
         "sha512": "ad9e3d31d4b9689a9766f5471ac46c3caa718483d47912ca65c686f490dd98efafb6dde16b5424da4e8158a41863b4b3c36dc64af9d9e990cd283a191859a9e5",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 135
+        "at": "2026-12-01",
+        "durationMs": 196
       }
     },
     {
@@ -4788,7 +4374,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -4820,8 +4406,8 @@
         "sha512": "a6a6b3d868d5ba0819186a14ebdf82ea79d424e5c0b52a8ebf98c414b3234503776aba89f35a1c2c843fe034c187df14a5df45c0a89fedf74586ba9185b19141",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 191
+        "at": "2026-12-01",
+        "durationMs": 260
       }
     },
     {
@@ -4836,7 +4422,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -4870,8 +4456,8 @@
         "sha512": "9740f9385c5e8e82b056dc3637e3c82a49f096ad4278ce3537f3e2283dcb641143bb26287f0e9560d20b4a77151a6ab9d01d5849545bf07b83225134de1531db",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 242
+        "at": "2026-12-01",
+        "durationMs": 349
       }
     },
     {
@@ -4886,7 +4472,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -4936,8 +4522,8 @@
         "sha512": "41e1abdcc0b2813c7cdaac2e32370a0ce7d1bb0fffeb0bcae5d35b2d573d1e5c70e5924996cb0cc3fb99e90dcd472ee65f93bce8b4fa6c7bf25ad230c79bb8bc",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 370
+        "at": "2026-12-01",
+        "durationMs": 732
       }
     },
     {
@@ -4952,7 +4538,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -4984,8 +4570,41 @@
         "sha512": "ab2f66dad9c37d9851f56f76e0e2c86e213234c653fe250207de720232976a464abe172753bebe319540c124a371687e831fd8023acd2004e848414a2198fb4d",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 157
+        "at": "2026-12-01",
+        "durationMs": 162
+      }
+    },
+    {
+      "slug": "sparkle",
+      "name": "Sparkle",
+      "asset": {
+        "sha256": null,
+        "size": 351776283,
+        "releaseId": "453.0.0",
+        "source": "altstore",
+        "downloadUrl": "https://pub-dd800571175348b6a2745b3396360028.r2.dev/Instagram-453.0.0-Sparkle.ipa"
+      },
+      "digestEvidence": {
+        "status": "unavailable",
+        "checkedAt": "",
+        "origin": "unconfirmed"
+      },
+      "checks": {
+        "sizePositive": true,
+        "installable": true,
+        "digestFormat": true,
+        "reachable": true
+      },
+      "status": "warn",
+      "fullVerification": {
+        "url": "https://pub-dd800571175348b6a2745b3396360028.r2.dev/Instagram-453.0.0-Sparkle.ipa",
+        "expectedSha256": null,
+        "expectedSha512": null,
+        "expectedSize": 351776283,
+        "ok": false,
+        "detail": "verification unavailable: HTTP Error 404: Not Found",
+        "at": "2026-12-01",
+        "durationMs": 98
       }
     },
     {
@@ -5000,7 +4619,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -5036,8 +4655,8 @@
         "sha512": "d7d6bdf00fba641caa471bd67609dcd6f20c1e546ba311e52ecaf32e06823bd14e2734fe963125b2753092b39f7e6f8bd685cdffb6d8f342f8c5a56fef90c2b1",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 371
+        "at": "2026-12-01",
+        "durationMs": 323
       }
     },
     {
@@ -5052,7 +4671,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -5088,8 +4707,8 @@
         "sha512": "caab9e0ab888ef060f88509d12f767670c56b1e2005805930991b966a4d3faebdacd17e947fb5e460e28ad3fd3303cae3c9996b9553b792ad0f7feafdec94a07",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 283
+        "at": "2026-12-01",
+        "durationMs": 338
       }
     },
     {
@@ -5104,7 +4723,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -5138,8 +4757,8 @@
         "sha512": "96219cff85292978f56c14aebae9de07b298b91f89db9f7eaebf8abef36db947e44e0fd4008f175c2914d6058e5398b82ed3582cc103c097e203e2f340237651",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 147
+        "at": "2026-12-01",
+        "durationMs": 216
       }
     },
     {
@@ -5171,8 +4790,8 @@
         "expectedSize": 13543234,
         "ok": false,
         "detail": "verification unavailable: HTTP Error 404: Not Found",
-        "at": "2026-11-30",
-        "durationMs": 641
+        "at": "2026-12-01",
+        "durationMs": 160
       }
     },
     {
@@ -5187,7 +4806,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -5221,8 +4840,8 @@
         "sha512": "0761476a63c84cf928a854bcdc0e60439ee83914068801ccd35b3437a060564b18ec5a8cbe95630f3374ba0e5aab23b383847e4f9c13664438bb7e403b6dc510",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 157
+        "at": "2026-12-01",
+        "durationMs": 274
       }
     },
     {
@@ -5237,7 +4856,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -5277,8 +4896,41 @@
         "sha512": "81bc2c15bae762656b2414b169f2fb115b93e2eb5258ba47f739adb81985e5a784fba45a019d6188be33ec60718b69b8f1497d621b5f557fb48645c9a564f6f4",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 836
+        "at": "2026-12-01",
+        "durationMs": 816
+      }
+    },
+    {
+      "slug": "swiftgram",
+      "name": "Swiftgram",
+      "asset": {
+        "sha256": null,
+        "size": 86204831,
+        "releaseId": "13.1.1",
+        "source": "altstore",
+        "downloadUrl": "https://pub-dd800571175348b6a2745b3396360028.r2.dev/Swiftgram-13.1.1-TF-MxGram.ipa"
+      },
+      "digestEvidence": {
+        "status": "unavailable",
+        "checkedAt": "",
+        "origin": "unconfirmed"
+      },
+      "checks": {
+        "sizePositive": true,
+        "installable": true,
+        "digestFormat": true,
+        "reachable": true
+      },
+      "status": "warn",
+      "fullVerification": {
+        "url": "https://pub-dd800571175348b6a2745b3396360028.r2.dev/Swiftgram-13.1.1-TF-MxGram.ipa",
+        "expectedSha256": null,
+        "expectedSha512": null,
+        "expectedSize": 86204831,
+        "ok": false,
+        "detail": "verification unavailable: HTTP Error 404: Not Found",
+        "at": "2026-12-01",
+        "durationMs": 102
       }
     },
     {
@@ -5293,7 +4945,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -5327,8 +4979,8 @@
         "sha512": "b2d36898f77b3a24572ce7e83a84f4a36ca9a677eafe1f038298808f1b369df80fce691177be4a6b767ddeeba9c0953428786419689daca13cae5b143dec1692",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 491
+        "at": "2026-12-01",
+        "durationMs": 1698
       }
     },
     {
@@ -5343,7 +4995,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -5375,8 +5027,8 @@
         "sha512": "820f3380770221fe75100fb23d404515f1357040eb25f91cf33d7a3570009da15efa44d942ded28b476a06864a570b583e5046342c007df20df3fc6a249a8aca",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 167
+        "at": "2026-12-01",
+        "durationMs": 249
       }
     },
     {
@@ -5391,7 +5043,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -5423,8 +5075,41 @@
         "sha512": "18533b18dce92b71888ac60f9610f18ba105732b723593e804aa1cb9eb160cf467b864aeba951f8c89be69f9a234b51860bd116ab8cf6b6901869d35a2049744",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 252
+        "at": "2026-12-01",
+        "durationMs": 351
+      }
+    },
+    {
+      "slug": "telegram-mxgram",
+      "name": "Telegram MxGram",
+      "asset": {
+        "sha256": null,
+        "size": 88831869,
+        "releaseId": "13.1.1",
+        "source": "altstore",
+        "downloadUrl": "https://pub-dd800571175348b6a2745b3396360028.r2.dev/Telegram-13.1.1-MxGram.ipa"
+      },
+      "digestEvidence": {
+        "status": "unavailable",
+        "checkedAt": "",
+        "origin": "unconfirmed"
+      },
+      "checks": {
+        "sizePositive": true,
+        "installable": true,
+        "digestFormat": true,
+        "reachable": true
+      },
+      "status": "warn",
+      "fullVerification": {
+        "url": "https://pub-dd800571175348b6a2745b3396360028.r2.dev/Telegram-13.1.1-MxGram.ipa",
+        "expectedSha256": null,
+        "expectedSha512": null,
+        "expectedSize": 88831869,
+        "ok": false,
+        "detail": "verification unavailable: HTTP Error 404: Not Found",
+        "at": "2026-12-01",
+        "durationMs": 123
       }
     },
     {
@@ -5454,37 +5139,10 @@
         "expectedSha256": null,
         "expectedSha512": null,
         "expectedSize": 230659970,
-        "ipaInspection": {
-          "bundleIdentifier": "com.burbn.barcelona",
-          "expectedBundleIdentifier": "com.burbn.barcelona",
-          "status": "match",
-          "infoPath": "Payload/Threads.app/Info.plist",
-          "version": "453.0.0",
-          "build": "1098859560",
-          "minOSVersion": "16.3",
-          "privacyUsageDescriptions": {
-            "NSAppleMusicUsageDescription": "Threads uses Apple Music access to connect your account and add songs you discover to your music library.",
-            "NSCameraUsageDescription": "Threads uses your camera to do things like help you take photos when posting.",
-            "NSContactsUsageDescription": "This helps you and others find your friends and more.",
-            "NSLocationAlwaysAndWhenInUseUsageDescription": "Select \"Always Allow\" to make some features work. You can change this anytime in Settings.",
-            "NSLocationAlwaysUsageDescription": "Select \"Always Allow\" to make some features work. You can change this anytime in Settings.",
-            "NSLocationUsageDescription": "Select ok to make some features work. You can change this anytime in Settings.",
-            "NSLocationWhenInUseUsageDescription": "Your location will be used to show places nearby, allowing you to tag a place on your post.",
-            "NSMicrophoneUsageDescription": "Threads uses your microphone to do things like help you record audio when posting.",
-            "NSMotionUsageDescription": "This makes some features work. You can always change this later in Settings.",
-            "NSPhotoLibraryAddUsageDescription": "This lets you save photos and videos to your Camera Roll.",
-            "NSPhotoLibraryUsageDescription": "This lets you share photos from your library and save photos to your Camera Roll."
-          },
-          "declaredEntitlements": null,
-          "entitlementsNote": "Not present in a readable packaged plist"
-        },
-        "size": 230659970,
-        "sha256": "ddf0df5dc4ba2ee88f7d90dbfc2624f12c766c3f5dc3547c5264c4714079ef13",
-        "sha512": "d1401a08dae234fcef00127cc39c44f6ccc42eefff021f5b5fdf6bbe2a114b0cd66568626cb4062566634c1b440d11f279b01168de334fb76a6b531f642b493b",
-        "ok": true,
-        "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 4617
+        "ok": false,
+        "detail": "verification unavailable: HTTP Error 404: Not Found",
+        "at": "2026-12-01",
+        "durationMs": 109
       }
     },
     {
@@ -5499,7 +5157,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -5534,8 +5192,8 @@
         "sha512": "70e7264bab856ca3b9269db726d24d6bce412347ca6457acbbbe22f3d168176057364d8afa374a2300d60f238c7951f2f43939b867456140793b1a1a2af425fc",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 174
+        "at": "2026-12-01",
+        "durationMs": 317
       }
     },
     {
@@ -5550,7 +5208,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -5582,8 +5240,8 @@
         "sha512": "dd1675cc192918ccb849a3a696fb7cae6a597eebecd186b865d06ceae10348e08738178455f46e159b8db1d1dae66e5dd2d438549373eafc89a616a36f48d7f6",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 145
+        "at": "2026-12-01",
+        "durationMs": 181
       }
     },
     {
@@ -5598,7 +5256,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -5632,7 +5290,7 @@
         "sha512": "1117f12d5e705038c1f650908041445b6542d2b3b5aeda1f2b44002be9945987f94e28ec24cc5971a1bac661ff59503ca2a76ced27c782fb4961ba21d695a75f",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
+        "at": "2026-12-01",
         "durationMs": 143
       }
     },
@@ -5663,61 +5321,43 @@
         "expectedSha256": null,
         "expectedSha512": null,
         "expectedSize": 489770030,
-        "ipaInspection": {
-          "bundleIdentifier": "com.zhiliaoapp.musically",
-          "expectedBundleIdentifier": "com.zhiliaoapp.musically",
-          "status": "match",
-          "infoPath": "Payload/TikTok.app/Info.plist",
-          "version": "47.4.0",
-          "build": "474032",
-          "minOSVersion": "15.0",
-          "privacyUsageDescriptions": {
-            "NSAppleMusicUsageDescription": "To select sound from your library, allow us to access your Apple Music.",
-            "NSBluetoothAlwaysUsageDescription": "This will allow \"TikTok\" to find and connect to Bluetooth accessories. This app may also use Bluetooth to connect with nearby devices.",
-            "NSBluetoothPeripheralUsageDescription": "This will allow \"TikTok\" to find and connect to Bluetooth accessories. This app may also use Bluetooth to connect with nearby devices.",
-            "NSCalendarsUsageDescription": "Add events to your device calendar to get reminders when events start.",
-            "NSCameraUsageDescription": "You'll be able to record video.",
-            "NSContactsUsageDescription": "Sync your contacts to easily find people you know on TikTok. Your contacts will only be used to help you connect with friends.",
-            "NSFaceIDUsageDescription": "We'll use this to unlock features that require added security.",
-            "NSLocalNetworkUsageDescription": "The TikTok app will be able to discover and connect with devices that have the TikTok app installed for camera and screen sharing.",
-            "NSLocationWhenInUseUsageDescription": "If location services are enabled, TikTok will collect, store and use your device's approximate location to improve your experience.",
-            "NSMicrophoneUsageDescription": "To record audio, allow us to access your Microphone.",
-            "NSPhotoLibraryAddUsageDescription": "To upload from or download to your device, allow access to your photos in your phone settings.",
-            "NSPhotoLibraryUsageDescription": "To upload from or download to your device, allow access to your photos in your phone settings.",
-            "NSUserTrackingUsageDescription": "This allows TikTok to provide you with a better ads experience."
-          },
-          "declaredEntitlements": [
-            "application-identifier",
-            "aps-environment",
-            "com.apple.developer.applesignin",
-            "com.apple.developer.associated-domains",
-            "com.apple.developer.declared-age-range",
-            "com.apple.developer.group-session",
-            "com.apple.developer.in-app-payments",
-            "com.apple.developer.kernel.extended-virtual-addressing",
-            "com.apple.developer.kernel.increased-memory-limit",
-            "com.apple.developer.networking.multicast",
-            "com.apple.developer.networking.wifi-info",
-            "com.apple.developer.pass-type-identifiers",
-            "com.apple.developer.payment-pass-provisioning",
-            "com.apple.developer.siri",
-            "com.apple.developer.storekit.request-data",
-            "com.apple.developer.team-identifier",
-            "com.apple.developer.usernotifications.communication",
-            "com.apple.developer.usernotifications.time-sensitive",
-            "com.apple.security.application-groups",
-            "get-task-allow",
-            "keychain-access-groups"
-          ],
-          "entitlementsNote": "Packaged plist declaration only; not a verified code-signature entitlement list"
-        },
-        "size": 489770030,
-        "sha256": "ef955d87ab5c057177d69b024c48e2e536913cb087c162999ccfd4d821949a16",
-        "sha512": "9935a040bc25634f4ab8beb3d09a98a9f2cf64051c1b42056c9db11323871296d2d84ea54e645b920608a8a88edf7bf1a663eac8deda62fa6f9da09cb2e20ee3",
-        "ok": true,
-        "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 1772
+        "ok": false,
+        "detail": "verification unavailable: HTTP Error 404: Not Found",
+        "at": "2026-12-01",
+        "durationMs": 215
+      }
+    },
+    {
+      "slug": "turrit-mxgram",
+      "name": "Turrit MxGram",
+      "asset": {
+        "sha256": null,
+        "size": 109989682,
+        "releaseId": "1.5.7",
+        "source": "altstore",
+        "downloadUrl": "https://pub-dd800571175348b6a2745b3396360028.r2.dev/Turrit-1.5.7-MxGram.ipa"
+      },
+      "digestEvidence": {
+        "status": "unavailable",
+        "checkedAt": "",
+        "origin": "unconfirmed"
+      },
+      "checks": {
+        "sizePositive": true,
+        "installable": true,
+        "digestFormat": true,
+        "reachable": true
+      },
+      "status": "warn",
+      "fullVerification": {
+        "url": "https://pub-dd800571175348b6a2745b3396360028.r2.dev/Turrit-1.5.7-MxGram.ipa",
+        "expectedSha256": null,
+        "expectedSha512": null,
+        "expectedSize": 109989682,
+        "ok": false,
+        "detail": "verification unavailable: HTTP Error 404: Not Found",
+        "at": "2026-12-01",
+        "durationMs": 94
       }
     },
     {
@@ -5732,7 +5372,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -5770,8 +5410,8 @@
         "sha512": "47a090b2cdfedc1423de671565413ff344ece62fa9296d6e6250f8e9e875f6893eb7eecabf1c73d969888270b09499f516d2630ec871c229135e71c22a164947",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 1248
+        "at": "2026-12-01",
+        "durationMs": 3014
       }
     },
     {
@@ -5786,7 +5426,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -5818,8 +5458,8 @@
         "sha512": "43ea736b58dcea376cbe7e43d906582d60c1bf5257bf86ded728b2d0590bfb30dc71b40574fa673cff0cf4233191ca8b6c3e337ce631298f0d48164899cd95e3",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 237
+        "at": "2026-12-01",
+        "durationMs": 419
       }
     },
     {
@@ -5834,7 +5474,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -5876,8 +5516,8 @@
         "sha512": "9ff26413027e54d69b37887769afd67e6b4bc86f49d822bf2c4565b82a3471d3c284eeaafc262a1c350e3ed105b0f206f1a9a090f4934a20fdda13a09fda5720",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 1184
+        "at": "2026-12-01",
+        "durationMs": 2559
       }
     },
     {
@@ -5892,7 +5532,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -5930,8 +5570,8 @@
         "sha512": "3f7b8a9a7b1c97919500c2f598be0578db08d71a95feab2dd02ee1214c9243a465781cef4474b8cce5b33fc680303dc6d53dd10dad9d0da4613a2bc4c7eb6831",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 605
+        "at": "2026-12-01",
+        "durationMs": 949
       }
     },
     {
@@ -5946,7 +5586,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -5988,8 +5628,8 @@
         "sha512": "6b1a8eb384bd600f35454a1b40dd9c8db303acf440f924d36e4af8d0ece856089fb70376adda13f11df786102ba212d541649041de013aa27a229ced1fa34bc6",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 4322
+        "at": "2026-12-01",
+        "durationMs": 50167
       }
     },
     {
@@ -6004,7 +5644,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -6036,8 +5676,8 @@
         "sha512": "b5ffab1fa4467d6ee1e75115d1a75f3a95a0e6063250dc8c550ccc760d3d6fec9b2bb1b0e97862158b72fb7b2645d118dccc56422aab5be265fbb5db64493ec2",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 233
+        "at": "2026-12-01",
+        "durationMs": 295
       }
     },
     {
@@ -6052,7 +5692,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -6086,8 +5726,8 @@
         "sha512": "151810a94504189221ada2b01bae497f83f098dd97b88d051c0f0f664e6389a1eec853e48ece79fa21e3511fc9005d17cb397528dbc09df59c9efb52d50bb4e6",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 161
+        "at": "2026-12-01",
+        "durationMs": 255
       }
     },
     {
@@ -6102,7 +5742,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -6139,8 +5779,8 @@
         "sha512": "219dad9d58ceefadbd8d9e0528d8bb83508c6c2617eef6c30b0c311cadd123a41bfa6af356b8a91d2f7e28f5046f79dd66bb75fe14320dfc74daeb13a4b1851a",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 170
+        "at": "2026-12-01",
+        "durationMs": 256
       }
     },
     {
@@ -6155,7 +5795,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -6189,8 +5829,8 @@
         "sha512": "88668cc0fb840d0dfbfa186426f5786ee05d935ec3230df91a674bb9141fda32e1fe5bfadd2ebac1aa3a11e9fc8b7dc6299eabb07e0d6e8e694d3315c4d40e1e",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 146
+        "at": "2026-12-01",
+        "durationMs": 230
       }
     },
     {
@@ -6205,7 +5845,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -6241,8 +5881,8 @@
         "sha512": "b178f518d997be1f299a719dc798f4aa4aaea6c43b4071bb64c64daa7247fd323e67554b24c073cce594b24741ead0443c99107e954ad16943123d1aca577e9e",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 328
+        "at": "2026-12-01",
+        "durationMs": 591
       }
     },
     {
@@ -6257,7 +5897,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -6291,8 +5931,8 @@
         "sha512": "6725db218f076092343e5c95132624b714b763f540ceb1ad2bb6571d721731c66c49bdc7e717e74dea871538fdfc5b1d9dbf61cf65a31f7a4b3bf8b579b05b7f",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 294
+        "at": "2026-12-01",
+        "durationMs": 374
       }
     },
     {
@@ -6306,8 +5946,8 @@
         "downloadUrl": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/youmod-ipa2/YouMod_21.43.5_2.0.0.ipa"
       },
       "digestEvidence": {
-        "status": "matched",
-        "checkedAt": "2026-11-01",
+        "status": "recorded",
+        "checkedAt": "",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -6316,41 +5956,16 @@
         "digestFormat": true,
         "reachable": true
       },
-      "status": "pass",
+      "status": "warn",
       "fullVerification": {
         "url": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/youmod-ipa2/YouMod_21.43.5_2.0.0.ipa",
         "expectedSha256": "2a97e8a625ecd72d1fc128cabd43afe89a7c49f05d03cc7e92efa40ece539a28",
         "expectedSha512": null,
         "expectedSize": 131824994,
-        "ipaInspection": {
-          "bundleIdentifier": "com.google.ios.youtube",
-          "expectedBundleIdentifier": "com.google.ios.youtube",
-          "status": "match",
-          "infoPath": "Payload/YouTube.app/Info.plist",
-          "version": "21.43.5",
-          "build": "21.43.5",
-          "minOSVersion": "17.0",
-          "privacyUsageDescriptions": {
-            "NSAppleMusicUsageDescription": "This lets you add your own audio files to your videos.",
-            "NSBluetoothPeripheralUsageDescription": "YouTube needs bluetooth access to scan for nearby Cast devices.",
-            "NSCameraUsageDescription": "This lets you create videos using the app.",
-            "NSContactsUsageDescription": "Your contacts will be sent to YouTube servers to help you find friends to share videos with.",
-            "NSLocalNetworkUsageDescription": "Access to your network allows YouTube to discover and connect to devices such as your TV.",
-            "NSLocationWhenInUseUsageDescription": "This enables local content discovery, improved recommendations, and enhanced search results.",
-            "NSMicrophoneUsageDescription": "This lets you include audio with your videos and search using your voice.",
-            "NSPhotoLibraryUsageDescription": "This lets you upload media you've already created.",
-            "NSUserTrackingUsageDescription": "To personalize ads and provide ad measurement, YouTube will link activity from this app with activity from non-Google apps and websites."
-          },
-          "declaredEntitlements": null,
-          "entitlementsNote": "Not present in a readable packaged plist"
-        },
-        "size": 131824994,
-        "sha256": "2a97e8a625ecd72d1fc128cabd43afe89a7c49f05d03cc7e92efa40ece539a28",
-        "sha512": "3fe1942f1efb6ecfeb2bb1efed336364472f2f71ea58b2bfaff74274a52d674d3600e665c1f50642e4f92e0ce6bae4d7616aeb1c6dd49cb3db6595bc978b5046",
-        "ok": true,
-        "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 752
+        "ok": false,
+        "detail": "verification unavailable: HTTP Error 404: Not Found",
+        "at": "2026-12-01",
+        "durationMs": 152
       }
     },
     {
@@ -6364,8 +5979,8 @@
         "downloadUrl": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/youproextra-ipa2/YouProExtra_21.43.5_1.3.1.ipa"
       },
       "digestEvidence": {
-        "status": "matched",
-        "checkedAt": "2026-11-01",
+        "status": "recorded",
+        "checkedAt": "",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -6374,41 +5989,16 @@
         "digestFormat": true,
         "reachable": true
       },
-      "status": "pass",
+      "status": "warn",
       "fullVerification": {
         "url": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/youproextra-ipa2/YouProExtra_21.43.5_1.3.1.ipa",
         "expectedSha256": "9cc1220f35811424dd253dc9ce6005cb154c03fb503be3d53faf6886e2f53bf2",
         "expectedSha512": null,
         "expectedSize": 131707413,
-        "ipaInspection": {
-          "bundleIdentifier": "com.google.ios.youtube",
-          "expectedBundleIdentifier": "com.google.ios.youtube",
-          "status": "match",
-          "infoPath": "Payload/YouTube.app/Info.plist",
-          "version": "21.43.5",
-          "build": "21.43.5",
-          "minOSVersion": "17.0",
-          "privacyUsageDescriptions": {
-            "NSAppleMusicUsageDescription": "This lets you add your own audio files to your videos.",
-            "NSBluetoothPeripheralUsageDescription": "YouTube needs bluetooth access to scan for nearby Cast devices.",
-            "NSCameraUsageDescription": "This lets you create videos using the app.",
-            "NSContactsUsageDescription": "Your contacts will be sent to YouTube servers to help you find friends to share videos with.",
-            "NSLocalNetworkUsageDescription": "Access to your network allows YouTube to discover and connect to devices such as your TV.",
-            "NSLocationWhenInUseUsageDescription": "This enables local content discovery, improved recommendations, and enhanced search results.",
-            "NSMicrophoneUsageDescription": "This lets you include audio with your videos and search using your voice.",
-            "NSPhotoLibraryUsageDescription": "This lets you upload media you've already created.",
-            "NSUserTrackingUsageDescription": "To personalize ads and provide ad measurement, YouTube will link activity from this app with activity from non-Google apps and websites."
-          },
-          "declaredEntitlements": null,
-          "entitlementsNote": "Not present in a readable packaged plist"
-        },
-        "size": 131707413,
-        "sha256": "9cc1220f35811424dd253dc9ce6005cb154c03fb503be3d53faf6886e2f53bf2",
-        "sha512": "46caa40677ec179d3fa020439e067b944e18e10d46ee02f39f1f2e340cfa41d7d1f0e1bb3f7859367c1affa0fc7dd355a7359f6e10e025876b4413408ed6b1cc",
-        "ok": true,
-        "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 581
+        "ok": false,
+        "detail": "verification unavailable: HTTP Error 404: Not Found",
+        "at": "2026-12-01",
+        "durationMs": 158
       }
     },
     {
@@ -6423,7 +6013,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -6465,8 +6055,8 @@
         "sha512": "3ac58b398b508b79617855ffa4d2578c843ab0d0cd68228aa238514c100ec5a0d92fd14b8c9c82517f86b1b0a4c2f37f2447eb1f136505071e3c6e93c71fa4e6",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 712
+        "at": "2026-12-01",
+        "durationMs": 1348
       }
     },
     {
@@ -6481,7 +6071,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -6523,8 +6113,8 @@
         "sha512": "2072f849d40178433d204c40007c33694cac5afd2d781cb5654678290eb3cc7770a6c80f0aed74ba2bfce8f3a85d1a76723dd78308d957fd77a1147b8bc50ff7",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 721
+        "at": "2026-12-01",
+        "durationMs": 1253
       }
     },
     {
@@ -6538,8 +6128,8 @@
         "downloadUrl": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa6/YouTubePlus_21.43.5_6.0b2.ipa"
       },
       "digestEvidence": {
-        "status": "matched",
-        "checkedAt": "2026-11-01",
+        "status": "recorded",
+        "checkedAt": "",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -6548,41 +6138,16 @@
         "digestFormat": true,
         "reachable": true
       },
-      "status": "pass",
+      "status": "warn",
       "fullVerification": {
         "url": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa6/YouTubePlus_21.43.5_6.0b2.ipa",
         "expectedSha256": "9dda50a09f21b999d036dd00d5e128211b79a3576b1bf1617a00f51fa37fd911",
         "expectedSha512": null,
         "expectedSize": 150260037,
-        "ipaInspection": {
-          "bundleIdentifier": "com.google.ios.youtube",
-          "expectedBundleIdentifier": "com.google.ios.youtube",
-          "status": "match",
-          "infoPath": "Payload/YouTube.app/Info.plist",
-          "version": "21.43.5",
-          "build": "21.43.5",
-          "minOSVersion": "17.0",
-          "privacyUsageDescriptions": {
-            "NSAppleMusicUsageDescription": "This lets you add your own audio files to your videos.",
-            "NSBluetoothPeripheralUsageDescription": "YouTube needs bluetooth access to scan for nearby Cast devices.",
-            "NSCameraUsageDescription": "This lets you create videos using the app.",
-            "NSContactsUsageDescription": "Your contacts will be sent to YouTube servers to help you find friends to share videos with.",
-            "NSLocalNetworkUsageDescription": "Access to your network allows YouTube to discover and connect to devices such as your TV.",
-            "NSLocationWhenInUseUsageDescription": "This enables local content discovery, improved recommendations, and enhanced search results.",
-            "NSMicrophoneUsageDescription": "This lets you include audio with your videos and search using your voice.",
-            "NSPhotoLibraryUsageDescription": "This lets you upload media you've already created.",
-            "NSUserTrackingUsageDescription": "To personalize ads and provide ad measurement, YouTube will link activity from this app with activity from non-Google apps and websites."
-          },
-          "declaredEntitlements": null,
-          "entitlementsNote": "Not present in a readable packaged plist"
-        },
-        "size": 150260037,
-        "sha256": "9dda50a09f21b999d036dd00d5e128211b79a3576b1bf1617a00f51fa37fd911",
-        "sha512": "1798fa44c0965a1cb170f1fece0cb0225050bdd7fea6ca29c0ff7401548f96ef5ba13d384583f7c5fb40d6cc556ad6a50b43805307c1a4d501af2d06fc703e91",
-        "ok": true,
-        "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 634
+        "ok": false,
+        "detail": "verification unavailable: HTTP Error 404: Not Found",
+        "at": "2026-12-01",
+        "durationMs": 166
       }
     },
     {
@@ -6597,7 +6162,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -6638,8 +6203,8 @@
         "sha512": "4f11636072771c61332c44bbd9503e7819eae66f77ab6471ce7a0f843486a198a36e8038d5f687dd9bd53542521e90dcafe393ad57b8c50571ebeef0598d893d",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 556
+        "at": "2026-12-01",
+        "durationMs": 1953
       }
     },
     {
@@ -6654,7 +6219,7 @@
       },
       "digestEvidence": {
         "status": "matched",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-01",
         "origin": "unconfirmed"
       },
       "checks": {
@@ -6698,8 +6263,8 @@
         "sha512": "a082c90b040ae1f5b6d10d9abf7f6a93da1428e4a0ff92354a91ed5929469b5cfde9ebce88cf672c73ac6d3e329bf4583ef6e500d11c1cd87b99a437e744f6c9",
         "ok": true,
         "detail": "ok",
-        "at": "2026-11-01",
-        "durationMs": 860
+        "at": "2026-12-01",
+        "durationMs": 1137
       }
     }
   ]
