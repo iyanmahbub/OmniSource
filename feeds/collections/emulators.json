@@ -65,7 +65,7 @@
           "sha256": "2aaf7fe05cbe86a5d8c5c012c4b87a688d68fd160f53cca1f486d2e7d0f70f8c",
           "downloads": 14835,
           "ipaInspection": {
-            "at": "2026-11-01",
+            "at": "2026-12-01",
             "sha256": "2aaf7fe05cbe86a5d8c5c012c4b87a688d68fd160f53cca1f486d2e7d0f70f8c",
             "url": "https://github.com/Provenance-Emu/Provenance/releases/download/3.3.0/Provenance-3.3.0-iOS.ipa",
             "bundleIdentifier": "org.provenance-emu.provenance",
@@ -282,7 +282,7 @@
           "sha256": "4875a1ec869278fb173b37467388ea627bfa6d95f1d64501bc41bb86dd7d53b2",
           "downloads": 5861,
           "ipaInspection": {
-            "at": "2026-11-01",
+            "at": "2026-12-01",
             "sha256": "4875a1ec869278fb173b37467388ea627bfa6d95f1d64501bc41bb86dd7d53b2",
             "url": "https://github.com/utmapp/UTM/releases/download/v5.0.8/UTM.ipa",
             "bundleIdentifier": "com.utmapp.UTM",

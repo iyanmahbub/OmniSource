@@ -260,7 +260,7 @@
           "sha256": "8d4fe82447fe35056ebc9a2962b9ce531fd581926f471c4bca88146fc5aae22f",
           "downloads": 633,
           "ipaInspection": {
-            "at": "2026-11-01",
+            "at": "2026-12-01",
             "sha256": "8d4fe82447fe35056ebc9a2962b9ce531fd581926f471c4bca88146fc5aae22f",
             "url": "https://github.com/Ashreq/ashstore-repo/releases/download/v1.0.8/YTPlusM_21.31.3_5.2.2.tg%40tubevault.ipa",
             "bundleIdentifier": "com.google.ios.youtube",
@@ -404,7 +404,7 @@
           "minOSVersion": "16.0",
           "sha256": "a504baed9952f4e352b4f21906bb6bb1fc199d43a4a724eee2a2eab40c287bcb",
           "ipaInspection": {
-            "at": "2026-11-01",
+            "at": "2026-12-01",
             "sha256": "a504baed9952f4e352b4f21906bb6bb1fc199d43a4a724eee2a2eab40c287bcb",
             "url": "https://archive.org/download/YouTubeRebornPlus_19.10.5-4.2.6/yt-uYE-21144-305.ipa",
             "bundleIdentifier": "com.google.ios.youtube",
@@ -1212,7 +1212,7 @@
           "sha256": "a7bd1ab52d34254df33b5f2479b7969bfcd538fc0bf10fb61a0f8cf13f83180f",
           "downloads": 296,
           "ipaInspection": {
-            "at": "2026-11-01",
+            "at": "2026-12-01",
             "sha256": "a7bd1ab52d34254df33b5f2479b7969bfcd538fc0bf10fb61a0f8cf13f83180f",
             "url": "https://github.com/itzzace/ytkace/releases/download/v1.1.4/YTKACE_1.1.4_YouTube_21.42.4.ipa",
             "bundleIdentifier": "com.google.ios.youtube",
@@ -1373,7 +1373,7 @@
           "sha256": "72575d6a80aef206c72cbb63136fe292e29e5bfef223f593d96a697f03343895",
           "downloads": 749,
           "ipaInspection": {
-            "at": "2026-11-01",
+            "at": "2026-12-01",
             "sha256": "72575d6a80aef206c72cbb63136fe292e29e5bfef223f593d96a697f03343895",
             "url": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytkp-ipa1/YTKillerPlus_21.38.3_6.1.ipa",
             "bundleIdentifier": "com.google.ios.youtube",
@@ -1534,7 +1534,7 @@
           "sha256": "755040db9227441242ebc05f134b05ed15fd49409bee3282bb2a9b0bf8254bfc",
           "downloads": 64,
           "ipaInspection": {
-            "at": "2026-11-01",
+            "at": "2026-12-01",
             "sha256": "755040db9227441242ebc05f134b05ed15fd49409bee3282bb2a9b0bf8254bfc",
             "url": "https://github.com/mrdrvt99/YTMusicUltimate/releases/download/ytmu-ipa39/YTMusicUltimate_9.43.2_2.4.1.ipa",
             "bundleIdentifier": "com.google.ios.youtubemusic",

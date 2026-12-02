@@ -1,7 +1,7 @@
 {
   "apiVersion": "3.0.0",
   "schemaVersion": 3,
-  "feedVersion": "fb85b76b5941",
+  "feedVersion": "03eba63ed1fb",
   "data": {
     "name": "Helium",
     "bundleIdentifier": "com.leemin.helium",
@@ -45,7 +45,7 @@
         "downloads": 28647,
         "sha256": "120a6c1002885d6c3ac1b8dbbe62cc91b66c8bd79955f3034a191dec93fc77fd",
         "ipaInspection": {
-          "at": "2026-11-01",
+          "at": "2026-12-01",
           "sha256": "120a6c1002885d6c3ac1b8dbbe62cc91b66c8bd79955f3034a191dec93fc77fd",
           "url": "https://github.com/leminlimez/Helium/releases/download/v3.2.5/Helium.tipa",
           "bundleIdentifier": "com.leemin.helium",

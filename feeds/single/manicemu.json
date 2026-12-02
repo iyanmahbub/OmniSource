@@ -52,7 +52,7 @@
           "sha256": "b670b1c1c538325d82ff2c74ebacd97c9fb338af6dc8516cccbfade882147b71",
           "downloads": 21276,
           "ipaInspection": {
-            "at": "2026-11-01",
+            "at": "2026-12-01",
             "sha256": "b670b1c1c538325d82ff2c74ebacd97c9fb338af6dc8516cccbfade882147b71",
             "url": "https://github.com/Manic-EMU/ManicEMU/releases/download/v2.0.1/ManicEMU.v2.0.1.SideloadJIT.ipa",
             "bundleIdentifier": "com.aoshuang.manicemu",

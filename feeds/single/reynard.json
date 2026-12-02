@@ -76,7 +76,7 @@
           "sha256": "929719d1e0f2548ef1a18b5bf96002622d8df215d3dd3ff58205049657815407",
           "downloads": 300,
           "ipaInspection": {
-            "at": "2026-11-01",
+            "at": "2026-12-01",
             "sha256": "929719d1e0f2548ef1a18b5bf96002622d8df215d3dd3ff58205049657815407",
             "url": "https://github.com/minh-ton/reynard-browser/releases/download/0.19.0/Reynard.ipa",
             "bundleIdentifier": "com.minh-ton.Reynard",

@@ -1,7 +1,7 @@
 {
   "apiVersion": "3.0.0",
   "schemaVersion": 3,
-  "feedVersion": "fb85b76b5941",
+  "feedVersion": "03eba63ed1fb",
   "data": {
     "id": "GopeedLab/gopeed",
     "source": "GopeedLab/gopeed",
@@ -24,7 +24,7 @@
     "appCount": 1,
     "verifiedApps": 1,
     "healthScore": 77.0,
-    "score": 90.9,
+    "score": 88.4,
     "status": "Verified",
     "level": "TRUSTED",
     "updateFrequencyDays": 36.2,

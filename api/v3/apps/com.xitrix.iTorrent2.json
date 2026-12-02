@@ -1,7 +1,7 @@
 {
   "apiVersion": "3.0.0",
   "schemaVersion": 3,
-  "feedVersion": "fb85b76b5941",
+  "feedVersion": "03eba63ed1fb",
   "data": {
     "name": "iTorrent",
     "bundleIdentifier": "com.xitrix.iTorrent2",
@@ -69,7 +69,7 @@
         "sha256": "50457a89299bd62836ca1eb1ae0a5adbe097454c58ce67605bbe6710c37193d7",
         "downloads": 21224,
         "ipaInspection": {
-          "at": "2026-11-01",
+          "at": "2026-12-01",
           "sha256": "50457a89299bd62836ca1eb1ae0a5adbe097454c58ce67605bbe6710c37193d7",
           "url": "https://github.com/XITRIX/iTorrent/releases/download/v2.2.0-1/iTorrent.ipa",
           "bundleIdentifier": "com.xitrix.iTorrent2",

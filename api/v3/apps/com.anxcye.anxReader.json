@@ -1,7 +1,7 @@
 {
   "apiVersion": "3.0.0",
   "schemaVersion": 3,
-  "feedVersion": "fb85b76b5941",
+  "feedVersion": "03eba63ed1fb",
   "data": {
     "name": "Anx Reader",
     "bundleIdentifier": "com.anxcye.anxReader",
@@ -153,7 +153,7 @@
         "sha256": "a79bd247859d6a04dae81490aa7d8d970a830af7201415f4ec6aa370b74ae69b",
         "downloads": 1801,
         "ipaInspection": {
-          "at": "2026-11-01",
+          "at": "2026-12-01",
           "sha256": "a79bd247859d6a04dae81490aa7d8d970a830af7201415f4ec6aa370b74ae69b",
           "url": "https://github.com/Anxcye/anx-reader/releases/download/v1.14.0/Anx-Reader-ios-1.14.0-unsigned.ipa",
           "bundleIdentifier": "com.anxcye.anxReader",

@@ -1,7 +1,7 @@
 {
   "apiVersion": "3.0.0",
   "schemaVersion": 3,
-  "feedVersion": "fb85b76b5941",
+  "feedVersion": "03eba63ed1fb",
   "data": {
     "name": "Serotonin",
     "bundleIdentifier": "pisshill.usprebooter",
@@ -45,7 +45,7 @@
         "downloads": 52501,
         "sha256": "3382bb80b113cba0cd641ed6cc8e00234d37fca51882a9aff524ee6829af2b2b",
         "ipaInspection": {
-          "at": "2026-11-01",
+          "at": "2026-12-01",
           "sha256": "3382bb80b113cba0cd641ed6cc8e00234d37fca51882a9aff524ee6829af2b2b",
           "url": "https://github.com/SerotoninApp/Serotonin/releases/download/1.2.1/Serotonin.tipa",
           "bundleIdentifier": "pisshill.usprebooter",

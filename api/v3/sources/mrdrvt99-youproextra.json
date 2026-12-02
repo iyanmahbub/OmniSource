@@ -1,7 +1,7 @@
 {
   "apiVersion": "3.0.0",
   "schemaVersion": 3,
-  "feedVersion": "fb85b76b5941",
+  "feedVersion": "03eba63ed1fb",
   "data": {
     "id": "mrdrvt99/YouProEXTRA",
     "source": "mrdrvt99/YouProEXTRA",
@@ -41,8 +41,8 @@
     ],
     "appCount": 4,
     "verifiedApps": 0,
-    "healthScore": 78.5,
-    "score": 93.7,
+    "healthScore": 81.5,
+    "score": 96.2,
     "status": "Warning",
     "level": "TRUSTED",
     "updateFrequencyDays": 11.1,

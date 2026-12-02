@@ -1,7 +1,7 @@
 {
   "apiVersion": "3.0.0",
   "schemaVersion": 3,
-  "feedVersion": "fb85b76b5941",
+  "feedVersion": "03eba63ed1fb",
   "data": {
     "id": "Provenance-Emu/Provenance",
     "source": "Provenance-Emu/Provenance",
@@ -24,9 +24,9 @@
     "appCount": 1,
     "verifiedApps": 1,
     "healthScore": 77.0,
-    "score": 71.4,
-    "status": "Community Verified",
-    "level": "RELIABLE",
+    "score": 68.9,
+    "status": "Maintained",
+    "level": "AVERAGE",
     "updateFrequencyDays": 240.6,
     "lastUpdate": "2026-03-14",
     "feedURL": "https://raynmahbub.github.io/OmniSource/feeds/provenance.json"

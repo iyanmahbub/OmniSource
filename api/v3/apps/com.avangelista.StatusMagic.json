@@ -1,7 +1,7 @@
 {
   "apiVersion": "3.0.0",
   "schemaVersion": 3,
-  "feedVersion": "fb85b76b5941",
+  "feedVersion": "03eba63ed1fb",
   "data": {
     "name": "StatusMagic",
     "bundleIdentifier": "com.avangelista.StatusMagic",
@@ -57,7 +57,7 @@
         "downloads": 17430,
         "sha256": "77d5b23737ff1c0cac3bcb020096720d215bcc6a3d1cdb37c28835876ab3370c",
         "ipaInspection": {
-          "at": "2026-11-01",
+          "at": "2026-12-01",
           "sha256": "77d5b23737ff1c0cac3bcb020096720d215bcc6a3d1cdb37c28835876ab3370c",
           "url": "https://github.com/Avangelista/StatusMagic/releases/download/1.0.2/StatusMagic.ipa",
           "bundleIdentifier": "com.avangelista.StatusMagic",

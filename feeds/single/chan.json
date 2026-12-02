@@ -88,7 +88,7 @@
           "sha256": "f3cf8c3d81958fb140b462a795514d2643b4800e9c641a3b24ffd1ebffb650e6",
           "downloads": 640,
           "ipaInspection": {
-            "at": "2026-11-01",
+            "at": "2026-12-01",
             "sha256": "f3cf8c3d81958fb140b462a795514d2643b4800e9c641a3b24ffd1ebffb650e6",
             "url": "https://github.com/moffatman/chan/releases/download/v1.2.9%2B125-forked-engine/Chance.ipa",
             "bundleIdentifier": "com.moffatman.chan",

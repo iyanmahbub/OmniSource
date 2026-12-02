@@ -1,7 +1,7 @@
 {
   "apiVersion": "3.0.0",
   "schemaVersion": 3,
-  "feedVersion": "fb85b76b5941",
+  "feedVersion": "03eba63ed1fb",
   "data": {
     "name": "Battman",
     "bundleIdentifier": "com.torrekie.Battman",
@@ -129,7 +129,7 @@
         "sha256": "854463a5f47a39530fcbd2868612b5fa3eef4c6c9b43240b4ebc676901f44f35",
         "downloads": 419,
         "ipaInspection": {
-          "at": "2026-11-01",
+          "at": "2026-12-01",
           "sha256": "854463a5f47a39530fcbd2868612b5fa3eef4c6c9b43240b4ebc676901f44f35",
           "url": "https://github.com/Torrekie/Battman/releases/download/v1.1.0/Battman.tipa",
           "bundleIdentifier": "com.torrekie.Battman",

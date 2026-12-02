@@ -1,7 +1,7 @@
 {
   "apiVersion": "3.0.0",
   "schemaVersion": 3,
-  "feedVersion": "fb85b76b5941",
+  "feedVersion": "03eba63ed1fb",
   "data": {
     "name": "Saber",
     "bundleIdentifier": "com.adilhanney.saber",
@@ -153,7 +153,7 @@
         "sha256": "9b77a04e4fd92ee4c9585c6d3faab4279ea0308e696093b2b8473fbec26cb3a0",
         "downloads": 17,
         "ipaInspection": {
-          "at": "2026-11-01",
+          "at": "2026-12-01",
           "sha256": "9b77a04e4fd92ee4c9585c6d3faab4279ea0308e696093b2b8473fbec26cb3a0",
           "url": "https://github.com/saber-notes/saber/releases/download/v1.37.0/Saber_v1.37.0.ipa",
           "bundleIdentifier": "com.adilhanney.saber",

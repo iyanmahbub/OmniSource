@@ -1,7 +1,7 @@
 {
   "apiVersion": "3.0.0",
   "schemaVersion": 3,
-  "feedVersion": "fb85b76b5941",
+  "feedVersion": "03eba63ed1fb",
   "data": {
     "name": "Synkplay",
     "bundleIdentifier": "com.yuroyami.syncplay.iosApp",
@@ -69,7 +69,7 @@
         "sha256": "179399acdc36f6410cd40357de1ab3d2d9812f6f97da6c6c68184adcbed1126e",
         "downloads": 578,
         "ipaInspection": {
-          "at": "2026-11-01",
+          "at": "2026-12-01",
           "sha256": "179399acdc36f6410cd40357de1ab3d2d9812f6f97da6c6c68184adcbed1126e",
           "url": "https://github.com/yuroyami/syncplay-mobile/releases/download/v0.26.0/synkplay-0.26.0-ios.ipa",
           "bundleIdentifier": "com.yuroyami.syncplay.iosApp",

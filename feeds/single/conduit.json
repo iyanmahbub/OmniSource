@@ -88,7 +88,7 @@
           "sha256": "06fecba278332f59a9e2896f133bb3ec0346bfeb1c30f36efefe3443cc7803ec",
           "downloads": 15,
           "ipaInspection": {
-            "at": "2026-11-01",
+            "at": "2026-12-01",
             "sha256": "06fecba278332f59a9e2896f133bb3ec0346bfeb1c30f36efefe3443cc7803ec",
             "url": "https://github.com/cogwheel0/conduit/releases/download/v4.2.2/conduit.ipa",
             "bundleIdentifier": "app.cogwheel.conduit",

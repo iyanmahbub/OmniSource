@@ -1,7 +1,7 @@
 {
   "apiVersion": "3.0.0",
   "schemaVersion": 3,
-  "feedVersion": "fb85b76b5941",
+  "feedVersion": "03eba63ed1fb",
   "data": {
     "id": "https://raw.githubusercontent.com/927tx/IPA-Vault/main/ipavaultsource.json",
     "source": "927tx/IPA-Vault",
@@ -95,10 +95,10 @@
     ],
     "appCount": 13,
     "verifiedApps": 0,
-    "healthScore": 58.8,
-    "score": 79.5,
+    "healthScore": 65.9,
+    "score": 87.9,
     "status": "Warning",
-    "level": "RELIABLE",
+    "level": "TRUSTED",
     "updateFrequencyDays": 8.1,
     "lastUpdate": "2026-10-27"
   }

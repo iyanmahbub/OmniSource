@@ -1,7 +1,7 @@
 {
   "apiVersion": "3.0.0",
   "schemaVersion": 3,
-  "feedVersion": "fb85b76b5941",
+  "feedVersion": "03eba63ed1fb",
   "data": {
     "name": "UTM",
     "bundleIdentifier": "com.utmapp.UTM",
@@ -141,7 +141,7 @@
         "sha256": "4875a1ec869278fb173b37467388ea627bfa6d95f1d64501bc41bb86dd7d53b2",
         "downloads": 5861,
         "ipaInspection": {
-          "at": "2026-11-01",
+          "at": "2026-12-01",
           "sha256": "4875a1ec869278fb173b37467388ea627bfa6d95f1d64501bc41bb86dd7d53b2",
           "url": "https://github.com/utmapp/UTM/releases/download/v5.0.8/UTM.ipa",
           "bundleIdentifier": "com.utmapp.UTM",

@@ -1,7 +1,7 @@
 {
   "apiVersion": "3.0.0",
   "schemaVersion": 3,
-  "feedVersion": "fb85b76b5941",
+  "feedVersion": "03eba63ed1fb",
   "data": {
     "name": "iSH",
     "bundleIdentifier": "app.ish.iSH",
@@ -57,7 +57,7 @@
         "sha256": "f2d389ca859d380e2f53259a245340e22c64dba68db73f5977f75a3464e1ee3d",
         "downloads": 2748,
         "ipaInspection": {
-          "at": "2026-11-01",
+          "at": "2026-12-01",
           "sha256": "f2d389ca859d380e2f53259a245340e22c64dba68db73f5977f75a3464e1ee3d",
           "url": "https://github.com/ish-app/ish/releases/download/builds/813/iSH.ipa",
           "bundleIdentifier": "app.ish.iSH",

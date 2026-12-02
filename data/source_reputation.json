@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T19:38:45Z",
+  "generatedAt": "2026-12-02T03:21:27Z",
   "count": 111,
   "summary": {
-    "verified": 50,
-    "trusted": 58,
-    "good": 3,
+    "verified": 52,
+    "trusted": 55,
+    "good": 4,
     "warning": 0,
     "untrusted": 0
   },
@@ -26,8 +26,8 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 248.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 5.3,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -48,8 +48,8 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 2,
-        "averageLatencyMs": 295.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 6.3,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -70,8 +70,8 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 290.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 4.8,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -92,8 +92,8 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 300.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 28.9,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -114,8 +114,8 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 289.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 10.8,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -136,8 +136,8 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 306.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 11.0,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -158,8 +158,8 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 286.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 22.5,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -180,8 +180,8 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 6,
-        "averageLatencyMs": 291.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 13.6,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -202,8 +202,8 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 280.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 20.4,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -224,8 +224,8 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 295.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 14.9,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -246,8 +246,8 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 292.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 22.5,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -268,8 +268,8 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 280.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 23.5,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -290,8 +290,8 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 294.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 26.1,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -312,8 +312,8 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 306.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 12.6,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -334,8 +334,8 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 247.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 25.8,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -356,8 +356,8 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 283.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 15.3,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -378,8 +378,8 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 306.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 28.8,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -400,8 +400,8 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 301.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 6.1,
         "brokenReleases": 2,
         "currentlyReachable": "1/1",
@@ -422,12 +422,37 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 6,
-        "averageLatencyMs": 289.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 3.0,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
         "legacyScore": 74.44
+      }
+    },
+    {
+      "id": "mrdrvt99/YouProEXTRA",
+      "source": "mrdrvt99/YouProEXTRA",
+      "score": 96.2,
+      "status": "verified",
+      "legacy_level": "TRUSTED",
+      "legacy_status": "Warning",
+      "apps": [
+        "ytlite",
+        "youpro",
+        "ytkp",
+        "youmod"
+      ],
+      "lastUpdate": "2026-10-27",
+      "health": "unknown",
+      "metrics": {
+        "uptime": 100.0,
+        "probes": 0,
+        "averageLatencyMs": null,
+        "averageUpdateGapDays": 11.1,
+        "brokenReleases": 1,
+        "currentlyReachable": "4/4",
+        "legacyScore": 71.43
       }
     },
     {
@@ -444,8 +469,8 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 2,
-        "averageLatencyMs": 348.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 9.9,
         "brokenReleases": 2,
         "currentlyReachable": "1/1",
@@ -466,8 +491,8 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 2,
-        "averageLatencyMs": 370.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 17.1,
         "brokenReleases": 2,
         "currentlyReachable": "1/1",
@@ -488,8 +513,8 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 301.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 20.8,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -510,8 +535,8 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 292.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 15.8,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -532,8 +557,8 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 261.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 2.6,
         "brokenReleases": 7,
         "currentlyReachable": "1/1",
@@ -554,8 +579,8 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 280.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 5.2,
         "brokenReleases": 4,
         "currentlyReachable": "1/1",
@@ -576,37 +601,12 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 2,
-        "averageLatencyMs": 313.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 17.0,
         "brokenReleases": 3,
         "currentlyReachable": "1/1",
         "legacyScore": 64.61
-      }
-    },
-    {
-      "id": "mrdrvt99/YouProEXTRA",
-      "source": "mrdrvt99/YouProEXTRA",
-      "score": 93.7,
-      "status": "verified",
-      "legacy_level": "TRUSTED",
-      "legacy_status": "Warning",
-      "apps": [
-        "ytlite",
-        "youpro",
-        "ytkp",
-        "youmod"
-      ],
-      "lastUpdate": "2026-10-27",
-      "health": "unknown",
-      "metrics": {
-        "uptime": 90.0,
-        "probes": 20,
-        "averageLatencyMs": 277.8,
-        "averageUpdateGapDays": 11.1,
-        "brokenReleases": 1,
-        "currentlyReachable": "4/4",
-        "legacyScore": 71.43
       }
     },
     {
@@ -623,8 +623,8 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 2,
-        "averageLatencyMs": 354.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 14.4,
         "brokenReleases": 3,
         "currentlyReachable": "1/1",
@@ -645,8 +645,8 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 292.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 51.6,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -667,8 +667,8 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 297.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 50.6,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -689,8 +689,8 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 270.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 32.3,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -711,8 +711,8 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 287.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 33.1,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -733,8 +733,8 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 317.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 47.7,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -755,8 +755,8 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 6,
-        "averageLatencyMs": 309.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 48.3,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -777,8 +777,8 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 298.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 52.5,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -799,8 +799,8 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 3,
-        "averageLatencyMs": 292.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 34.3,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -821,8 +821,8 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 279.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 52.9,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -843,8 +843,8 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 299.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 23.8,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -865,12 +865,35 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 272.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 10.3,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
         "legacyScore": 74.54
+      }
+    },
+    {
+      "id": "https://repo.ikghd.me/repo.json",
+      "source": "iKarwan (repo.ikghd.me)",
+      "score": 92.4,
+      "status": "verified",
+      "legacy_level": "TRUSTED",
+      "legacy_status": "Verified",
+      "apps": [
+        "inkillerplus",
+        "ttkillerplus"
+      ],
+      "lastUpdate": "2026-10-22",
+      "health": "unknown",
+      "metrics": {
+        "uptime": 100.0,
+        "probes": 0,
+        "averageLatencyMs": null,
+        "averageUpdateGapDays": 11.0,
+        "brokenReleases": 0,
+        "currentlyReachable": "2/2",
+        "legacyScore": 74.44
       }
     },
     {
@@ -887,56 +910,12 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 288.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 7.0,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
         "legacyScore": 75.0
-      }
-    },
-    {
-      "id": "GopeedLab/gopeed",
-      "source": "GopeedLab/gopeed",
-      "score": 90.9,
-      "status": "verified",
-      "legacy_level": "TRUSTED",
-      "legacy_status": "Verified",
-      "apps": [
-        "gopeed"
-      ],
-      "lastUpdate": "2026-03-18",
-      "health": "unknown",
-      "metrics": {
-        "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 246.0,
-        "averageUpdateGapDays": 36.2,
-        "brokenReleases": 0,
-        "currentlyReachable": "1/1",
-        "legacyScore": 70.95
-      }
-    },
-    {
-      "id": "Torrekie/Battman",
-      "source": "Torrekie/Battman",
-      "score": 90.9,
-      "status": "verified",
-      "legacy_level": "TRUSTED",
-      "legacy_status": "Verified",
-      "apps": [
-        "battman"
-      ],
-      "lastUpdate": "2026-10-14",
-      "health": "unknown",
-      "metrics": {
-        "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 319.0,
-        "averageUpdateGapDays": 54.6,
-        "brokenReleases": 0,
-        "currentlyReachable": "1/1",
-        "legacyScore": 68.39
       }
     },
     {
@@ -953,8 +932,8 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 273.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 35.5,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -975,8 +954,8 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 3,
-        "averageLatencyMs": 355.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 57.2,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -997,12 +976,56 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 226.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 3.0,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
         "legacyScore": 74.44
+      }
+    },
+    {
+      "id": "GopeedLab/gopeed",
+      "source": "GopeedLab/gopeed",
+      "score": 88.4,
+      "status": "verified",
+      "legacy_level": "TRUSTED",
+      "legacy_status": "Verified",
+      "apps": [
+        "gopeed"
+      ],
+      "lastUpdate": "2026-03-18",
+      "health": "unknown",
+      "metrics": {
+        "uptime": 100.0,
+        "probes": 0,
+        "averageLatencyMs": null,
+        "averageUpdateGapDays": 36.2,
+        "brokenReleases": 0,
+        "currentlyReachable": "1/1",
+        "legacyScore": 70.95
+      }
+    },
+    {
+      "id": "Torrekie/Battman",
+      "source": "Torrekie/Battman",
+      "score": 88.4,
+      "status": "verified",
+      "legacy_level": "TRUSTED",
+      "legacy_status": "Verified",
+      "apps": [
+        "battman"
+      ],
+      "lastUpdate": "2026-10-14",
+      "health": "unknown",
+      "metrics": {
+        "uptime": 100.0,
+        "probes": 0,
+        "averageLatencyMs": null,
+        "averageUpdateGapDays": 54.6,
+        "brokenReleases": 0,
+        "currentlyReachable": "1/1",
+        "legacyScore": 68.39
       }
     },
     {
@@ -1019,8 +1042,8 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 272.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 76.2,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -1041,12 +1064,46 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 319.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 45.9,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
         "legacyScore": 69.6
+      }
+    },
+    {
+      "id": "https://raw.githubusercontent.com/927tx/IPA-Vault/main/ipavaultsource.json",
+      "source": "927tx/IPA-Vault",
+      "score": 87.9,
+      "status": "verified",
+      "legacy_level": "TRUSTED",
+      "legacy_status": "Warning",
+      "apps": [
+        "infuseplus",
+        "glow",
+        "swiftgram",
+        "telegram-mxgram",
+        "iqface",
+        "ryukgram",
+        "sparkle",
+        "nexasc",
+        "messenger-flow",
+        "msgplusx",
+        "threadsaver",
+        "ime",
+        "turrit-mxgram"
+      ],
+      "lastUpdate": "2026-10-27",
+      "health": "unknown",
+      "metrics": {
+        "uptime": 76.92,
+        "probes": 0,
+        "averageLatencyMs": null,
+        "averageUpdateGapDays": 8.1,
+        "brokenReleases": 0,
+        "currentlyReachable": "10/13",
+        "legacyScore": 63.31
       }
     },
     {
@@ -1063,8 +1120,8 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 295.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 21.0,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -1085,8 +1142,8 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 261.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 53.5,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -1107,8 +1164,8 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 318.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 68.0,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -1129,8 +1186,8 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 296.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 6.5,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -1151,8 +1208,8 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 341.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 2.0,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -1173,8 +1230,8 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 319.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 3.0,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -1195,8 +1252,8 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 318.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 3.0,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -1217,8 +1274,8 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 311.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 4.5,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -1239,8 +1296,8 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 292.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 4.1,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -1261,8 +1318,8 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 309.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 1.0,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -1283,8 +1340,8 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 325.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 55.1,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -1305,8 +1362,8 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 252.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 40.3,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -1327,8 +1384,8 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 269.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 66.9,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -1349,8 +1406,8 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 287.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 74.5,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -1371,8 +1428,8 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 299.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 90.0,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -1393,8 +1450,8 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 264.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 60.3,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -1415,8 +1472,8 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 326.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 27.0,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -1437,8 +1494,8 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 294.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 8.4,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -1459,8 +1516,8 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 335.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 19.8,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -1481,8 +1538,8 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 280.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 20.5,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -1503,8 +1560,8 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 287.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 25.0,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -1525,8 +1582,8 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 281.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 8.5,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -1547,8 +1604,8 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 302.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 13.2,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -1569,8 +1626,8 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 223.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 137.0,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -1591,8 +1648,8 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 226.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 93.0,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -1613,8 +1670,8 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 345.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 129.4,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -1635,46 +1692,12 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 262.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 91.1,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
         "legacyScore": 63.32
-      }
-    },
-    {
-      "id": "https://raw.githubusercontent.com/927tx/IPA-Vault/main/ipavaultsource.json",
-      "source": "927tx/IPA-Vault",
-      "score": 79.5,
-      "status": "trusted",
-      "legacy_level": "RELIABLE",
-      "legacy_status": "Warning",
-      "apps": [
-        "infuseplus",
-        "glow",
-        "swiftgram",
-        "telegram-mxgram",
-        "iqface",
-        "ryukgram",
-        "sparkle",
-        "nexasc",
-        "messenger-flow",
-        "msgplusx",
-        "threadsaver",
-        "ime",
-        "turrit-mxgram"
-      ],
-      "lastUpdate": "2026-10-27",
-      "health": "unknown",
-      "metrics": {
-        "uptime": 43.24,
-        "probes": 37,
-        "averageLatencyMs": 111.2,
-        "averageUpdateGapDays": 8.1,
-        "brokenReleases": 0,
-        "currentlyReachable": "10/13",
-        "legacyScore": 56.47
       }
     },
     {
@@ -1691,8 +1714,8 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 330.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 64.0,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -1713,8 +1736,8 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 308.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 124.5,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -1735,8 +1758,8 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 303.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 93.5,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -1757,8 +1780,8 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 309.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 31.9,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -1779,8 +1802,8 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 3,
-        "averageLatencyMs": 286.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 90.7,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -1801,8 +1824,8 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 276.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 112.8,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -1823,8 +1846,8 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 288.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 84.7,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -1845,8 +1868,8 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 282.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 75.8,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -1867,8 +1890,8 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 312.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 34.6,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -1889,8 +1912,8 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 321.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 32.4,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -1911,8 +1934,8 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 299.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 41.1,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -1933,8 +1956,8 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 263.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 67.1,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -1955,8 +1978,8 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 298.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 70.2,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -1978,12 +2001,12 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 10,
-        "averageLatencyMs": 666.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": null,
         "brokenReleases": 0,
         "currentlyReachable": "2/2",
-        "legacyScore": 55.0
+        "legacyScore": 50.0
       }
     },
     {
@@ -2000,8 +2023,8 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 307.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 100.3,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -2022,8 +2045,8 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 297.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 121.0,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -2044,8 +2067,8 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 257.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 53.7,
         "brokenReleases": 2,
         "currentlyReachable": "1/1",
@@ -2066,8 +2089,8 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 340.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": null,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -2088,8 +2111,8 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 302.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": null,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -2110,8 +2133,8 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 333.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": null,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -2132,8 +2155,8 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 505.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": null,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -2154,8 +2177,8 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 494.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": null,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -2176,35 +2199,12 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 451.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": null,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
         "legacyScore": 50.0
-      }
-    },
-    {
-      "id": "https://repo.ikghd.me/repo.json",
-      "source": "iKarwan (repo.ikghd.me)",
-      "score": 73.7,
-      "status": "trusted",
-      "legacy_level": "RELIABLE",
-      "legacy_status": "Community Verified",
-      "apps": [
-        "inkillerplus",
-        "ttkillerplus"
-      ],
-      "lastUpdate": "2026-10-22",
-      "health": "unknown",
-      "metrics": {
-        "uptime": 25.0,
-        "probes": 8,
-        "averageLatencyMs": 292.5,
-        "averageUpdateGapDays": 11.0,
-        "brokenReleases": 0,
-        "currentlyReachable": "2/2",
-        "legacyScore": 36.94
       }
     },
     {
@@ -2221,8 +2221,8 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 306.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 172.0,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -2243,8 +2243,8 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 357.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 101.0,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -2265,8 +2265,8 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 293.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 91.0,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -2287,31 +2287,9 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 300.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": null,
-        "brokenReleases": 0,
-        "currentlyReachable": "1/1",
-        "legacyScore": 50.0
-      }
-    },
-    {
-      "id": "Provenance-Emu/Provenance",
-      "source": "Provenance-Emu/Provenance",
-      "score": 71.4,
-      "status": "trusted",
-      "legacy_level": "RELIABLE",
-      "legacy_status": "Community Verified",
-      "apps": [
-        "provenance"
-      ],
-      "lastUpdate": "2026-03-14",
-      "health": "unknown",
-      "metrics": {
-        "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 294.0,
-        "averageUpdateGapDays": 240.6,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
         "legacyScore": 50.0
@@ -2331,8 +2309,8 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 292.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": null,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -2353,8 +2331,8 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 300.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": null,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -2375,8 +2353,8 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 315.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": null,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -2397,9 +2375,31 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 281.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 224.7,
+        "brokenReleases": 0,
+        "currentlyReachable": "1/1",
+        "legacyScore": 50.0
+      }
+    },
+    {
+      "id": "Provenance-Emu/Provenance",
+      "source": "Provenance-Emu/Provenance",
+      "score": 68.9,
+      "status": "good",
+      "legacy_level": "AVERAGE",
+      "legacy_status": "Maintained",
+      "apps": [
+        "provenance"
+      ],
+      "lastUpdate": "2026-03-14",
+      "health": "unknown",
+      "metrics": {
+        "uptime": 100.0,
+        "probes": 0,
+        "averageLatencyMs": null,
+        "averageUpdateGapDays": 240.6,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
         "legacyScore": 50.0
@@ -2419,8 +2419,8 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 281.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 194.2,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -2441,8 +2441,8 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 322.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 223.0,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
@@ -2463,8 +2463,8 @@
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
-        "probes": 5,
-        "averageLatencyMs": 317.0,
+        "probes": 0,
+        "averageLatencyMs": null,
         "averageUpdateGapDays": 775.0,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",

@@ -1,21 +1,21 @@
 {
   "apiVersion": "3.0.0",
   "schemaVersion": 3,
-  "feedVersion": "fb85b76b5941",
+  "feedVersion": "03eba63ed1fb",
   "data": {
     "schemaVersion": 1,
-    "generatedAt": "2026-11-23",
+    "generatedAt": "2026-12-01",
     "lastSync": "2026-10-28",
     "totals": {
       "apps": 128,
       "sources": 111,
       "verifiedApps": 105,
-      "communityVerifiedApps": 14,
-      "unverifiedApps": 9,
-      "hashVerifiedApps": 110,
+      "communityVerifiedApps": 18,
+      "unverifiedApps": 5,
+      "hashVerifiedApps": 104,
       "verified": 105,
-      "community_verified": 14,
-      "unverified": 9,
+      "community_verified": 18,
+      "unverified": 5,
       "featuredApps": 7,
       "downloadsReachable": 125,
       "deadLinks": 3,
@@ -65,8 +65,8 @@
     ],
     "verification": {
       "VERIFIED": 105,
-      "COMMUNITY VERIFIED": 14,
-      "UNVERIFIED": 9
+      "COMMUNITY VERIFIED": 18,
+      "UNVERIFIED": 5
     },
     "recentUpdates": [
       {
@@ -122,7 +122,7 @@
     ],
     "history": [
       {
-        "date": "2026-11-23",
+        "date": "2026-12-01",
         "apps": 128,
         "sources": 111,
         "verified": 105,
