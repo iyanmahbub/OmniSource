@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T14:41:25Z",
-  "issues": 27,
+  "generatedAt": "2026-12-02T12:54:32Z",
+  "issues": 28,
   "autoFixable": 0,
   "appliedFixes": 0,
   "byAction": {
     "repair": 1,
-    "replace": 21,
+    "replace": 22,
     "rebuild": 5
   },
   "plans": [
@@ -25,14 +25,14 @@
           "url": "https://apt.cercube.com/files/com.cercube.ios_6.4.2_iphoneos-arm.deb",
           "ok": false,
           "status": 404,
-          "latency_ms": 232,
+          "latency_ms": 143,
           "error": "HTTP 404"
         },
         {
           "url": "https://apt.cercube.com/files/com.cercube.ios_6.4.2_iphoneos-arm64e.deb",
           "ok": false,
           "status": 404,
-          "latency_ms": 251,
+          "latency_ms": 144,
           "error": "HTTP 404"
         }
       ],
@@ -97,6 +97,18 @@
       "fallbacks": [],
       "fallbackProbes": [],
       "expectedSha256": "",
+      "action": "replace",
+      "autoFixable": false
+    },
+    {
+      "type": "broken_download",
+      "slug": "mangayomi",
+      "severity": "high",
+      "detail": "HTTP 404",
+      "transient": false,
+      "fallbacks": [],
+      "fallbackProbes": [],
+      "expectedSha256": "21f13c65ccfd8cd6796df303820d8fbd436488645a5571bf9fae55ec1084b074",
       "action": "replace",
       "autoFixable": false
     },
