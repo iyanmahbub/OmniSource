@@ -4,7 +4,7 @@
   "feedVersion": "03eba63ed1fb",
   "data": {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-01T22:15:25Z",
+    "generatedAt": "2026-12-03T03:27:59Z",
     "verdict": "pass",
     "summary": {
       "apps": 128,
@@ -13,13 +13,13 @@
       "hashesMissing": 13,
       "hashesInvalid": 0,
       "duplicateBinaries": 0,
-      "downloadsFailing": 22,
+      "downloadsFailing": 23,
       "downloadsUnknown": 0,
       "provenanceOfficial": 107,
       "provenanceCommunity": 21,
       "provenanceUnknown": 0
     },
-    "downloadSnapshotAt": "2026-12-01T14:41:25Z",
+    "downloadSnapshotAt": "2026-12-02T12:54:32Z",
     "hashes": {
       "apps": 128,
       "sha256": 115,
@@ -89,7 +89,6 @@
         "lara",
         "livecontainer",
         "mame4ios",
-        "mangayomi",
         "manicemu",
         "maxtube",
         "minivmac",
@@ -158,6 +157,7 @@
         "infuseplus",
         "inkillerplus",
         "iqface",
+        "mangayomi",
         "maxmusic",
         "messenger-flow",
         "msgplusx",
@@ -218,6 +218,12 @@
         "severity": "medium",
         "check": "download-unreachable",
         "id": "iqface",
+        "detail": "last recorded health probe could not reach the download; a retry may succeed"
+      },
+      {
+        "severity": "medium",
+        "check": "download-unreachable",
+        "id": "mangayomi",
         "detail": "last recorded health probe could not reach the download; a retry may succeed"
       },
       {
