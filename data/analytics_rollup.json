@@ -18,15 +18,8 @@
     "updatedAppsThisWeek": 0,
     "clientsSupported": 7
   },
-  "coverageDays": 13,
+  "coverageDays": 14,
   "daily": [
-    {
-      "date": "2026-11-21",
-      "metrics": {
-        "sourcesOk": 111.0,
-        "downloadsOk": 107.0
-      }
-    },
     {
       "date": "2026-11-22",
       "metrics": {
@@ -116,15 +109,29 @@
         "sourcesOk": 109.0,
         "downloadsOk": 105.0
       }
+    },
+    {
+      "date": "2026-12-04",
+      "metrics": {
+        "sourcesOk": 109.0,
+        "downloadsOk": 105.0
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "metrics": {
+        "sourcesOk": 109.0,
+        "downloadsOk": 105.0
+      }
     }
   ],
   "weekly": [
     {
       "week": "2026-W47",
-      "days": 2,
+      "days": 1,
       "averages": {
-        "downloadsOk": 106.5,
-        "sourcesOk": 110.5
+        "downloadsOk": 106.0,
+        "sourcesOk": 110.0
       }
     },
     {
@@ -137,40 +144,40 @@
     },
     {
       "week": "2026-W49",
-      "days": 4,
+      "days": 6,
       "averages": {
-        "apps": 32.0,
-        "deadLinks": 0.75,
-        "downloadsOk": 105.5,
+        "apps": 21.33,
+        "deadLinks": 0.5,
+        "downloadsOk": 105.33,
         "newThisWeek": 0.0,
-        "sources": 27.75,
-        "sourcesOk": 108.5,
+        "sources": 18.5,
+        "sourcesOk": 108.67,
         "updatedThisWeek": 0.0,
-        "verified": 26.25
+        "verified": 17.5
       }
     }
   ],
   "monthly": [
     {
       "month": "2026-11",
-      "days": 10,
+      "days": 9,
       "averages": {
-        "downloadsOk": 106.1,
-        "sourcesOk": 110.1
+        "downloadsOk": 106.0,
+        "sourcesOk": 110.0
       }
     },
     {
       "month": "2026-12",
-      "days": 3,
+      "days": 5,
       "averages": {
-        "apps": 42.67,
-        "deadLinks": 1.0,
-        "downloadsOk": 105.33,
+        "apps": 25.6,
+        "deadLinks": 0.6,
+        "downloadsOk": 105.2,
         "newThisWeek": 0.0,
-        "sources": 37.0,
-        "sourcesOk": 108.0,
+        "sources": 22.2,
+        "sourcesOk": 108.4,
         "updatedThisWeek": 0.0,
-        "verified": 35.0
+        "verified": 21.0
       }
     }
   ]
