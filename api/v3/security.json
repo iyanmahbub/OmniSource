@@ -4,7 +4,7 @@
   "feedVersion": "03eba63ed1fb",
   "data": {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-05T12:56:46Z",
+    "generatedAt": "2026-12-06T12:53:59Z",
     "verdict": "pass",
     "summary": {
       "apps": 128,
@@ -19,7 +19,7 @@
       "provenanceCommunity": 21,
       "provenanceUnknown": 0
     },
-    "downloadSnapshotAt": "2026-12-05T08:49:54Z",
+    "downloadSnapshotAt": "2026-12-06T06:08:42Z",
     "hashes": {
       "apps": 128,
       "sha256": 115,
