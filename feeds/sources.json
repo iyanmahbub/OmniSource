@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-01",
+  "generatedAt": "2026-12-07",
   "count": 111,
   "feed": {
     "name": "OmniSource",
@@ -3074,7 +3074,7 @@
       "appCount": 1,
       "verifiedApps": 1,
       "healthScore": 79.0,
-      "score": 88.4,
+      "score": 85.9,
       "status": "Verified",
       "level": "TRUSTED",
       "updateFrequencyDays": 54.6,

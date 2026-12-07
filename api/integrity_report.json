@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01",
+  "generatedAt": "2026-12-07",
   "totals": {
     "apps": 128,
     "pass": 104,
@@ -1823,8 +1823,8 @@
         "expectedSize": 226667533,
         "ok": false,
         "detail": "verification unavailable: HTTP Error 404: Not Found",
-        "at": "2026-12-01",
-        "durationMs": 101
+        "at": "2026-12-07",
+        "durationMs": 230
       }
     },
     {
@@ -2004,8 +2004,8 @@
         "expectedSize": 148174542,
         "ok": false,
         "detail": "verification unavailable: HTTP Error 404: Not Found",
-        "at": "2026-12-01",
-        "durationMs": 118
+        "at": "2026-12-07",
+        "durationMs": 104
       }
     },
     {
@@ -2070,8 +2070,8 @@
         "expectedSize": 273276588,
         "ok": false,
         "detail": "verification unavailable: HTTP Error 404: Not Found",
-        "at": "2026-12-01",
-        "durationMs": 289
+        "at": "2026-12-07",
+        "durationMs": 440
       }
     },
     {
@@ -2103,8 +2103,8 @@
         "expectedSize": 241651824,
         "ok": false,
         "detail": "verification unavailable: HTTP Error 404: Not Found",
-        "at": "2026-12-01",
-        "durationMs": 126
+        "at": "2026-12-07",
+        "durationMs": 257
       }
     },
     {
@@ -2810,8 +2810,8 @@
         "expectedSize": 125027873,
         "ok": false,
         "detail": "verification unavailable: HTTP Error 404: Not Found",
-        "at": "2026-12-01",
-        "durationMs": 117
+        "at": "2026-12-07",
+        "durationMs": 152
       }
     },
     {
@@ -4107,8 +4107,8 @@
         "expectedSize": 359508400,
         "ok": false,
         "detail": "verification unavailable: HTTP Error 404: Not Found",
-        "at": "2026-12-01",
-        "durationMs": 96
+        "at": "2026-12-07",
+        "durationMs": 114
       }
     },
     {
@@ -4790,8 +4790,8 @@
         "expectedSize": 13543234,
         "ok": false,
         "detail": "verification unavailable: HTTP Error 404: Not Found",
-        "at": "2026-12-01",
-        "durationMs": 160
+        "at": "2026-12-07",
+        "durationMs": 306
       }
     },
     {

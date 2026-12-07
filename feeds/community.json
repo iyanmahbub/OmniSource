@@ -1,78 +1,78 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01",
+  "generatedAt": "2026-12-07",
   "popular": [
     {
       "slug": "ytlite",
       "name": "YouTube Plus",
       "category": "photo-video",
-      "score": 0.7958
+      "score": 0.7608
     },
     {
       "slug": "turrit-mxgram",
       "name": "Turrit MxGram",
       "category": "social",
-      "score": 0.7958
+      "score": 0.7608
     },
     {
       "slug": "nuvio",
       "name": "Nuvio",
       "category": "photo-video",
-      "score": 0.7958
+      "score": 0.7608
     },
     {
       "slug": "msgplusx",
       "name": "MSGPlusX",
       "category": "social",
-      "score": 0.7958
+      "score": 0.7608
     },
     {
       "slug": "anymex",
       "name": "AnymeX",
       "category": "other",
-      "score": 0.7958
+      "score": 0.7608
     },
     {
       "slug": "ytmusic",
       "name": "YTMusicUltimate",
       "category": "music",
-      "score": 0.79
+      "score": 0.755
     },
     {
       "slug": "swiftgram",
       "name": "Swiftgram",
       "category": "social",
-      "score": 0.79
+      "score": 0.755
     },
     {
       "slug": "saber",
       "name": "Saber",
       "category": "utilities",
-      "score": 0.79
+      "score": 0.755
     },
     {
       "slug": "ryukgram",
       "name": "RyukGram",
       "category": "social",
-      "score": 0.79
+      "score": 0.755
     },
     {
       "slug": "reynard",
       "name": "Reynard",
       "category": "utilities",
-      "score": 0.79
+      "score": 0.755
     },
     {
       "slug": "nicegram",
       "name": "Nicegram",
       "category": "social",
-      "score": 0.79
+      "score": 0.755
     },
     {
       "slug": "monal",
       "name": "Monal",
       "category": "social",
-      "score": 0.79
+      "score": 0.755
     }
   ],
   "recentlyAdded": [],
