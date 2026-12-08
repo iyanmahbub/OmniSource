@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T20:05:11Z",
+  "generatedAt": "2026-12-08T18:56:57Z",
   "count": 111,
   "summary": {
     "verified": 52,
@@ -1007,28 +1007,6 @@
       }
     },
     {
-      "id": "Torrekie/Battman",
-      "source": "Torrekie/Battman",
-      "score": 88.4,
-      "status": "verified",
-      "legacy_level": "TRUSTED",
-      "legacy_status": "Verified",
-      "apps": [
-        "battman"
-      ],
-      "lastUpdate": "2026-10-14",
-      "health": "unknown",
-      "metrics": {
-        "uptime": 100.0,
-        "probes": 0,
-        "averageLatencyMs": null,
-        "averageUpdateGapDays": 54.6,
-        "brokenReleases": 0,
-        "currentlyReachable": "1/1",
-        "legacyScore": 68.39
-      }
-    },
-    {
       "id": "hrydgard/ppsspp",
       "source": "hrydgard/ppsspp",
       "score": 88.4,
@@ -1148,6 +1126,28 @@
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
         "legacyScore": 68.54
+      }
+    },
+    {
+      "id": "Torrekie/Battman",
+      "source": "Torrekie/Battman",
+      "score": 85.9,
+      "status": "verified",
+      "legacy_level": "TRUSTED",
+      "legacy_status": "Verified",
+      "apps": [
+        "battman"
+      ],
+      "lastUpdate": "2026-10-14",
+      "health": "unknown",
+      "metrics": {
+        "uptime": 100.0,
+        "probes": 0,
+        "averageLatencyMs": null,
+        "averageUpdateGapDays": 54.6,
+        "brokenReleases": 0,
+        "currentlyReachable": "1/1",
+        "legacyScore": 68.39
       }
     },
     {
