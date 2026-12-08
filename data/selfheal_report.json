@@ -1,12 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T04:55:48Z",
-  "issues": 28,
-  "autoFixable": 0,
+  "generatedAt": "2026-12-08T16:19:12Z",
+  "issues": 29,
+  "autoFixable": 2,
   "appliedFixes": 0,
   "byAction": {
     "repair": 1,
-    "replace": 22,
+    "replace": 21,
+    "retry": 2,
     "rebuild": 5
   },
   "plans": [
@@ -25,14 +26,14 @@
           "url": "https://apt.cercube.com/files/com.cercube.ios_6.4.2_iphoneos-arm.deb",
           "ok": false,
           "status": 404,
-          "latency_ms": 235,
+          "latency_ms": 238,
           "error": "HTTP 404"
         },
         {
           "url": "https://apt.cercube.com/files/com.cercube.ios_6.4.2_iphoneos-arm64e.deb",
           "ok": false,
           "status": 404,
-          "latency_ms": 226,
+          "latency_ms": 284,
           "error": "HTTP 404"
         }
       ],
@@ -176,13 +177,25 @@
       "type": "broken_download",
       "slug": "ryukgram-ig410",
       "severity": "high",
-      "detail": "HTTP 404",
-      "transient": false,
+      "detail": "<urlopen error timed out>",
+      "transient": true,
       "fallbacks": [],
       "fallbackProbes": [],
       "expectedSha256": "5e365019d7bf29b3a4ee3064b45f86876c878c52c960daa370b2092328871f9d",
-      "action": "replace",
-      "autoFixable": false
+      "action": "retry",
+      "autoFixable": true
+    },
+    {
+      "type": "broken_download",
+      "slug": "ryukgram-sidebyside",
+      "severity": "high",
+      "detail": "<urlopen error timed out>",
+      "transient": true,
+      "fallbacks": [],
+      "fallbackProbes": [],
+      "expectedSha256": "ec78b8b46427c2812639c3735ecb1c4bae5bbda4edbaba7a107b3e8b418880c5",
+      "action": "retry",
+      "autoFixable": true
     },
     {
       "type": "broken_download",
