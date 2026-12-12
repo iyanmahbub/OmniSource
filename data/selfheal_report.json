@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T05:16:40Z",
-  "issues": 29,
+  "generatedAt": "2026-12-12T20:57:36Z",
+  "issues": 30,
   "autoFixable": 0,
   "appliedFixes": 0,
   "byAction": {
     "repair": 1,
-    "replace": 23,
+    "replace": 24,
     "rebuild": 5
   },
   "plans": [
@@ -25,14 +25,14 @@
           "url": "https://apt.cercube.com/files/com.cercube.ios_6.4.2_iphoneos-arm.deb",
           "ok": false,
           "status": 404,
-          "latency_ms": 214,
+          "latency_ms": 120,
           "error": "HTTP 404"
         },
         {
           "url": "https://apt.cercube.com/files/com.cercube.ios_6.4.2_iphoneos-arm64e.deb",
           "ok": false,
           "status": 404,
-          "latency_ms": 250,
+          "latency_ms": 153,
           "error": "HTTP 404"
         }
       ],
@@ -193,6 +193,18 @@
       "fallbacks": [],
       "fallbackProbes": [],
       "expectedSha256": "ec78b8b46427c2812639c3735ecb1c4bae5bbda4edbaba7a107b3e8b418880c5",
+      "action": "replace",
+      "autoFixable": false
+    },
+    {
+      "type": "broken_download",
+      "slug": "sora",
+      "severity": "high",
+      "detail": "HTTP 404",
+      "transient": false,
+      "fallbacks": [],
+      "fallbackProbes": [],
+      "expectedSha256": "8bcdf430a58fb2aa55e9b841266a6aff731af7623fcbb90a8bc4654a10d7c1ce",
       "action": "replace",
       "autoFixable": false
     },
