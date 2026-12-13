@@ -4,7 +4,7 @@
   "feedVersion": "682a954d28f6",
   "data": {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-12T19:18:04Z",
+    "generatedAt": "2026-12-13T18:50:48Z",
     "verdict": "pass",
     "summary": {
       "apps": 128,
@@ -13,13 +13,13 @@
       "hashesMissing": 13,
       "hashesInvalid": 0,
       "duplicateBinaries": 0,
-      "downloadsFailing": 24,
+      "downloadsFailing": 25,
       "downloadsUnknown": 0,
       "provenanceOfficial": 107,
       "provenanceCommunity": 21,
       "provenanceUnknown": 0
     },
-    "downloadSnapshotAt": "2026-12-12T05:16:40Z",
+    "downloadSnapshotAt": "2026-12-13T09:01:46Z",
     "hashes": {
       "apps": 128,
       "sha256": 115,
@@ -120,7 +120,6 @@
         "serotonin",
         "sidestore",
         "snmessenger",
-        "sora",
         "spotiflac",
         "spotube",
         "statusmagic",
@@ -164,6 +163,7 @@
         "ryukgram",
         "ryukgram-ig410",
         "ryukgram-sidebyside",
+        "sora",
         "sparkle",
         "stikdebug",
         "swiftgram",
@@ -266,6 +266,12 @@
         "severity": "medium",
         "check": "download-unreachable",
         "id": "ryukgram-sidebyside",
+        "detail": "last recorded health probe could not reach the download; a retry may succeed"
+      },
+      {
+        "severity": "medium",
+        "check": "download-unreachable",
+        "id": "sora",
         "detail": "last recorded health probe could not reach the download; a retry may succeed"
       },
       {
