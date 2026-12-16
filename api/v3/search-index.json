@@ -1,10 +1,10 @@
 {
   "apiVersion": "3.0.0",
   "schemaVersion": 3,
-  "feedVersion": "682a954d28f6",
+  "feedVersion": "606bedce211c",
   "data": {
     "schemaVersion": 2,
-    "generatedAt": "2026-12-07",
+    "generatedAt": "2026-12-15",
     "count": 128,
     "fuse": {
       "keys": [

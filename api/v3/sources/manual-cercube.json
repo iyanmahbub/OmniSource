@@ -1,7 +1,7 @@
 {
   "apiVersion": "3.0.0",
   "schemaVersion": 3,
-  "feedVersion": "682a954d28f6",
+  "feedVersion": "606bedce211c",
   "data": {
     "id": "manual:cercube",
     "source": "Cercube (cercube.com - official sideload source altstore.cercube.com, jailbreak repo apt.cercube.com)",

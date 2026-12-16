@@ -1,14 +1,14 @@
 {
   "apiVersion": "3.0.0",
   "schemaVersion": 3,
-  "feedVersion": "682a954d28f6",
+  "feedVersion": "606bedce211c",
   "data": {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-07",
+    "generatedAt": "2026-12-15",
     "totals": {
       "sources": 128,
-      "healthy": 76,
-      "degraded": 49,
+      "healthy": 70,
+      "degraded": 55,
       "unavailable": 3,
       "unknown": 0
     },
@@ -16,7 +16,7 @@
       "status": "degraded",
       "lastBuild": "2026-10-28",
       "appsTotal": 128,
-      "appsHealthy": 76,
+      "appsHealthy": 70,
       "appsFailing": 5
     },
     "providers": [
@@ -48,10 +48,9 @@
       {
         "provider": "github",
         "apps": 110,
-        "healthy": 62,
+        "healthy": 56,
         "unavailable": 0,
         "lastResolvedFrom": {
-          "3105": "github:YangJiiii/3105",
           "aidoku": "github:Aidoku/Aidoku",
           "anymex": "github:RyanYuuki/AnymeX",
           "apollo": "github:Apollo-Reborn/Apollo-Reborn",
@@ -61,20 +60,17 @@
           "caperfhud": "github:bomberfish/CAPerfHUDSwift",
           "chan": "github:moffatman/chan",
           "conduit": "github:cogwheel0/conduit",
-          "cosmos": "github:clquwu/Cosmos-Music-Player",
           "cowabunga": "github:leminlimez/Cowabunga",
           "dopamine": "github:opa334/Dopamine",
           "dopamine-roothide": "github:roothide/Dopamine-roothide",
           "dynamiccow": "github:matteozappia/DynamicCow",
           "eclipse": "github:Soupy-dev/Eclipse",
           "escapeos": "github:pwnapplehat/EscapeOS",
-          "fladder": "github:DonutWare/Fladder",
           "helium": "github:leminlimez/Helium",
           "jellify": "github:Jellify-Music/App",
           "jellybook": "github:JellyBookOrg/JellyBook",
           "mangayomi": "github:kodjodevf/mangayomi",
           "manicemu": "github:Manic-EMU/ManicEMU",
-          "maxmusic": "github:Mark02-2012/MaxMusic",
           "monal": "github:monal-im/Monal",
           "spotiflac": "github:mornyeapp/Mornye",
           "mugunghwa": "github:s8ngyu/Mugunghwa",
@@ -91,7 +87,6 @@
           "saber": "github:saber-notes/saber",
           "sameboy": "github:LIJI32/SameBoy",
           "serotonin": "github:SerotoninApp/Serotonin",
-          "sidestore": "github:SideStore/SideStore",
           "statusmagic": "github:Avangelista/StatusMagic",
           "stikdebug": "github:StikDebug/StikDebug",
           "streamyfin": "github:streamyfin/streamyfin",
@@ -103,7 +98,6 @@
           "unc0ver": "github:pwn20wndstuff/Undecimus",
           "uprovid": "manual",
           "utm": "github:utmapp/UTM",
-          "voyager": "github:aeharding/voyager",
           "wdbfontoverwrite": "github:ginsudev/WDBFontOverwrite",
           "winston": "github:lo-cafe/winston",
           "youmod": "github:mrdrvt99/YouProEXTRA",
@@ -113,6 +107,7 @@
           "ytkp": "github:mrdrvt99/YouProEXTRA",
           "ytmusic": "github:mrdrvt99/YTMusicUltimate",
           "zeus": "github:ZeusLN/zeus",
+          "3105": "github:YangJiiii/3105",
           "airtroller": "github:sourcelocation/AirTroller",
           "animationspeed": "github:DevelopCubeLab/AnimationSpeed",
           "animegen": "github:cranci1/AnimeGen",
@@ -124,10 +119,12 @@
           "bootstrap": "github:roothide/Bootstrap",
           "cartube": "github:Avangelista/CarTube",
           "chatsen": "github:chatsen/chatsen",
+          "cosmos": "github:clquwu/Cosmos-Music-Player",
           "delta": "github:RileyTestut/Delta",
           "dolphinish": "github:OatmealDome/dolphin-ios",
           "enablequic": "github:DevelopCubeLab/EnableQUIC",
           "feather": "github:claration/Feather",
+          "fladder": "github:DonutWare/Fladder",
           "gopeed": "github:GopeedLab/gopeed",
           "hanami": "github:oolxg/Hanami",
           "ish": "github:ish-app/ish",
@@ -137,6 +134,7 @@
           "lara": "github:rooootdev/lara",
           "livecontainer": "github:LiveContainer/LiveContainer",
           "mame4ios": "github:yoshisuga/MAME4iOS",
+          "maxmusic": "github:Mark02-2012/MaxMusic",
           "maxtube": "github:Ashreq/ashstore-repo",
           "minivmac": "github:zydeco/minivmac4ios",
           "muffinstore": "github:mineek/MuffinStore",
@@ -150,6 +148,7 @@
           "qbitcontroller": "github:Bartuzen/qBitController",
           "redditfilter": "github:level3tjg/RedditFilter",
           "secondhand": "github:leminlimez/SecondHand",
+          "sidestore": "github:SideStore/SideStore",
           "snmessenger": "github:NguyenASang/SNMessenger",
           "sora": "github:cranci1/Sora",
           "spotube": "github:team-spotube/spotube",
@@ -159,6 +158,7 @@
           "uyouenhanced": "manual",
           "vcmi": "github:vcmi/vcmi",
           "vibecontainers": "github:GenericCoding/VibeContainers",
+          "voyager": "github:aeharding/voyager",
           "xenios": "github:xenios-jp/XeniOS",
           "yattee": "github:yattee/yattee"
         }
@@ -180,109 +180,6 @@
       "total": 128
     },
     "sources": [
-      {
-        "id": "3105",
-        "app": "3105",
-        "name": "3105",
-        "source": "YangJiiii/3105",
-        "sourceURL": "https://github.com/YangJiiii/3105",
-        "type": "github",
-        "status": "healthy",
-        "reachable": true,
-        "latency": 188,
-        "latencyMs": 188,
-        "checkedAt": "2026-10-28T04:23:28Z",
-        "checkedURL": "https://github.com/YangJiiii/3105/releases/download/v2.0/3105-2.0-build8-20260914-125906-unsigned.ipa",
-        "lastUpdate": "2026-09-14",
-        "valid": true,
-        "detail": "HTTP 200",
-        "history": [
-          {
-            "at": "2026-10-19",
-            "reachable": true,
-            "latencyMs": 180,
-            "detail": "HTTP 302"
-          },
-          {
-            "at": "2026-10-19",
-            "reachable": true,
-            "latencyMs": 173,
-            "detail": "HTTP 302"
-          },
-          {
-            "at": "2026-10-20",
-            "reachable": true,
-            "latencyMs": 130,
-            "detail": "HTTP 302"
-          },
-          {
-            "at": "2026-10-20",
-            "reachable": true,
-            "latencyMs": 107,
-            "detail": "HTTP 302"
-          },
-          {
-            "at": "2026-10-20",
-            "reachable": true,
-            "latencyMs": 148,
-            "detail": "HTTP 302"
-          },
-          {
-            "at": "2026-10-20",
-            "reachable": true,
-            "latencyMs": 194,
-            "detail": "HTTP 302"
-          },
-          {
-            "at": "2026-10-21",
-            "reachable": true,
-            "latencyMs": 168,
-            "detail": "HTTP 302"
-          },
-          {
-            "at": "2026-10-21",
-            "reachable": true,
-            "latencyMs": 225,
-            "detail": "HTTP 302"
-          },
-          {
-            "at": "2026-10-21",
-            "reachable": true,
-            "latencyMs": 88,
-            "detail": "HTTP 302"
-          },
-          {
-            "at": "2026-10-27T08:13:47Z",
-            "reachable": true,
-            "latencyMs": 279,
-            "detail": "HTTP 200"
-          },
-          {
-            "at": "2026-10-27T14:49:03Z",
-            "reachable": true,
-            "latencyMs": 179,
-            "detail": "HTTP 200"
-          },
-          {
-            "at": "2026-10-27T19:51:41Z",
-            "reachable": true,
-            "latencyMs": 363,
-            "detail": "HTTP 200"
-          },
-          {
-            "at": "2026-10-27T23:33:14Z",
-            "reachable": true,
-            "latencyMs": 355,
-            "detail": "HTTP 200"
-          },
-          {
-            "at": "2026-10-28T04:23:28Z",
-            "reachable": true,
-            "latencyMs": 188,
-            "detail": "HTTP 200"
-          }
-        ]
-      },
       {
         "id": "aidoku",
         "app": "aidoku",
@@ -1314,109 +1211,6 @@
         ]
       },
       {
-        "id": "cosmos",
-        "app": "cosmos",
-        "name": "Cosmos Music Player",
-        "source": "clquwu/Cosmos-Music-Player",
-        "sourceURL": "https://github.com/clquwu/Cosmos-Music-Player",
-        "type": "github",
-        "status": "healthy",
-        "reachable": true,
-        "latency": 295,
-        "latencyMs": 295,
-        "checkedAt": "2026-10-28T04:23:28Z",
-        "checkedURL": "https://github.com/clquwu/Cosmos-Music-Player/releases/download/1.2.5/Cosmos-Music-Player.ipa",
-        "lastUpdate": "2026-09-08",
-        "valid": true,
-        "detail": "HTTP 200",
-        "history": [
-          {
-            "at": "2026-10-19",
-            "reachable": true,
-            "latencyMs": 199,
-            "detail": "HTTP 302"
-          },
-          {
-            "at": "2026-10-19",
-            "reachable": true,
-            "latencyMs": 238,
-            "detail": "HTTP 302"
-          },
-          {
-            "at": "2026-10-20",
-            "reachable": true,
-            "latencyMs": 206,
-            "detail": "HTTP 302"
-          },
-          {
-            "at": "2026-10-20",
-            "reachable": true,
-            "latencyMs": 122,
-            "detail": "HTTP 302"
-          },
-          {
-            "at": "2026-10-20",
-            "reachable": true,
-            "latencyMs": 197,
-            "detail": "HTTP 302"
-          },
-          {
-            "at": "2026-10-20",
-            "reachable": true,
-            "latencyMs": 205,
-            "detail": "HTTP 302"
-          },
-          {
-            "at": "2026-10-21",
-            "reachable": true,
-            "latencyMs": 165,
-            "detail": "HTTP 302"
-          },
-          {
-            "at": "2026-10-21",
-            "reachable": true,
-            "latencyMs": 261,
-            "detail": "HTTP 302"
-          },
-          {
-            "at": "2026-10-21",
-            "reachable": true,
-            "latencyMs": 144,
-            "detail": "HTTP 302"
-          },
-          {
-            "at": "2026-10-27T08:13:47Z",
-            "reachable": true,
-            "latencyMs": 321,
-            "detail": "HTTP 200"
-          },
-          {
-            "at": "2026-10-27T14:49:03Z",
-            "reachable": true,
-            "latencyMs": 173,
-            "detail": "HTTP 200"
-          },
-          {
-            "at": "2026-10-27T19:51:41Z",
-            "reachable": true,
-            "latencyMs": 319,
-            "detail": "HTTP 200"
-          },
-          {
-            "at": "2026-10-27T23:33:14Z",
-            "reachable": true,
-            "latencyMs": 356,
-            "detail": "HTTP 200"
-          },
-          {
-            "at": "2026-10-28T04:23:28Z",
-            "reachable": true,
-            "latencyMs": 295,
-            "detail": "HTTP 200"
-          }
-        ]
-      },
-      {
         "id": "cowabunga",
         "app": "cowabunga",
         "name": "Cowabunga",
@@ -1982,109 +1776,6 @@
             "at": "2026-10-28T04:23:28Z",
             "reachable": true,
             "latencyMs": 298,
-            "detail": "HTTP 200"
-          }
-        ]
-      },
-      {
-        "id": "fladder",
-        "app": "fladder",
-        "name": "Fladder",
-        "source": "DonutWare/Fladder",
-        "sourceURL": "https://github.com/DonutWare/Fladder",
-        "type": "github",
-        "status": "healthy",
-        "reachable": true,
-        "latency": 308,
-        "latencyMs": 308,
-        "checkedAt": "2026-10-28T04:23:28Z",
-        "checkedURL": "https://github.com/DonutWare/Fladder/releases/download/v0.11.1/Fladder-iOS-0.11.1.ipa",
-        "lastUpdate": "2026-09-08",
-        "valid": true,
-        "detail": "HTTP 200",
-        "history": [
-          {
-            "at": "2026-10-19",
-            "reachable": true,
-            "latencyMs": 218,
-            "detail": "HTTP 302"
-          },
-          {
-            "at": "2026-10-19",
-            "reachable": true,
-            "latencyMs": 205,
-            "detail": "HTTP 302"
-          },
-          {
-            "at": "2026-10-20",
-            "reachable": true,
-            "latencyMs": 189,
-            "detail": "HTTP 302"
-          },
-          {
-            "at": "2026-10-20",
-            "reachable": true,
-            "latencyMs": 129,
-            "detail": "HTTP 302"
-          },
-          {
-            "at": "2026-10-20",
-            "reachable": true,
-            "latencyMs": 196,
-            "detail": "HTTP 302"
-          },
-          {
-            "at": "2026-10-20",
-            "reachable": true,
-            "latencyMs": 225,
-            "detail": "HTTP 302"
-          },
-          {
-            "at": "2026-10-21",
-            "reachable": true,
-            "latencyMs": 158,
-            "detail": "HTTP 302"
-          },
-          {
-            "at": "2026-10-21",
-            "reachable": true,
-            "latencyMs": 274,
-            "detail": "HTTP 302"
-          },
-          {
-            "at": "2026-10-21",
-            "reachable": true,
-            "latencyMs": 156,
-            "detail": "HTTP 302"
-          },
-          {
-            "at": "2026-10-27T08:13:47Z",
-            "reachable": true,
-            "latencyMs": 301,
-            "detail": "HTTP 200"
-          },
-          {
-            "at": "2026-10-27T14:49:03Z",
-            "reachable": true,
-            "latencyMs": 137,
-            "detail": "HTTP 200"
-          },
-          {
-            "at": "2026-10-27T19:51:41Z",
-            "reachable": true,
-            "latencyMs": 400,
-            "detail": "HTTP 200"
-          },
-          {
-            "at": "2026-10-27T23:33:14Z",
-            "reachable": true,
-            "latencyMs": 343,
-            "detail": "HTTP 200"
-          },
-          {
-            "at": "2026-10-28T04:23:28Z",
-            "reachable": true,
-            "latencyMs": 308,
             "detail": "HTTP 200"
           }
         ]
@@ -2909,109 +2600,6 @@
             "at": "2026-10-28T04:23:28Z",
             "reachable": true,
             "latencyMs": 203,
-            "detail": "HTTP 200"
-          }
-        ]
-      },
-      {
-        "id": "maxmusic",
-        "app": "maxmusic",
-        "name": "MaxMusic",
-        "source": "Mark02-2012/MaxMusic",
-        "sourceURL": "https://github.com/Mark02-2012/MaxMusic",
-        "type": "github",
-        "status": "healthy",
-        "reachable": true,
-        "latency": 287,
-        "latencyMs": 287,
-        "checkedAt": "2026-10-28T04:23:28Z",
-        "checkedURL": "https://github.com/Mark02-2012/MaxMusic/releases/download/MaxMusic_9.37.2_2.4.1_%2893%29/MaxMusic_2.4.1_9.37.2.ipa",
-        "lastUpdate": "2026-09-15",
-        "valid": true,
-        "detail": "HTTP 200",
-        "history": [
-          {
-            "at": "2026-10-19",
-            "reachable": true,
-            "latencyMs": 168,
-            "detail": "HTTP 302"
-          },
-          {
-            "at": "2026-10-19",
-            "reachable": true,
-            "latencyMs": 214,
-            "detail": "HTTP 302"
-          },
-          {
-            "at": "2026-10-20",
-            "reachable": true,
-            "latencyMs": 182,
-            "detail": "HTTP 302"
-          },
-          {
-            "at": "2026-10-20",
-            "reachable": true,
-            "latencyMs": 105,
-            "detail": "HTTP 302"
-          },
-          {
-            "at": "2026-10-20",
-            "reachable": true,
-            "latencyMs": 203,
-            "detail": "HTTP 302"
-          },
-          {
-            "at": "2026-10-20",
-            "reachable": true,
-            "latencyMs": 195,
-            "detail": "HTTP 302"
-          },
-          {
-            "at": "2026-10-21",
-            "reachable": true,
-            "latencyMs": 213,
-            "detail": "HTTP 302"
-          },
-          {
-            "at": "2026-10-21",
-            "reachable": true,
-            "latencyMs": 244,
-            "detail": "HTTP 302"
-          },
-          {
-            "at": "2026-10-21",
-            "reachable": true,
-            "latencyMs": 175,
-            "detail": "HTTP 302"
-          },
-          {
-            "at": "2026-10-27T08:13:47Z",
-            "reachable": true,
-            "latencyMs": 350,
-            "detail": "HTTP 200"
-          },
-          {
-            "at": "2026-10-27T14:49:03Z",
-            "reachable": true,
-            "latencyMs": 163,
-            "detail": "HTTP 200"
-          },
-          {
-            "at": "2026-10-27T19:51:41Z",
-            "reachable": true,
-            "latencyMs": 320,
-            "detail": "HTTP 200"
-          },
-          {
-            "at": "2026-10-27T23:33:14Z",
-            "reachable": true,
-            "latencyMs": 323,
-            "detail": "HTTP 200"
-          },
-          {
-            "at": "2026-10-28T04:23:28Z",
-            "reachable": true,
-            "latencyMs": 287,
             "detail": "HTTP 200"
           }
         ]
@@ -5077,109 +4665,6 @@
         ]
       },
       {
-        "id": "sidestore",
-        "app": "sidestore",
-        "name": "SideStore",
-        "source": "SideStore/SideStore",
-        "sourceURL": "https://github.com/SideStore/SideStore",
-        "type": "github",
-        "status": "healthy",
-        "reachable": true,
-        "latency": 173,
-        "latencyMs": 173,
-        "checkedAt": "2026-10-28T04:23:28Z",
-        "checkedURL": "https://github.com/SideStore/SideStore/releases/download/0.7.0-alpha/SideStore.ipa",
-        "lastUpdate": "2026-09-15",
-        "valid": true,
-        "detail": "HTTP 200",
-        "history": [
-          {
-            "at": "2026-10-19",
-            "reachable": true,
-            "latencyMs": 228,
-            "detail": "HTTP 302"
-          },
-          {
-            "at": "2026-10-19",
-            "reachable": true,
-            "latencyMs": 180,
-            "detail": "HTTP 302"
-          },
-          {
-            "at": "2026-10-20",
-            "reachable": true,
-            "latencyMs": 174,
-            "detail": "HTTP 302"
-          },
-          {
-            "at": "2026-10-20",
-            "reachable": true,
-            "latencyMs": 102,
-            "detail": "HTTP 302"
-          },
-          {
-            "at": "2026-10-20",
-            "reachable": true,
-            "latencyMs": 170,
-            "detail": "HTTP 302"
-          },
-          {
-            "at": "2026-10-20",
-            "reachable": true,
-            "latencyMs": 200,
-            "detail": "HTTP 302"
-          },
-          {
-            "at": "2026-10-21",
-            "reachable": true,
-            "latencyMs": 190,
-            "detail": "HTTP 302"
-          },
-          {
-            "at": "2026-10-21",
-            "reachable": true,
-            "latencyMs": 227,
-            "detail": "HTTP 302"
-          },
-          {
-            "at": "2026-10-21",
-            "reachable": true,
-            "latencyMs": 92,
-            "detail": "HTTP 302"
-          },
-          {
-            "at": "2026-10-27T08:13:47Z",
-            "reachable": true,
-            "latencyMs": 289,
-            "detail": "HTTP 200"
-          },
-          {
-            "at": "2026-10-27T14:49:03Z",
-            "reachable": true,
-            "latencyMs": 125,
-            "detail": "HTTP 200"
-          },
-          {
-            "at": "2026-10-27T19:51:41Z",
-            "reachable": true,
-            "latencyMs": 309,
-            "detail": "HTTP 200"
-          },
-          {
-            "at": "2026-10-27T23:33:14Z",
-            "reachable": true,
-            "latencyMs": 234,
-            "detail": "HTTP 200"
-          },
-          {
-            "at": "2026-10-28T04:23:28Z",
-            "reachable": true,
-            "latencyMs": 173,
-            "detail": "HTTP 200"
-          }
-        ]
-      },
-      {
         "id": "sparkle",
         "app": "sparkle",
         "name": "Sparkle",
@@ -6931,109 +6416,6 @@
         ]
       },
       {
-        "id": "voyager",
-        "app": "voyager",
-        "name": "Voyager",
-        "source": "aeharding/voyager",
-        "sourceURL": "https://github.com/aeharding/voyager",
-        "type": "github",
-        "status": "healthy",
-        "reachable": true,
-        "latency": 281,
-        "latencyMs": 281,
-        "checkedAt": "2026-10-28T04:23:28Z",
-        "checkedURL": "https://github.com/aeharding/voyager/releases/download/2.49.1/Voyager-iOS-2.49.1.ipa",
-        "lastUpdate": "2026-09-13",
-        "valid": true,
-        "detail": "HTTP 200",
-        "history": [
-          {
-            "at": "2026-10-19",
-            "reachable": true,
-            "latencyMs": 263,
-            "detail": "HTTP 302"
-          },
-          {
-            "at": "2026-10-19",
-            "reachable": true,
-            "latencyMs": 285,
-            "detail": "HTTP 302"
-          },
-          {
-            "at": "2026-10-20",
-            "reachable": true,
-            "latencyMs": 178,
-            "detail": "HTTP 302"
-          },
-          {
-            "at": "2026-10-20",
-            "reachable": true,
-            "latencyMs": 140,
-            "detail": "HTTP 302"
-          },
-          {
-            "at": "2026-10-20",
-            "reachable": true,
-            "latencyMs": 174,
-            "detail": "HTTP 302"
-          },
-          {
-            "at": "2026-10-20",
-            "reachable": true,
-            "latencyMs": 248,
-            "detail": "HTTP 302"
-          },
-          {
-            "at": "2026-10-21",
-            "reachable": true,
-            "latencyMs": 204,
-            "detail": "HTTP 302"
-          },
-          {
-            "at": "2026-10-21",
-            "reachable": true,
-            "latencyMs": 251,
-            "detail": "HTTP 302"
-          },
-          {
-            "at": "2026-10-21",
-            "reachable": true,
-            "latencyMs": 159,
-            "detail": "HTTP 302"
-          },
-          {
-            "at": "2026-10-27T08:13:47Z",
-            "reachable": true,
-            "latencyMs": 327,
-            "detail": "HTTP 200"
-          },
-          {
-            "at": "2026-10-27T14:49:03Z",
-            "reachable": true,
-            "latencyMs": 163,
-            "detail": "HTTP 200"
-          },
-          {
-            "at": "2026-10-27T19:51:41Z",
-            "reachable": true,
-            "latencyMs": 387,
-            "detail": "HTTP 200"
-          },
-          {
-            "at": "2026-10-27T23:33:14Z",
-            "reachable": true,
-            "latencyMs": 318,
-            "detail": "HTTP 200"
-          },
-          {
-            "at": "2026-10-28T04:23:28Z",
-            "reachable": true,
-            "latencyMs": 281,
-            "detail": "HTTP 200"
-          }
-        ]
-      },
-      {
         "id": "wdbfontoverwrite",
         "app": "wdbfontoverwrite",
         "name": "WDBFontOverwrite",
@@ -7956,6 +7338,109 @@
             "at": "2026-10-28T04:23:28Z",
             "reachable": true,
             "latencyMs": 289,
+            "detail": "HTTP 200"
+          }
+        ]
+      },
+      {
+        "id": "3105",
+        "app": "3105",
+        "name": "3105",
+        "source": "YangJiiii/3105",
+        "sourceURL": "https://github.com/YangJiiii/3105",
+        "type": "github",
+        "status": "degraded",
+        "reachable": true,
+        "latency": 188,
+        "latencyMs": 188,
+        "checkedAt": "2026-10-28T04:23:28Z",
+        "checkedURL": "https://github.com/YangJiiii/3105/releases/download/v2.0/3105-2.0-build8-20260914-125906-unsigned.ipa",
+        "lastUpdate": "2026-09-14",
+        "valid": true,
+        "detail": "HTTP 200",
+        "history": [
+          {
+            "at": "2026-10-19",
+            "reachable": true,
+            "latencyMs": 180,
+            "detail": "HTTP 302"
+          },
+          {
+            "at": "2026-10-19",
+            "reachable": true,
+            "latencyMs": 173,
+            "detail": "HTTP 302"
+          },
+          {
+            "at": "2026-10-20",
+            "reachable": true,
+            "latencyMs": 130,
+            "detail": "HTTP 302"
+          },
+          {
+            "at": "2026-10-20",
+            "reachable": true,
+            "latencyMs": 107,
+            "detail": "HTTP 302"
+          },
+          {
+            "at": "2026-10-20",
+            "reachable": true,
+            "latencyMs": 148,
+            "detail": "HTTP 302"
+          },
+          {
+            "at": "2026-10-20",
+            "reachable": true,
+            "latencyMs": 194,
+            "detail": "HTTP 302"
+          },
+          {
+            "at": "2026-10-21",
+            "reachable": true,
+            "latencyMs": 168,
+            "detail": "HTTP 302"
+          },
+          {
+            "at": "2026-10-21",
+            "reachable": true,
+            "latencyMs": 225,
+            "detail": "HTTP 302"
+          },
+          {
+            "at": "2026-10-21",
+            "reachable": true,
+            "latencyMs": 88,
+            "detail": "HTTP 302"
+          },
+          {
+            "at": "2026-10-27T08:13:47Z",
+            "reachable": true,
+            "latencyMs": 279,
+            "detail": "HTTP 200"
+          },
+          {
+            "at": "2026-10-27T14:49:03Z",
+            "reachable": true,
+            "latencyMs": 179,
+            "detail": "HTTP 200"
+          },
+          {
+            "at": "2026-10-27T19:51:41Z",
+            "reachable": true,
+            "latencyMs": 363,
+            "detail": "HTTP 200"
+          },
+          {
+            "at": "2026-10-27T23:33:14Z",
+            "reachable": true,
+            "latencyMs": 355,
+            "detail": "HTTP 200"
+          },
+          {
+            "at": "2026-10-28T04:23:28Z",
+            "reachable": true,
+            "latencyMs": 188,
             "detail": "HTTP 200"
           }
         ]
@@ -9094,6 +8579,109 @@
         ]
       },
       {
+        "id": "cosmos",
+        "app": "cosmos",
+        "name": "Cosmos Music Player",
+        "source": "clquwu/Cosmos-Music-Player",
+        "sourceURL": "https://github.com/clquwu/Cosmos-Music-Player",
+        "type": "github",
+        "status": "degraded",
+        "reachable": true,
+        "latency": 295,
+        "latencyMs": 295,
+        "checkedAt": "2026-10-28T04:23:28Z",
+        "checkedURL": "https://github.com/clquwu/Cosmos-Music-Player/releases/download/1.2.5/Cosmos-Music-Player.ipa",
+        "lastUpdate": "2026-09-08",
+        "valid": true,
+        "detail": "HTTP 200",
+        "history": [
+          {
+            "at": "2026-10-19",
+            "reachable": true,
+            "latencyMs": 199,
+            "detail": "HTTP 302"
+          },
+          {
+            "at": "2026-10-19",
+            "reachable": true,
+            "latencyMs": 238,
+            "detail": "HTTP 302"
+          },
+          {
+            "at": "2026-10-20",
+            "reachable": true,
+            "latencyMs": 206,
+            "detail": "HTTP 302"
+          },
+          {
+            "at": "2026-10-20",
+            "reachable": true,
+            "latencyMs": 122,
+            "detail": "HTTP 302"
+          },
+          {
+            "at": "2026-10-20",
+            "reachable": true,
+            "latencyMs": 197,
+            "detail": "HTTP 302"
+          },
+          {
+            "at": "2026-10-20",
+            "reachable": true,
+            "latencyMs": 205,
+            "detail": "HTTP 302"
+          },
+          {
+            "at": "2026-10-21",
+            "reachable": true,
+            "latencyMs": 165,
+            "detail": "HTTP 302"
+          },
+          {
+            "at": "2026-10-21",
+            "reachable": true,
+            "latencyMs": 261,
+            "detail": "HTTP 302"
+          },
+          {
+            "at": "2026-10-21",
+            "reachable": true,
+            "latencyMs": 144,
+            "detail": "HTTP 302"
+          },
+          {
+            "at": "2026-10-27T08:13:47Z",
+            "reachable": true,
+            "latencyMs": 321,
+            "detail": "HTTP 200"
+          },
+          {
+            "at": "2026-10-27T14:49:03Z",
+            "reachable": true,
+            "latencyMs": 173,
+            "detail": "HTTP 200"
+          },
+          {
+            "at": "2026-10-27T19:51:41Z",
+            "reachable": true,
+            "latencyMs": 319,
+            "detail": "HTTP 200"
+          },
+          {
+            "at": "2026-10-27T23:33:14Z",
+            "reachable": true,
+            "latencyMs": 356,
+            "detail": "HTTP 200"
+          },
+          {
+            "at": "2026-10-28T04:23:28Z",
+            "reachable": true,
+            "latencyMs": 295,
+            "detail": "HTTP 200"
+          }
+        ]
+      },
+      {
         "id": "delta",
         "app": "delta",
         "name": "Delta",
@@ -9501,6 +9089,109 @@
             "at": "2026-10-28T04:23:28Z",
             "reachable": true,
             "latencyMs": 249,
+            "detail": "HTTP 200"
+          }
+        ]
+      },
+      {
+        "id": "fladder",
+        "app": "fladder",
+        "name": "Fladder",
+        "source": "DonutWare/Fladder",
+        "sourceURL": "https://github.com/DonutWare/Fladder",
+        "type": "github",
+        "status": "degraded",
+        "reachable": true,
+        "latency": 308,
+        "latencyMs": 308,
+        "checkedAt": "2026-10-28T04:23:28Z",
+        "checkedURL": "https://github.com/DonutWare/Fladder/releases/download/v0.11.1/Fladder-iOS-0.11.1.ipa",
+        "lastUpdate": "2026-09-08",
+        "valid": true,
+        "detail": "HTTP 200",
+        "history": [
+          {
+            "at": "2026-10-19",
+            "reachable": true,
+            "latencyMs": 218,
+            "detail": "HTTP 302"
+          },
+          {
+            "at": "2026-10-19",
+            "reachable": true,
+            "latencyMs": 205,
+            "detail": "HTTP 302"
+          },
+          {
+            "at": "2026-10-20",
+            "reachable": true,
+            "latencyMs": 189,
+            "detail": "HTTP 302"
+          },
+          {
+            "at": "2026-10-20",
+            "reachable": true,
+            "latencyMs": 129,
+            "detail": "HTTP 302"
+          },
+          {
+            "at": "2026-10-20",
+            "reachable": true,
+            "latencyMs": 196,
+            "detail": "HTTP 302"
+          },
+          {
+            "at": "2026-10-20",
+            "reachable": true,
+            "latencyMs": 225,
+            "detail": "HTTP 302"
+          },
+          {
+            "at": "2026-10-21",
+            "reachable": true,
+            "latencyMs": 158,
+            "detail": "HTTP 302"
+          },
+          {
+            "at": "2026-10-21",
+            "reachable": true,
+            "latencyMs": 274,
+            "detail": "HTTP 302"
+          },
+          {
+            "at": "2026-10-21",
+            "reachable": true,
+            "latencyMs": 156,
+            "detail": "HTTP 302"
+          },
+          {
+            "at": "2026-10-27T08:13:47Z",
+            "reachable": true,
+            "latencyMs": 301,
+            "detail": "HTTP 200"
+          },
+          {
+            "at": "2026-10-27T14:49:03Z",
+            "reachable": true,
+            "latencyMs": 137,
+            "detail": "HTTP 200"
+          },
+          {
+            "at": "2026-10-27T19:51:41Z",
+            "reachable": true,
+            "latencyMs": 400,
+            "detail": "HTTP 200"
+          },
+          {
+            "at": "2026-10-27T23:33:14Z",
+            "reachable": true,
+            "latencyMs": 343,
+            "detail": "HTTP 200"
+          },
+          {
+            "at": "2026-10-28T04:23:28Z",
+            "reachable": true,
+            "latencyMs": 308,
             "detail": "HTTP 200"
           }
         ]
@@ -10634,6 +10325,109 @@
             "at": "2026-10-28T04:23:28Z",
             "reachable": true,
             "latencyMs": 289,
+            "detail": "HTTP 200"
+          }
+        ]
+      },
+      {
+        "id": "maxmusic",
+        "app": "maxmusic",
+        "name": "MaxMusic",
+        "source": "Mark02-2012/MaxMusic",
+        "sourceURL": "https://github.com/Mark02-2012/MaxMusic",
+        "type": "github",
+        "status": "degraded",
+        "reachable": true,
+        "latency": 287,
+        "latencyMs": 287,
+        "checkedAt": "2026-10-28T04:23:28Z",
+        "checkedURL": "https://github.com/Mark02-2012/MaxMusic/releases/download/MaxMusic_9.37.2_2.4.1_%2893%29/MaxMusic_2.4.1_9.37.2.ipa",
+        "lastUpdate": "2026-09-15",
+        "valid": true,
+        "detail": "HTTP 200",
+        "history": [
+          {
+            "at": "2026-10-19",
+            "reachable": true,
+            "latencyMs": 168,
+            "detail": "HTTP 302"
+          },
+          {
+            "at": "2026-10-19",
+            "reachable": true,
+            "latencyMs": 214,
+            "detail": "HTTP 302"
+          },
+          {
+            "at": "2026-10-20",
+            "reachable": true,
+            "latencyMs": 182,
+            "detail": "HTTP 302"
+          },
+          {
+            "at": "2026-10-20",
+            "reachable": true,
+            "latencyMs": 105,
+            "detail": "HTTP 302"
+          },
+          {
+            "at": "2026-10-20",
+            "reachable": true,
+            "latencyMs": 203,
+            "detail": "HTTP 302"
+          },
+          {
+            "at": "2026-10-20",
+            "reachable": true,
+            "latencyMs": 195,
+            "detail": "HTTP 302"
+          },
+          {
+            "at": "2026-10-21",
+            "reachable": true,
+            "latencyMs": 213,
+            "detail": "HTTP 302"
+          },
+          {
+            "at": "2026-10-21",
+            "reachable": true,
+            "latencyMs": 244,
+            "detail": "HTTP 302"
+          },
+          {
+            "at": "2026-10-21",
+            "reachable": true,
+            "latencyMs": 175,
+            "detail": "HTTP 302"
+          },
+          {
+            "at": "2026-10-27T08:13:47Z",
+            "reachable": true,
+            "latencyMs": 350,
+            "detail": "HTTP 200"
+          },
+          {
+            "at": "2026-10-27T14:49:03Z",
+            "reachable": true,
+            "latencyMs": 163,
+            "detail": "HTTP 200"
+          },
+          {
+            "at": "2026-10-27T19:51:41Z",
+            "reachable": true,
+            "latencyMs": 320,
+            "detail": "HTTP 200"
+          },
+          {
+            "at": "2026-10-27T23:33:14Z",
+            "reachable": true,
+            "latencyMs": 323,
+            "detail": "HTTP 200"
+          },
+          {
+            "at": "2026-10-28T04:23:28Z",
+            "reachable": true,
+            "latencyMs": 287,
             "detail": "HTTP 200"
           }
         ]
@@ -12184,6 +11978,109 @@
         ]
       },
       {
+        "id": "sidestore",
+        "app": "sidestore",
+        "name": "SideStore",
+        "source": "SideStore/SideStore",
+        "sourceURL": "https://github.com/SideStore/SideStore",
+        "type": "github",
+        "status": "degraded",
+        "reachable": true,
+        "latency": 173,
+        "latencyMs": 173,
+        "checkedAt": "2026-10-28T04:23:28Z",
+        "checkedURL": "https://github.com/SideStore/SideStore/releases/download/0.7.0-alpha/SideStore.ipa",
+        "lastUpdate": "2026-09-15",
+        "valid": true,
+        "detail": "HTTP 200",
+        "history": [
+          {
+            "at": "2026-10-19",
+            "reachable": true,
+            "latencyMs": 228,
+            "detail": "HTTP 302"
+          },
+          {
+            "at": "2026-10-19",
+            "reachable": true,
+            "latencyMs": 180,
+            "detail": "HTTP 302"
+          },
+          {
+            "at": "2026-10-20",
+            "reachable": true,
+            "latencyMs": 174,
+            "detail": "HTTP 302"
+          },
+          {
+            "at": "2026-10-20",
+            "reachable": true,
+            "latencyMs": 102,
+            "detail": "HTTP 302"
+          },
+          {
+            "at": "2026-10-20",
+            "reachable": true,
+            "latencyMs": 170,
+            "detail": "HTTP 302"
+          },
+          {
+            "at": "2026-10-20",
+            "reachable": true,
+            "latencyMs": 200,
+            "detail": "HTTP 302"
+          },
+          {
+            "at": "2026-10-21",
+            "reachable": true,
+            "latencyMs": 190,
+            "detail": "HTTP 302"
+          },
+          {
+            "at": "2026-10-21",
+            "reachable": true,
+            "latencyMs": 227,
+            "detail": "HTTP 302"
+          },
+          {
+            "at": "2026-10-21",
+            "reachable": true,
+            "latencyMs": 92,
+            "detail": "HTTP 302"
+          },
+          {
+            "at": "2026-10-27T08:13:47Z",
+            "reachable": true,
+            "latencyMs": 289,
+            "detail": "HTTP 200"
+          },
+          {
+            "at": "2026-10-27T14:49:03Z",
+            "reachable": true,
+            "latencyMs": 125,
+            "detail": "HTTP 200"
+          },
+          {
+            "at": "2026-10-27T19:51:41Z",
+            "reachable": true,
+            "latencyMs": 309,
+            "detail": "HTTP 200"
+          },
+          {
+            "at": "2026-10-27T23:33:14Z",
+            "reachable": true,
+            "latencyMs": 234,
+            "detail": "HTTP 200"
+          },
+          {
+            "at": "2026-10-28T04:23:28Z",
+            "reachable": true,
+            "latencyMs": 173,
+            "detail": "HTTP 200"
+          }
+        ]
+      },
+      {
         "id": "snmessenger",
         "app": "snmessenger",
         "name": "SNMessenger",
@@ -13106,6 +13003,109 @@
             "at": "2026-10-28T04:23:28Z",
             "reachable": true,
             "latencyMs": 270,
+            "detail": "HTTP 200"
+          }
+        ]
+      },
+      {
+        "id": "voyager",
+        "app": "voyager",
+        "name": "Voyager",
+        "source": "aeharding/voyager",
+        "sourceURL": "https://github.com/aeharding/voyager",
+        "type": "github",
+        "status": "degraded",
+        "reachable": true,
+        "latency": 281,
+        "latencyMs": 281,
+        "checkedAt": "2026-10-28T04:23:28Z",
+        "checkedURL": "https://github.com/aeharding/voyager/releases/download/2.49.1/Voyager-iOS-2.49.1.ipa",
+        "lastUpdate": "2026-09-13",
+        "valid": true,
+        "detail": "HTTP 200",
+        "history": [
+          {
+            "at": "2026-10-19",
+            "reachable": true,
+            "latencyMs": 263,
+            "detail": "HTTP 302"
+          },
+          {
+            "at": "2026-10-19",
+            "reachable": true,
+            "latencyMs": 285,
+            "detail": "HTTP 302"
+          },
+          {
+            "at": "2026-10-20",
+            "reachable": true,
+            "latencyMs": 178,
+            "detail": "HTTP 302"
+          },
+          {
+            "at": "2026-10-20",
+            "reachable": true,
+            "latencyMs": 140,
+            "detail": "HTTP 302"
+          },
+          {
+            "at": "2026-10-20",
+            "reachable": true,
+            "latencyMs": 174,
+            "detail": "HTTP 302"
+          },
+          {
+            "at": "2026-10-20",
+            "reachable": true,
+            "latencyMs": 248,
+            "detail": "HTTP 302"
+          },
+          {
+            "at": "2026-10-21",
+            "reachable": true,
+            "latencyMs": 204,
+            "detail": "HTTP 302"
+          },
+          {
+            "at": "2026-10-21",
+            "reachable": true,
+            "latencyMs": 251,
+            "detail": "HTTP 302"
+          },
+          {
+            "at": "2026-10-21",
+            "reachable": true,
+            "latencyMs": 159,
+            "detail": "HTTP 302"
+          },
+          {
+            "at": "2026-10-27T08:13:47Z",
+            "reachable": true,
+            "latencyMs": 327,
+            "detail": "HTTP 200"
+          },
+          {
+            "at": "2026-10-27T14:49:03Z",
+            "reachable": true,
+            "latencyMs": 163,
+            "detail": "HTTP 200"
+          },
+          {
+            "at": "2026-10-27T19:51:41Z",
+            "reachable": true,
+            "latencyMs": 387,
+            "detail": "HTTP 200"
+          },
+          {
+            "at": "2026-10-27T23:33:14Z",
+            "reachable": true,
+            "latencyMs": 318,
+            "detail": "HTTP 200"
+          },
+          {
+            "at": "2026-10-28T04:23:28Z",
+            "reachable": true,
+            "latencyMs": 281,
             "detail": "HTTP 200"
           }
         ]

@@ -1,10 +1,10 @@
 {
   "apiVersion": "3.0.0",
   "schemaVersion": 3,
-  "feedVersion": "682a954d28f6",
+  "feedVersion": "606bedce211c",
   "data": {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-07",
+    "generatedAt": "2026-12-15",
     "count": 128,
     "formula": {
       "weights": {
@@ -22,9 +22,9 @@
         "category": "music",
         "version": "5.2.6",
         "releaseDate": "2026-10-23",
-        "score": 0.7,
+        "score": 0.6467,
         "signals": {
-          "recency": 0.25,
+          "recency": 0.1167,
           "availability": 1.0,
           "featured": 1.0,
           "verification": 1.0
@@ -56,9 +56,9 @@
         "category": "photo-video",
         "version": "21.43.5",
         "releaseDate": "2026-10-27",
-        "score": 0.5267,
+        "score": 0.4733,
         "signals": {
-          "recency": 0.3167,
+          "recency": 0.1833,
           "availability": 1.0,
           "featured": 1.0,
           "verification": 0.0
@@ -73,9 +73,9 @@
         "category": "photo-video",
         "version": "21.43.5",
         "releaseDate": "2026-10-27",
-        "score": 0.5267,
+        "score": 0.4733,
         "signals": {
-          "recency": 0.3167,
+          "recency": 0.1833,
           "availability": 1.0,
           "featured": 1.0,
           "verification": 0.0
@@ -90,9 +90,9 @@
         "category": "photo-video",
         "version": "21.43.5",
         "releaseDate": "2026-10-27",
-        "score": 0.5267,
+        "score": 0.4733,
         "signals": {
-          "recency": 0.3167,
+          "recency": 0.1833,
           "availability": 1.0,
           "featured": 1.0,
           "verification": 0.0
@@ -107,9 +107,9 @@
         "category": "other",
         "version": "3.2.0",
         "releaseDate": "2026-10-27",
-        "score": 0.5267,
+        "score": 0.4733,
         "signals": {
-          "recency": 0.3167,
+          "recency": 0.1833,
           "availability": 1.0,
           "featured": 0.0,
           "verification": 1.0
@@ -124,9 +124,9 @@
         "category": "photo-video",
         "version": "0.6.5",
         "releaseDate": "2026-10-27",
-        "score": 0.5267,
+        "score": 0.4733,
         "signals": {
-          "recency": 0.3167,
+          "recency": 0.1833,
           "availability": 1.0,
           "featured": 0.0,
           "verification": 1.0
@@ -141,9 +141,9 @@
         "category": "music",
         "version": "9.43.2",
         "releaseDate": "2026-10-26",
-        "score": 0.52,
+        "score": 0.4667,
         "signals": {
-          "recency": 0.3,
+          "recency": 0.1667,
           "availability": 1.0,
           "featured": 1.0,
           "verification": 0.0
@@ -158,9 +158,9 @@
         "category": "utilities",
         "version": "1.37.0",
         "releaseDate": "2026-10-26",
-        "score": 0.52,
+        "score": 0.4667,
         "signals": {
-          "recency": 0.3,
+          "recency": 0.1667,
           "availability": 1.0,
           "featured": 0.0,
           "verification": 1.0
@@ -175,9 +175,9 @@
         "category": "utilities",
         "version": "4.2.2",
         "releaseDate": "2026-10-26",
-        "score": 0.52,
+        "score": 0.4667,
         "signals": {
-          "recency": 0.3,
+          "recency": 0.1667,
           "availability": 1.0,
           "featured": 0.0,
           "verification": 1.0
@@ -194,9 +194,9 @@
         "category": "photo-video",
         "version": "21.43.5",
         "releaseDate": "2026-10-27",
-        "score": 0.5267,
+        "score": 0.4733,
         "signals": {
-          "recency": 0.3167,
+          "recency": 0.1833,
           "availability": 1.0,
           "featured": 1.0,
           "verification": 0.0
@@ -211,9 +211,9 @@
         "category": "photo-video",
         "version": "21.43.5",
         "releaseDate": "2026-10-27",
-        "score": 0.5267,
+        "score": 0.4733,
         "signals": {
-          "recency": 0.3167,
+          "recency": 0.1833,
           "availability": 1.0,
           "featured": 1.0,
           "verification": 0.0
@@ -228,9 +228,9 @@
         "category": "photo-video",
         "version": "21.43.5",
         "releaseDate": "2026-10-27",
-        "score": 0.5267,
+        "score": 0.4733,
         "signals": {
-          "recency": 0.3167,
+          "recency": 0.1833,
           "availability": 1.0,
           "featured": 1.0,
           "verification": 0.0
@@ -245,9 +245,9 @@
         "category": "other",
         "version": "3.2.0",
         "releaseDate": "2026-10-27",
-        "score": 0.5267,
+        "score": 0.4733,
         "signals": {
-          "recency": 0.3167,
+          "recency": 0.1833,
           "availability": 1.0,
           "featured": 0.0,
           "verification": 1.0
@@ -262,9 +262,9 @@
         "category": "photo-video",
         "version": "0.6.5",
         "releaseDate": "2026-10-27",
-        "score": 0.5267,
+        "score": 0.4733,
         "signals": {
-          "recency": 0.3167,
+          "recency": 0.1833,
           "availability": 1.0,
           "featured": 0.0,
           "verification": 1.0
@@ -279,9 +279,9 @@
         "category": "social",
         "version": "8.84.0",
         "releaseDate": "2026-10-27",
-        "score": 0.3267,
+        "score": 0.2733,
         "signals": {
-          "recency": 0.3167,
+          "recency": 0.1833,
           "availability": 1.0,
           "featured": 0.0,
           "verification": 0.0
@@ -296,9 +296,9 @@
         "category": "social",
         "version": "585.0.0",
         "releaseDate": "2026-10-27",
-        "score": 0.3267,
+        "score": 0.2733,
         "signals": {
-          "recency": 0.3167,
+          "recency": 0.1833,
           "availability": 1.0,
           "featured": 0.0,
           "verification": 0.0
@@ -313,9 +313,9 @@
         "category": "social",
         "version": "1.5.7",
         "releaseDate": "2026-10-27",
-        "score": 0.3267,
+        "score": 0.2733,
         "signals": {
-          "recency": 0.3167,
+          "recency": 0.1833,
           "availability": 1.0,
           "featured": 0.0,
           "verification": 0.0
@@ -330,9 +330,9 @@
         "category": "music",
         "version": "9.43.2",
         "releaseDate": "2026-10-26",
-        "score": 0.52,
+        "score": 0.4667,
         "signals": {
-          "recency": 0.3,
+          "recency": 0.1667,
           "availability": 1.0,
           "featured": 1.0,
           "verification": 0.0
@@ -347,9 +347,9 @@
         "category": "utilities",
         "version": "1.37.0",
         "releaseDate": "2026-10-26",
-        "score": 0.52,
+        "score": 0.4667,
         "signals": {
-          "recency": 0.3,
+          "recency": 0.1667,
           "availability": 1.0,
           "featured": 0.0,
           "verification": 1.0
@@ -366,9 +366,9 @@
         "category": "photo-video",
         "version": "21.43.5",
         "releaseDate": "2026-10-27",
-        "score": 0.5267,
+        "score": 0.4733,
         "signals": {
-          "recency": 0.3167,
+          "recency": 0.1833,
           "availability": 1.0,
           "featured": 1.0,
           "verification": 0.0
@@ -383,9 +383,9 @@
         "category": "photo-video",
         "version": "21.43.5",
         "releaseDate": "2026-10-27",
-        "score": 0.5267,
+        "score": 0.4733,
         "signals": {
-          "recency": 0.3167,
+          "recency": 0.1833,
           "availability": 1.0,
           "featured": 1.0,
           "verification": 0.0
@@ -400,9 +400,9 @@
         "category": "photo-video",
         "version": "21.43.5",
         "releaseDate": "2026-10-27",
-        "score": 0.5267,
+        "score": 0.4733,
         "signals": {
-          "recency": 0.3167,
+          "recency": 0.1833,
           "availability": 1.0,
           "featured": 1.0,
           "verification": 0.0
@@ -417,9 +417,9 @@
         "category": "other",
         "version": "3.2.0",
         "releaseDate": "2026-10-27",
-        "score": 0.5267,
+        "score": 0.4733,
         "signals": {
-          "recency": 0.3167,
+          "recency": 0.1833,
           "availability": 1.0,
           "featured": 0.0,
           "verification": 1.0
@@ -434,9 +434,9 @@
         "category": "photo-video",
         "version": "0.6.5",
         "releaseDate": "2026-10-27",
-        "score": 0.5267,
+        "score": 0.4733,
         "signals": {
-          "recency": 0.3167,
+          "recency": 0.1833,
           "availability": 1.0,
           "featured": 0.0,
           "verification": 1.0
@@ -451,9 +451,9 @@
         "category": "social",
         "version": "8.84.0",
         "releaseDate": "2026-10-27",
-        "score": 0.3267,
+        "score": 0.2733,
         "signals": {
-          "recency": 0.3167,
+          "recency": 0.1833,
           "availability": 1.0,
           "featured": 0.0,
           "verification": 0.0
@@ -468,9 +468,9 @@
         "category": "social",
         "version": "585.0.0",
         "releaseDate": "2026-10-27",
-        "score": 0.3267,
+        "score": 0.2733,
         "signals": {
-          "recency": 0.3167,
+          "recency": 0.1833,
           "availability": 1.0,
           "featured": 0.0,
           "verification": 0.0
@@ -485,9 +485,9 @@
         "category": "social",
         "version": "1.5.7",
         "releaseDate": "2026-10-27",
-        "score": 0.3267,
+        "score": 0.2733,
         "signals": {
-          "recency": 0.3167,
+          "recency": 0.1833,
           "availability": 1.0,
           "featured": 0.0,
           "verification": 0.0
@@ -502,9 +502,9 @@
         "category": "music",
         "version": "9.43.2",
         "releaseDate": "2026-10-26",
-        "score": 0.52,
+        "score": 0.4667,
         "signals": {
-          "recency": 0.3,
+          "recency": 0.1667,
           "availability": 1.0,
           "featured": 1.0,
           "verification": 0.0
@@ -519,9 +519,9 @@
         "category": "utilities",
         "version": "1.37.0",
         "releaseDate": "2026-10-26",
-        "score": 0.52,
+        "score": 0.4667,
         "signals": {
-          "recency": 0.3,
+          "recency": 0.1667,
           "availability": 1.0,
           "featured": 0.0,
           "verification": 1.0
@@ -538,9 +538,9 @@
         "category": "music",
         "version": "5.2.6",
         "releaseDate": "2026-10-23",
-        "score": 0.7,
+        "score": 0.6467,
         "signals": {
-          "recency": 0.25,
+          "recency": 0.1167,
           "availability": 1.0,
           "featured": 1.0,
           "verification": 1.0
@@ -572,9 +572,9 @@
         "category": "photo-video",
         "version": "21.43.5",
         "releaseDate": "2026-10-27",
-        "score": 0.5267,
+        "score": 0.4733,
         "signals": {
-          "recency": 0.3167,
+          "recency": 0.1833,
           "availability": 1.0,
           "featured": 1.0,
           "verification": 0.0
@@ -589,9 +589,9 @@
         "category": "photo-video",
         "version": "21.43.5",
         "releaseDate": "2026-10-27",
-        "score": 0.5267,
+        "score": 0.4733,
         "signals": {
-          "recency": 0.3167,
+          "recency": 0.1833,
           "availability": 1.0,
           "featured": 1.0,
           "verification": 0.0
@@ -606,9 +606,9 @@
         "category": "photo-video",
         "version": "21.43.5",
         "releaseDate": "2026-10-27",
-        "score": 0.5267,
+        "score": 0.4733,
         "signals": {
-          "recency": 0.3167,
+          "recency": 0.1833,
           "availability": 1.0,
           "featured": 1.0,
           "verification": 0.0
@@ -623,9 +623,9 @@
         "category": "other",
         "version": "3.2.0",
         "releaseDate": "2026-10-27",
-        "score": 0.5267,
+        "score": 0.4733,
         "signals": {
-          "recency": 0.3167,
+          "recency": 0.1833,
           "availability": 1.0,
           "featured": 0.0,
           "verification": 1.0
@@ -640,9 +640,9 @@
         "category": "photo-video",
         "version": "0.6.5",
         "releaseDate": "2026-10-27",
-        "score": 0.5267,
+        "score": 0.4733,
         "signals": {
-          "recency": 0.3167,
+          "recency": 0.1833,
           "availability": 1.0,
           "featured": 0.0,
           "verification": 1.0
@@ -657,9 +657,9 @@
         "category": "music",
         "version": "9.43.2",
         "releaseDate": "2026-10-26",
-        "score": 0.52,
+        "score": 0.4667,
         "signals": {
-          "recency": 0.3,
+          "recency": 0.1667,
           "availability": 1.0,
           "featured": 1.0,
           "verification": 0.0
@@ -674,9 +674,9 @@
         "category": "utilities",
         "version": "1.37.0",
         "releaseDate": "2026-10-26",
-        "score": 0.52,
+        "score": 0.4667,
         "signals": {
-          "recency": 0.3,
+          "recency": 0.1667,
           "availability": 1.0,
           "featured": 0.0,
           "verification": 1.0
@@ -691,9 +691,9 @@
         "category": "utilities",
         "version": "4.2.2",
         "releaseDate": "2026-10-26",
-        "score": 0.52,
+        "score": 0.4667,
         "signals": {
-          "recency": 0.3,
+          "recency": 0.1667,
           "availability": 1.0,
           "featured": 0.0,
           "verification": 1.0
@@ -708,9 +708,9 @@
         "category": "social",
         "version": "6.4.24",
         "releaseDate": "2026-10-26",
-        "score": 0.52,
+        "score": 0.4667,
         "signals": {
-          "recency": 0.3,
+          "recency": 0.1667,
           "availability": 1.0,
           "featured": 0.0,
           "verification": 1.0
@@ -725,9 +725,9 @@
         "category": "other",
         "version": "1.4.2",
         "releaseDate": "2026-10-26",
-        "score": 0.52,
+        "score": 0.4667,
         "signals": {
-          "recency": 0.3,
+          "recency": 0.1667,
           "availability": 1.0,
           "featured": 0.0,
           "verification": 1.0
@@ -742,9 +742,9 @@
         "category": "utilities",
         "version": "0.19.0",
         "releaseDate": "2026-10-26",
-        "score": 0.52,
+        "score": 0.4667,
         "signals": {
-          "recency": 0.3,
+          "recency": 0.1667,
           "availability": 1.0,
           "featured": 0.0,
           "verification": 1.0
@@ -759,9 +759,9 @@
         "category": "social",
         "version": "2.6.5",
         "releaseDate": "2026-10-26",
-        "score": 0.52,
+        "score": 0.4667,
         "signals": {
-          "recency": 0.3,
+          "recency": 0.1667,
           "availability": 1.0,
           "featured": 0.0,
           "verification": 1.0
@@ -776,9 +776,9 @@
         "category": "photo-video",
         "version": "21.42.4",
         "releaseDate": "2026-10-25",
-        "score": 0.5133,
+        "score": 0.46,
         "signals": {
-          "recency": 0.2833,
+          "recency": 0.15,
           "availability": 1.0,
           "featured": 0.0,
           "verification": 1.0
@@ -793,9 +793,9 @@
         "category": "social",
         "version": "4.0.0",
         "releaseDate": "2026-10-25",
-        "score": 0.5133,
+        "score": 0.46,
         "signals": {
-          "recency": 0.2833,
+          "recency": 0.15,
           "availability": 1.0,
           "featured": 0.0,
           "verification": 1.0
@@ -810,9 +810,9 @@
         "category": "social",
         "version": "31.7",
         "releaseDate": "2026-10-24",
-        "score": 0.5067,
+        "score": 0.4533,
         "signals": {
-          "recency": 0.2667,
+          "recency": 0.1333,
           "availability": 1.0,
           "featured": 0.0,
           "verification": 1.0
@@ -827,9 +827,9 @@
         "category": "utilities",
         "version": "3.0.12-28",
         "releaseDate": "2026-10-24",
-        "score": 0.5067,
+        "score": 0.4533,
         "signals": {
-          "recency": 0.2667,
+          "recency": 0.1333,
           "availability": 1.0,
           "featured": 0.0,
           "verification": 1.0
@@ -844,9 +844,9 @@
         "category": "photo-video",
         "version": "6.4.2",
         "releaseDate": "2026-10-23",
-        "score": 0.5,
+        "score": 0.4467,
         "signals": {
-          "recency": 0.25,
+          "recency": 0.1167,
           "availability": 1.0,
           "featured": 0.0,
           "verification": 1.0
@@ -861,9 +861,9 @@
         "category": "social",
         "version": "452.0.1",
         "releaseDate": "2026-10-22",
-        "score": 0.4933,
+        "score": 0.44,
         "signals": {
-          "recency": 0.2333,
+          "recency": 0.1,
           "availability": 1.0,
           "featured": 0.0,
           "verification": 1.0
@@ -878,9 +878,9 @@
         "category": "social",
         "version": "47.4.0",
         "releaseDate": "2026-10-22",
-        "score": 0.4933,
+        "score": 0.44,
         "signals": {
-          "recency": 0.2333,
+          "recency": 0.1,
           "availability": 1.0,
           "featured": 0.0,
           "verification": 1.0
@@ -895,9 +895,9 @@
         "category": "utilities",
         "version": "3.0.12",
         "releaseDate": "2026-10-20",
-        "score": 0.48,
+        "score": 0.4267,
         "signals": {
-          "recency": 0.2,
+          "recency": 0.0667,
           "availability": 1.0,
           "featured": 0.0,
           "verification": 1.0
@@ -912,9 +912,9 @@
         "category": "entertainment",
         "version": "2.3.0",
         "releaseDate": "2026-10-20",
-        "score": 0.48,
+        "score": 0.4267,
         "signals": {
-          "recency": 0.2,
+          "recency": 0.0667,
           "availability": 1.0,
           "featured": 0.0,
           "verification": 1.0
@@ -929,9 +929,9 @@
         "category": "networking",
         "version": "3.4.4",
         "releaseDate": "2026-10-19",
-        "score": 0.4733,
+        "score": 0.42,
         "signals": {
-          "recency": 0.1833,
+          "recency": 0.05,
           "availability": 1.0,
           "featured": 0.0,
           "verification": 1.0
@@ -946,9 +946,9 @@
         "category": "utilities",
         "version": "1.27.15",
         "releaseDate": "2026-10-19",
-        "score": 0.4733,
+        "score": 0.42,
         "signals": {
-          "recency": 0.1833,
+          "recency": 0.05,
           "availability": 1.0,
           "featured": 0.0,
           "verification": 1.0
@@ -963,9 +963,9 @@
         "category": "utilities",
         "version": "5.0.8",
         "releaseDate": "2026-10-17T02:44:56Z",
-        "score": 0.46,
+        "score": 0.4067,
         "signals": {
-          "recency": 0.15,
+          "recency": 0.0167,
           "availability": 1.0,
           "featured": 0.0,
           "verification": 1.0
@@ -980,210 +980,6 @@
         "category": "music",
         "version": "1.3.0",
         "releaseDate": "2026-10-17",
-        "score": 0.46,
-        "signals": {
-          "recency": 0.15,
-          "availability": 1.0,
-          "featured": 0.0,
-          "verification": 1.0
-        },
-        "verificationLevel": "VERIFIED",
-        "featured": false,
-        "downloadReachable": true
-      },
-      {
-        "slug": "aidoku",
-        "name": "Aidoku",
-        "category": "other",
-        "version": "0.9",
-        "releaseDate": "2026-10-16",
-        "score": 0.4533,
-        "signals": {
-          "recency": 0.1333,
-          "availability": 1.0,
-          "featured": 0.0,
-          "verification": 1.0
-        },
-        "verificationLevel": "VERIFIED",
-        "featured": false,
-        "downloadReachable": true
-      },
-      {
-        "slug": "streamyfin",
-        "name": "Streamyfin",
-        "category": "photo-video",
-        "version": "0.55.2",
-        "releaseDate": "2026-10-16",
-        "score": 0.4533,
-        "signals": {
-          "recency": 0.1333,
-          "availability": 1.0,
-          "featured": 0.0,
-          "verification": 1.0
-        },
-        "verificationLevel": "VERIFIED",
-        "featured": false,
-        "downloadReachable": true
-      },
-      {
-        "slug": "neofreebird",
-        "name": "NeoFreeBird",
-        "category": "social",
-        "version": "7.2.0",
-        "releaseDate": "2026-10-16",
-        "score": 0.4533,
-        "signals": {
-          "recency": 0.1333,
-          "availability": 1.0,
-          "featured": 0.0,
-          "verification": 1.0
-        },
-        "verificationLevel": "VERIFIED",
-        "featured": false,
-        "downloadReachable": true
-      },
-      {
-        "slug": "escapeos",
-        "name": "EscapeOS",
-        "category": "utilities",
-        "version": "0.1.8",
-        "releaseDate": "2026-10-16",
-        "score": 0.4533,
-        "signals": {
-          "recency": 0.1333,
-          "availability": 1.0,
-          "featured": 0.0,
-          "verification": 1.0
-        },
-        "verificationLevel": "VERIFIED",
-        "featured": false,
-        "downloadReachable": true
-      },
-      {
-        "slug": "stikdebug",
-        "name": "StikDebug",
-        "category": "developer-tools",
-        "version": "3.1.15",
-        "releaseDate": "2026-10-15",
-        "score": 0.4467,
-        "signals": {
-          "recency": 0.1167,
-          "availability": 1.0,
-          "featured": 0.0,
-          "verification": 1.0
-        },
-        "verificationLevel": "VERIFIED",
-        "featured": false,
-        "downloadReachable": true
-      },
-      {
-        "slug": "battman",
-        "name": "Battman",
-        "category": "utilities",
-        "version": "1.1.0",
-        "releaseDate": "2026-10-14",
-        "score": 0.44,
-        "signals": {
-          "recency": 0.1,
-          "availability": 1.0,
-          "featured": 0.0,
-          "verification": 1.0
-        },
-        "verificationLevel": "VERIFIED",
-        "featured": false,
-        "downloadReachable": true
-      },
-      {
-        "slug": "orbot",
-        "name": "Orbot",
-        "category": "networking",
-        "version": "1.14.0",
-        "releaseDate": "2026-10-13",
-        "score": 0.4333,
-        "signals": {
-          "recency": 0.0833,
-          "availability": 1.0,
-          "featured": 0.0,
-          "verification": 1.0
-        },
-        "verificationLevel": "VERIFIED",
-        "featured": false,
-        "downloadReachable": true
-      },
-      {
-        "slug": "zeus",
-        "name": "Zeus",
-        "category": "utilities",
-        "version": "13.2.3",
-        "releaseDate": "2026-10-12",
-        "score": 0.4267,
-        "signals": {
-          "recency": 0.0667,
-          "availability": 1.0,
-          "featured": 0.0,
-          "verification": 1.0
-        },
-        "verificationLevel": "VERIFIED",
-        "featured": false,
-        "downloadReachable": true
-      },
-      {
-        "slug": "mangayomi",
-        "name": "Mangayomi",
-        "category": "other",
-        "version": "0.9.9",
-        "releaseDate": "2026-10-12",
-        "score": 0.4267,
-        "signals": {
-          "recency": 0.0667,
-          "availability": 1.0,
-          "featured": 0.0,
-          "verification": 1.0
-        },
-        "verificationLevel": "VERIFIED",
-        "featured": false,
-        "downloadReachable": true
-      },
-      {
-        "slug": "byetunes",
-        "name": "ByeTunes",
-        "category": "music",
-        "version": "2.6",
-        "releaseDate": "2026-10-12",
-        "score": 0.4267,
-        "signals": {
-          "recency": 0.0667,
-          "availability": 1.0,
-          "featured": 0.0,
-          "verification": 1.0
-        },
-        "verificationLevel": "VERIFIED",
-        "featured": false,
-        "downloadReachable": true
-      },
-      {
-        "slug": "trollfools",
-        "name": "TrollFools",
-        "category": "utilities",
-        "version": "4.4-257",
-        "releaseDate": "2026-10-11",
-        "score": 0.42,
-        "signals": {
-          "recency": 0.05,
-          "availability": 1.0,
-          "featured": 0.0,
-          "verification": 1.0
-        },
-        "verificationLevel": "VERIFIED",
-        "featured": false,
-        "downloadReachable": true
-      },
-      {
-        "slug": "sameboy",
-        "name": "SameBoy",
-        "category": "games",
-        "version": "1.0.4",
-        "releaseDate": "2026-10-09",
         "score": 0.4067,
         "signals": {
           "recency": 0.0167,
@@ -1264,6 +1060,23 @@
         "downloadReachable": true
       },
       {
+        "slug": "stikdebug",
+        "name": "StikDebug",
+        "category": "developer-tools",
+        "version": "3.1.15",
+        "releaseDate": "2026-10-15",
+        "score": 0.4,
+        "signals": {
+          "recency": 0.0,
+          "availability": 1.0,
+          "featured": 0.0,
+          "verification": 1.0
+        },
+        "verificationLevel": "VERIFIED",
+        "featured": false,
+        "downloadReachable": true
+      },
+      {
         "slug": "bhtwitter",
         "name": "BHTwitter",
         "category": "social",
@@ -1332,6 +1145,23 @@
         "downloadReachable": true
       },
       {
+        "slug": "aidoku",
+        "name": "Aidoku",
+        "category": "other",
+        "version": "0.9",
+        "releaseDate": "2026-10-16",
+        "score": 0.4,
+        "signals": {
+          "recency": 0.0,
+          "availability": 1.0,
+          "featured": 0.0,
+          "verification": 1.0
+        },
+        "verificationLevel": "VERIFIED",
+        "featured": false,
+        "downloadReachable": true
+      },
+      {
         "slug": "provenance",
         "name": "Provenance",
         "category": "games",
@@ -1383,11 +1213,45 @@
         "downloadReachable": true
       },
       {
+        "slug": "streamyfin",
+        "name": "Streamyfin",
+        "category": "photo-video",
+        "version": "0.55.2",
+        "releaseDate": "2026-10-16",
+        "score": 0.4,
+        "signals": {
+          "recency": 0.0,
+          "availability": 1.0,
+          "featured": 0.0,
+          "verification": 1.0
+        },
+        "verificationLevel": "VERIFIED",
+        "featured": false,
+        "downloadReachable": true
+      },
+      {
         "slug": "spotube",
         "name": "Spotube",
         "category": "music",
         "version": "5.1.2",
         "releaseDate": "2026-06-05",
+        "score": 0.4,
+        "signals": {
+          "recency": 0.0,
+          "availability": 1.0,
+          "featured": 0.0,
+          "verification": 1.0
+        },
+        "verificationLevel": "VERIFIED",
+        "featured": false,
+        "downloadReachable": true
+      },
+      {
+        "slug": "zeus",
+        "name": "Zeus",
+        "category": "utilities",
+        "version": "13.2.3",
+        "releaseDate": "2026-10-12",
         "score": 0.4,
         "signals": {
           "recency": 0.0,
@@ -1587,6 +1451,23 @@
         "downloadReachable": true
       },
       {
+        "slug": "neofreebird",
+        "name": "NeoFreeBird",
+        "category": "social",
+        "version": "7.2.0",
+        "releaseDate": "2026-10-16",
+        "score": 0.4,
+        "signals": {
+          "recency": 0.0,
+          "availability": 1.0,
+          "featured": 0.0,
+          "verification": 1.0
+        },
+        "verificationLevel": "VERIFIED",
+        "featured": false,
+        "downloadReachable": true
+      },
+      {
         "slug": "fladder",
         "name": "Fladder",
         "category": "photo-video",
@@ -1762,6 +1643,23 @@
         "category": "utilities",
         "version": "5.2.0",
         "releaseDate": "2020-06-09",
+        "score": 0.4,
+        "signals": {
+          "recency": 0.0,
+          "availability": 1.0,
+          "featured": 0.0,
+          "verification": 1.0
+        },
+        "verificationLevel": "VERIFIED",
+        "featured": false,
+        "downloadReachable": true
+      },
+      {
+        "slug": "sameboy",
+        "name": "SameBoy",
+        "category": "games",
+        "version": "1.0.4",
+        "releaseDate": "2026-10-09",
         "score": 0.4,
         "signals": {
           "recency": 0.0,
@@ -1995,6 +1893,23 @@
         "downloadReachable": true
       },
       {
+        "slug": "mangayomi",
+        "name": "Mangayomi",
+        "category": "other",
+        "version": "0.9.9",
+        "releaseDate": "2026-10-12",
+        "score": 0.4,
+        "signals": {
+          "recency": 0.0,
+          "availability": 1.0,
+          "featured": 0.0,
+          "verification": 1.0
+        },
+        "verificationLevel": "VERIFIED",
+        "featured": false,
+        "downloadReachable": true
+      },
+      {
         "slug": "nebuloiptv",
         "name": "Onside TV",
         "category": "photo-video",
@@ -2029,11 +1944,62 @@
         "downloadReachable": true
       },
       {
+        "slug": "trollfools",
+        "name": "TrollFools",
+        "category": "utilities",
+        "version": "4.4-257",
+        "releaseDate": "2026-10-11",
+        "score": 0.4,
+        "signals": {
+          "recency": 0.0,
+          "availability": 1.0,
+          "featured": 0.0,
+          "verification": 1.0
+        },
+        "verificationLevel": "VERIFIED",
+        "featured": false,
+        "downloadReachable": true
+      },
+      {
         "slug": "lara",
         "name": "Lara",
         "category": "utilities",
         "version": "0.2",
         "releaseDate": "2026-05-22",
+        "score": 0.4,
+        "signals": {
+          "recency": 0.0,
+          "availability": 1.0,
+          "featured": 0.0,
+          "verification": 1.0
+        },
+        "verificationLevel": "VERIFIED",
+        "featured": false,
+        "downloadReachable": true
+      },
+      {
+        "slug": "orbot",
+        "name": "Orbot",
+        "category": "networking",
+        "version": "1.14.0",
+        "releaseDate": "2026-10-13",
+        "score": 0.4,
+        "signals": {
+          "recency": 0.0,
+          "availability": 1.0,
+          "featured": 0.0,
+          "verification": 1.0
+        },
+        "verificationLevel": "VERIFIED",
+        "featured": false,
+        "downloadReachable": true
+      },
+      {
+        "slug": "byetunes",
+        "name": "ByeTunes",
+        "category": "music",
+        "version": "2.6",
+        "releaseDate": "2026-10-12",
         "score": 0.4,
         "signals": {
           "recency": 0.0,
@@ -2318,6 +2284,23 @@
         "downloadReachable": true
       },
       {
+        "slug": "escapeos",
+        "name": "EscapeOS",
+        "category": "utilities",
+        "version": "0.1.8",
+        "releaseDate": "2026-10-16",
+        "score": 0.4,
+        "signals": {
+          "recency": 0.0,
+          "availability": 1.0,
+          "featured": 0.0,
+          "verification": 1.0
+        },
+        "verificationLevel": "VERIFIED",
+        "featured": false,
+        "downloadReachable": true
+      },
+      {
         "slug": "3105",
         "name": "3105",
         "category": "utilities",
@@ -2340,6 +2323,23 @@
         "category": "utilities",
         "version": "1.0",
         "releaseDate": "2026-08-28",
+        "score": 0.4,
+        "signals": {
+          "recency": 0.0,
+          "availability": 1.0,
+          "featured": 0.0,
+          "verification": 1.0
+        },
+        "verificationLevel": "VERIFIED",
+        "featured": false,
+        "downloadReachable": true
+      },
+      {
+        "slug": "battman",
+        "name": "Battman",
+        "category": "utilities",
+        "version": "1.1.0",
+        "releaseDate": "2026-10-14",
         "score": 0.4,
         "signals": {
           "recency": 0.0,
@@ -2408,9 +2408,9 @@
         "category": "social",
         "version": "8.84.0",
         "releaseDate": "2026-10-27",
-        "score": 0.3267,
+        "score": 0.2733,
         "signals": {
-          "recency": 0.3167,
+          "recency": 0.1833,
           "availability": 1.0,
           "featured": 0.0,
           "verification": 0.0
@@ -2425,9 +2425,9 @@
         "category": "social",
         "version": "585.0.0",
         "releaseDate": "2026-10-27",
-        "score": 0.3267,
+        "score": 0.2733,
         "signals": {
-          "recency": 0.3167,
+          "recency": 0.1833,
           "availability": 1.0,
           "featured": 0.0,
           "verification": 0.0
@@ -2442,9 +2442,9 @@
         "category": "social",
         "version": "1.5.7",
         "releaseDate": "2026-10-27",
-        "score": 0.3267,
+        "score": 0.2733,
         "signals": {
-          "recency": 0.3167,
+          "recency": 0.1833,
           "availability": 1.0,
           "featured": 0.0,
           "verification": 0.0
@@ -2459,9 +2459,9 @@
         "category": "photo-video",
         "version": "8.5.9",
         "releaseDate": "2026-10-26",
-        "score": 0.32,
+        "score": 0.2667,
         "signals": {
-          "recency": 0.3,
+          "recency": 0.1667,
           "availability": 1.0,
           "featured": 0.0,
           "verification": 0.0
@@ -2476,9 +2476,9 @@
         "category": "social",
         "version": "13.1.1",
         "releaseDate": "2026-10-26",
-        "score": 0.32,
+        "score": 0.2667,
         "signals": {
-          "recency": 0.3,
+          "recency": 0.1667,
           "availability": 1.0,
           "featured": 0.0,
           "verification": 0.0
@@ -2493,9 +2493,9 @@
         "category": "social",
         "version": "453.0.0",
         "releaseDate": "2026-10-26",
-        "score": 0.32,
+        "score": 0.2667,
         "signals": {
-          "recency": 0.3,
+          "recency": 0.1667,
           "availability": 1.0,
           "featured": 0.0,
           "verification": 0.0
@@ -2510,9 +2510,9 @@
         "category": "social",
         "version": "453.0.0",
         "releaseDate": "2026-10-26",
-        "score": 0.32,
+        "score": 0.2667,
         "signals": {
-          "recency": 0.3,
+          "recency": 0.1667,
           "availability": 1.0,
           "featured": 0.0,
           "verification": 0.0
@@ -2527,9 +2527,9 @@
         "category": "social",
         "version": "453.0",
         "releaseDate": "2026-10-26",
-        "score": 0.32,
+        "score": 0.2667,
         "signals": {
-          "recency": 0.3,
+          "recency": 0.1667,
           "availability": 1.0,
           "featured": 0.0,
           "verification": 0.0
@@ -2544,9 +2544,9 @@
         "category": "social",
         "version": "13.1.1",
         "releaseDate": "2026-10-23",
-        "score": 0.3,
+        "score": 0.2467,
         "signals": {
-          "recency": 0.25,
+          "recency": 0.1167,
           "availability": 1.0,
           "featured": 0.0,
           "verification": 0.0
@@ -2561,9 +2561,9 @@
         "category": "social",
         "version": "584.1.0",
         "releaseDate": "2026-10-23",
-        "score": 0.3,
+        "score": 0.2467,
         "signals": {
-          "recency": 0.25,
+          "recency": 0.1167,
           "availability": 1.0,
           "featured": 0.0,
           "verification": 0.0
@@ -2663,9 +2663,9 @@
         "category": "social",
         "version": "584.0.0",
         "releaseDate": "2026-10-17",
-        "score": 0.06,
+        "score": 0.0067,
         "signals": {
-          "recency": 0.15,
+          "recency": 0.0167,
           "availability": 0.0,
           "featured": 0.0,
           "verification": 0.0

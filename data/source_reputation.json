@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T02:29:14Z",
+  "generatedAt": "2026-12-16T02:33:26Z",
   "count": 111,
   "summary": {
     "verified": 52,
@@ -830,28 +830,6 @@
       }
     },
     {
-      "id": "Anxcye/anx-reader",
-      "source": "Anxcye/anx-reader",
-      "score": 92.4,
-      "status": "verified",
-      "legacy_level": "TRUSTED",
-      "legacy_status": "Verified",
-      "apps": [
-        "anxreader"
-      ],
-      "lastUpdate": "2026-03-19",
-      "health": "unknown",
-      "metrics": {
-        "uptime": 100.0,
-        "probes": 0,
-        "averageLatencyMs": null,
-        "averageUpdateGapDays": 23.8,
-        "brokenReleases": 0,
-        "currentlyReachable": "1/1",
-        "legacyScore": 72.66
-      }
-    },
-    {
       "id": "YangJiiii/3105",
       "source": "YangJiiii/3105",
       "score": 92.4,
@@ -960,6 +938,28 @@
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
         "legacyScore": 68.03
+      }
+    },
+    {
+      "id": "Anxcye/anx-reader",
+      "source": "Anxcye/anx-reader",
+      "score": 89.9,
+      "status": "verified",
+      "legacy_level": "TRUSTED",
+      "legacy_status": "Verified",
+      "apps": [
+        "anxreader"
+      ],
+      "lastUpdate": "2026-03-19",
+      "health": "unknown",
+      "metrics": {
+        "uptime": 100.0,
+        "probes": 0,
+        "averageLatencyMs": null,
+        "averageUpdateGapDays": 23.8,
+        "brokenReleases": 0,
+        "currentlyReachable": "1/1",
+        "legacyScore": 72.66
       }
     },
     {
