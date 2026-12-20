@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T09:56:53Z",
-  "issues": 30,
+  "generatedAt": "2026-12-20T15:36:46Z",
+  "issues": 31,
   "autoFixable": 0,
   "appliedFixes": 0,
   "byAction": {
-    "repair": 1,
+    "repair": 2,
     "replace": 24,
     "rebuild": 5
   },
@@ -25,14 +25,14 @@
           "url": "https://apt.cercube.com/files/com.cercube.ios_6.4.2_iphoneos-arm.deb",
           "ok": false,
           "status": 404,
-          "latency_ms": 124,
+          "latency_ms": 195,
           "error": "HTTP 404"
         },
         {
           "url": "https://apt.cercube.com/files/com.cercube.ios_6.4.2_iphoneos-arm64e.deb",
           "ok": false,
           "status": 404,
-          "latency_ms": 136,
+          "latency_ms": 191,
           "error": "HTTP 404"
         }
       ],
@@ -294,6 +294,28 @@
     },
     {
       "type": "broken_download",
+      "slug": "uyouenhanced",
+      "severity": "high",
+      "detail": "<urlopen error [Errno 104] Connection reset by peer>",
+      "transient": false,
+      "fallbacks": [
+        "https://dn720705.ca.archive.org/0/items/YouTubeRebornPlus_19.10.5-4.2.6/yt-uYE-21144-305.ipa"
+      ],
+      "fallbackProbes": [
+        {
+          "url": "https://dn720705.ca.archive.org/0/items/YouTubeRebornPlus_19.10.5-4.2.6/yt-uYE-21144-305.ipa",
+          "ok": false,
+          "status": 500,
+          "latency_ms": 3720,
+          "error": "HTTP 500"
+        }
+      ],
+      "expectedSha256": "a504baed9952f4e352b4f21906bb6bb1fc199d43a4a724eee2a2eab40c287bcb",
+      "action": "repair",
+      "autoFixable": false
+    },
+    {
+      "type": "broken_download",
       "slug": "youmod",
       "severity": "high",
       "detail": "HTTP 404",
@@ -385,6 +407,14 @@
       "field": "downloadURL",
       "replaceWith": "https://apt.cercube.com/files/com.cercube.ios_6.4.2_iphoneos-arm.deb",
       "reason": "HTTP 404",
+      "reviewRequired": true,
+      "digestVerified": false
+    },
+    {
+      "slug": "uyouenhanced",
+      "field": "downloadURL",
+      "replaceWith": "https://dn720705.ca.archive.org/0/items/YouTubeRebornPlus_19.10.5-4.2.6/yt-uYE-21144-305.ipa",
+      "reason": "<urlopen error [Errno 104] Connection reset by peer>",
       "reviewRequired": true,
       "digestVerified": false
     }
