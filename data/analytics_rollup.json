@@ -18,29 +18,8 @@
     "updatedAppsThisWeek": 0,
     "clientsSupported": 7
   },
-  "coverageDays": 12,
+  "coverageDays": 10,
   "daily": [
-    {
-      "date": "2026-12-09",
-      "metrics": {
-        "sourcesOk": 109.0,
-        "downloadsOk": 105.0
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "metrics": {
-        "sourcesOk": 109.0,
-        "downloadsOk": 105.0
-      }
-    },
-    {
-      "date": "2026-12-11",
-      "metrics": {
-        "sourcesOk": 109.0,
-        "downloadsOk": 104.0
-      }
-    },
     {
       "date": "2026-12-12",
       "metrics": {
@@ -106,7 +85,14 @@
     {
       "date": "2026-12-20",
       "metrics": {
-        "sourcesOk": 108.0,
+        "sourcesOk": 107.0,
+        "downloadsOk": 103.0
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "metrics": {
+        "sourcesOk": 107.0,
         "downloadsOk": 103.0
       }
     }
@@ -114,9 +100,9 @@
   "weekly": [
     {
       "week": "2026-W50",
-      "days": 5,
+      "days": 2,
       "averages": {
-        "downloadsOk": 104.0,
+        "downloadsOk": 103.0,
         "sourcesOk": 109.0
       }
     },
@@ -129,25 +115,33 @@
         "downloadsOk": 103.0,
         "newThisWeek": 0.0,
         "sources": 15.86,
-        "sourcesOk": 107.86,
+        "sourcesOk": 107.71,
         "updatedThisWeek": 0.0,
         "verified": 15.0
+      }
+    },
+    {
+      "week": "2026-W52",
+      "days": 1,
+      "averages": {
+        "downloadsOk": 103.0,
+        "sourcesOk": 107.0
       }
     }
   ],
   "monthly": [
     {
       "month": "2026-12",
-      "days": 12,
+      "days": 10,
       "averages": {
-        "apps": 10.67,
-        "deadLinks": 0.25,
-        "downloadsOk": 103.42,
+        "apps": 12.8,
+        "deadLinks": 0.3,
+        "downloadsOk": 103.0,
         "newThisWeek": 0.0,
-        "sources": 9.25,
-        "sourcesOk": 108.33,
+        "sources": 11.1,
+        "sourcesOk": 107.9,
         "updatedThisWeek": 0.0,
-        "verified": 8.75
+        "verified": 10.5
       }
     }
   ]
