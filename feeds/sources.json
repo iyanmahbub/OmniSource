@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-15",
+  "generatedAt": "2026-12-21",
   "count": 111,
   "feed": {
     "name": "OmniSource",
@@ -1921,7 +1921,7 @@
       "appCount": 1,
       "verifiedApps": 1,
       "healthScore": 79.0,
-      "score": 93.4,
+      "score": 90.9,
       "status": "Verified",
       "level": "TRUSTED",
       "updateFrequencyDays": 48.3,
@@ -2170,7 +2170,7 @@
       "appCount": 1,
       "verifiedApps": 1,
       "healthScore": 77.0,
-      "score": 83.4,
+      "score": 80.9,
       "status": "Community Verified",
       "level": "RELIABLE",
       "updateFrequencyDays": 40.3,
@@ -3074,9 +3074,9 @@
       "appCount": 1,
       "verifiedApps": 1,
       "healthScore": 79.0,
-      "score": 85.9,
-      "status": "Verified",
-      "level": "TRUSTED",
+      "score": 83.4,
+      "status": "Community Verified",
+      "level": "RELIABLE",
       "updateFrequencyDays": 54.6,
       "lastUpdate": "2026-10-14",
       "feedURL": "https://raynmahbub.github.io/OmniSource/feeds/battman.json"
@@ -3190,7 +3190,7 @@
       "appCount": 1,
       "verifiedApps": 1,
       "healthScore": 77.0,
-      "score": 83.4,
+      "score": 80.9,
       "status": "Community Verified",
       "level": "RELIABLE",
       "updateFrequencyDays": 66.9,
@@ -3374,9 +3374,9 @@
   ],
   "statuses": {
     "Warning": 9,
-    "Verified": 43,
+    "Verified": 42,
     "Inactive": 22,
-    "Community Verified": 24,
+    "Community Verified": 25,
     "Deprecated": 12,
     "Maintained": 1
   }

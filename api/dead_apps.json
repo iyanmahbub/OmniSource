@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15",
+  "generatedAt": "2026-12-21",
   "thresholds": {
     "warning": 90,
     "stale": 180,
     "archived": 365
   },
-  "count": 69,
+  "count": 73,
   "summary": {
-    "warning": 24,
-    "stale": 11,
+    "warning": 27,
+    "stale": 12,
     "archived": 34,
     "critical": 0
   },
@@ -18,126 +18,318 @@
       "slug": "airtroller",
       "name": "AirTroller",
       "lastUpdate": "2022-11-26",
-      "daysSinceUpdate": 1480,
+      "daysSinceUpdate": 1486,
       "classification": "archived",
       "removedReleases": 0,
       "supersededReleases": 0,
       "reasons": [
-        "no update for 1480 days (threshold 365)"
+        "no update for 1486 days (threshold 365)"
       ]
     },
     {
       "slug": "animationspeed",
       "name": "Animation Speed",
       "lastUpdate": "2025-05-27",
-      "daysSinceUpdate": 567,
+      "daysSinceUpdate": 573,
       "classification": "archived",
       "removedReleases": 0,
       "supersededReleases": 0,
       "reasons": [
-        "no update for 567 days (threshold 365)"
+        "no update for 573 days (threshold 365)"
       ]
     },
     {
       "slug": "animegen",
       "name": "AnimeGen",
       "lastUpdate": "2025-03-04",
-      "daysSinceUpdate": 651,
+      "daysSinceUpdate": 657,
       "classification": "archived",
       "removedReleases": 0,
       "supersededReleases": 0,
       "reasons": [
-        "no update for 651 days (threshold 365)"
+        "no update for 657 days (threshold 365)"
       ]
     },
     {
       "slug": "batteryinfo",
       "name": "Battery Info",
       "lastUpdate": "2025-07-09",
-      "daysSinceUpdate": 524,
+      "daysSinceUpdate": 530,
       "classification": "archived",
       "removedReleases": 0,
       "supersededReleases": 0,
       "reasons": [
-        "no update for 524 days (threshold 365)"
+        "no update for 530 days (threshold 365)"
       ]
     },
     {
       "slug": "bhinstagram",
       "name": "BHInstagram",
       "lastUpdate": "2025-05-14",
-      "daysSinceUpdate": 580,
+      "daysSinceUpdate": 586,
       "classification": "archived",
       "removedReleases": 0,
       "supersededReleases": 0,
       "reasons": [
-        "no update for 580 days (threshold 365)"
+        "no update for 586 days (threshold 365)"
       ]
     },
     {
       "slug": "bhtwitter",
       "name": "BHTwitter",
       "lastUpdate": "2025-05-13",
-      "daysSinceUpdate": 581,
+      "daysSinceUpdate": 587,
       "classification": "archived",
       "removedReleases": 0,
       "supersededReleases": 0,
       "reasons": [
-        "no update for 581 days (threshold 365)"
+        "no update for 587 days (threshold 365)"
       ]
     },
     {
       "slug": "caperfhud",
       "name": "CAPerfHUD",
       "lastUpdate": "2023-12-19",
-      "daysSinceUpdate": 1092,
+      "daysSinceUpdate": 1098,
       "classification": "archived",
       "removedReleases": 0,
       "supersededReleases": 0,
       "reasons": [
-        "no update for 1092 days (threshold 365)"
+        "no update for 1098 days (threshold 365)"
       ]
     },
     {
       "slug": "cartube",
       "name": "CarTube",
       "lastUpdate": "2023-01-23",
-      "daysSinceUpdate": 1422,
+      "daysSinceUpdate": 1428,
       "classification": "archived",
       "removedReleases": 0,
       "supersededReleases": 0,
       "reasons": [
-        "no update for 1422 days (threshold 365)"
+        "no update for 1428 days (threshold 365)"
       ]
     },
     {
       "slug": "cowabunga",
       "name": "Cowabunga",
       "lastUpdate": "2023-05-29",
-      "daysSinceUpdate": 1296,
+      "daysSinceUpdate": 1302,
       "classification": "archived",
       "removedReleases": 0,
       "supersededReleases": 0,
       "reasons": [
-        "no update for 1296 days (threshold 365)"
+        "no update for 1302 days (threshold 365)"
       ]
     },
     {
       "slug": "delta",
       "name": "Delta",
       "lastUpdate": "2024-07-11",
-      "daysSinceUpdate": 887,
+      "daysSinceUpdate": 893,
       "classification": "archived",
       "removedReleases": 0,
       "supersededReleases": 0,
       "reasons": [
-        "no update for 887 days (threshold 365)"
+        "no update for 893 days (threshold 365)"
       ]
     },
     {
       "slug": "dynamiccow",
       "name": "DynamicCow",
       "lastUpdate": "2023-02-02",
+      "daysSinceUpdate": 1418,
+      "classification": "archived",
+      "removedReleases": 0,
+      "supersededReleases": 0,
+      "reasons": [
+        "no update for 1418 days (threshold 365)"
+      ]
+    },
+    {
+      "slug": "enablequic",
+      "name": "EnableQUIC",
+      "lastUpdate": "2025-02-21",
+      "daysSinceUpdate": 668,
+      "classification": "archived",
+      "removedReleases": 0,
+      "supersededReleases": 0,
+      "reasons": [
+        "no update for 668 days (threshold 365)"
+      ]
+    },
+    {
+      "slug": "hanami",
+      "name": "Hanami",
+      "lastUpdate": "2024-06-03",
+      "daysSinceUpdate": 931,
+      "classification": "archived",
+      "removedReleases": 0,
+      "supersededReleases": 0,
+      "reasons": [
+        "no update for 931 days (threshold 365)"
+      ]
+    },
+    {
+      "slug": "helium",
+      "name": "Helium",
+      "lastUpdate": "2024-02-13",
+      "daysSinceUpdate": 1042,
+      "classification": "archived",
+      "removedReleases": 0,
+      "supersededReleases": 0,
+      "reasons": [
+        "no update for 1042 days (threshold 365)"
+      ]
+    },
+    {
+      "slug": "itransmission",
+      "name": "iTransmission",
+      "lastUpdate": "2024-01-12",
+      "daysSinceUpdate": 1074,
+      "classification": "archived",
+      "removedReleases": 0,
+      "supersededReleases": 0,
+      "reasons": [
+        "no update for 1074 days (threshold 365)"
+      ]
+    },
+    {
+      "slug": "mame4ios",
+      "name": "MAME4iOS",
+      "lastUpdate": "2022-12-12",
+      "daysSinceUpdate": 1470,
+      "classification": "archived",
+      "removedReleases": 0,
+      "supersededReleases": 0,
+      "reasons": [
+        "no update for 1470 days (threshold 365)"
+      ]
+    },
+    {
+      "slug": "minivmac",
+      "name": "Mini vMac",
+      "lastUpdate": "2024-07-09",
+      "daysSinceUpdate": 895,
+      "classification": "archived",
+      "removedReleases": 0,
+      "supersededReleases": 0,
+      "reasons": [
+        "no update for 895 days (threshold 365)"
+      ]
+    },
+    {
+      "slug": "mugunghwa",
+      "name": "Mugunghwa",
+      "lastUpdate": "2022-11-10",
+      "daysSinceUpdate": 1502,
+      "classification": "archived",
+      "removedReleases": 0,
+      "supersededReleases": 0,
+      "reasons": [
+        "no update for 1502 days (threshold 365)"
+      ]
+    },
+    {
+      "slug": "odyssey",
+      "name": "Odyssey",
+      "lastUpdate": "2023-04-04",
+      "daysSinceUpdate": 1357,
+      "classification": "archived",
+      "removedReleases": 0,
+      "supersededReleases": 0,
+      "reasons": [
+        "no update for 1357 days (threshold 365)"
+      ]
+    },
+    {
+      "slug": "pocketposter",
+      "name": "Pocket Poster",
+      "lastUpdate": "2025-08-29",
+      "daysSinceUpdate": 479,
+      "classification": "archived",
+      "removedReleases": 0,
+      "supersededReleases": 0,
+      "reasons": [
+        "no update for 479 days (threshold 365)"
+      ]
+    },
+    {
+      "slug": "purekfd",
+      "name": "PureKFD",
+      "lastUpdate": "2024-11-23",
+      "daysSinceUpdate": 758,
+      "classification": "archived",
+      "removedReleases": 0,
+      "supersededReleases": 0,
+      "reasons": [
+        "no update for 758 days (threshold 365)"
+      ]
+    },
+    {
+      "slug": "qbitconnect",
+      "name": "qBitConnect",
+      "lastUpdate": "2025-11-02",
+      "daysSinceUpdate": 414,
+      "classification": "archived",
+      "removedReleases": 0,
+      "supersededReleases": 0,
+      "reasons": [
+        "no update for 414 days (threshold 365)"
+      ]
+    },
+    {
+      "slug": "redditfilter",
+      "name": "RedditFilter",
+      "lastUpdate": "2025-09-26",
+      "daysSinceUpdate": 451,
+      "classification": "archived",
+      "removedReleases": 0,
+      "supersededReleases": 0,
+      "reasons": [
+        "no update for 451 days (threshold 365)"
+      ]
+    },
+    {
+      "slug": "secondhand",
+      "name": "SecondHand",
+      "lastUpdate": "2024-12-31",
+      "daysSinceUpdate": 720,
+      "classification": "archived",
+      "removedReleases": 0,
+      "supersededReleases": 0,
+      "reasons": [
+        "no update for 720 days (threshold 365)"
+      ]
+    },
+    {
+      "slug": "serotonin",
+      "name": "Serotonin",
+      "lastUpdate": "2024-01-17",
+      "daysSinceUpdate": 1069,
+      "classification": "archived",
+      "removedReleases": 0,
+      "supersededReleases": 0,
+      "reasons": [
+        "no update for 1069 days (threshold 365)"
+      ]
+    },
+    {
+      "slug": "snmessenger",
+      "name": "SNMessenger",
+      "lastUpdate": "2025-07-29",
+      "daysSinceUpdate": 510,
+      "classification": "archived",
+      "removedReleases": 0,
+      "supersededReleases": 0,
+      "reasons": [
+        "no update for 510 days (threshold 365)"
+      ]
+    },
+    {
+      "slug": "statusmagic",
+      "name": "StatusMagic",
+      "lastUpdate": "2023-02-08",
       "daysSinceUpdate": 1412,
       "classification": "archived",
       "removedReleases": 0,
@@ -147,357 +339,153 @@
       ]
     },
     {
-      "slug": "enablequic",
-      "name": "EnableQUIC",
-      "lastUpdate": "2025-02-21",
-      "daysSinceUpdate": 662,
-      "classification": "archived",
-      "removedReleases": 0,
-      "supersededReleases": 0,
-      "reasons": [
-        "no update for 662 days (threshold 365)"
-      ]
-    },
-    {
-      "slug": "hanami",
-      "name": "Hanami",
-      "lastUpdate": "2024-06-03",
-      "daysSinceUpdate": 925,
-      "classification": "archived",
-      "removedReleases": 0,
-      "supersededReleases": 0,
-      "reasons": [
-        "no update for 925 days (threshold 365)"
-      ]
-    },
-    {
-      "slug": "helium",
-      "name": "Helium",
-      "lastUpdate": "2024-02-13",
-      "daysSinceUpdate": 1036,
-      "classification": "archived",
-      "removedReleases": 0,
-      "supersededReleases": 0,
-      "reasons": [
-        "no update for 1036 days (threshold 365)"
-      ]
-    },
-    {
-      "slug": "itransmission",
-      "name": "iTransmission",
-      "lastUpdate": "2024-01-12",
-      "daysSinceUpdate": 1068,
-      "classification": "archived",
-      "removedReleases": 0,
-      "supersededReleases": 0,
-      "reasons": [
-        "no update for 1068 days (threshold 365)"
-      ]
-    },
-    {
-      "slug": "mame4ios",
-      "name": "MAME4iOS",
-      "lastUpdate": "2022-12-12",
-      "daysSinceUpdate": 1464,
-      "classification": "archived",
-      "removedReleases": 0,
-      "supersededReleases": 0,
-      "reasons": [
-        "no update for 1464 days (threshold 365)"
-      ]
-    },
-    {
-      "slug": "minivmac",
-      "name": "Mini vMac",
-      "lastUpdate": "2024-07-09",
-      "daysSinceUpdate": 889,
-      "classification": "archived",
-      "removedReleases": 0,
-      "supersededReleases": 0,
-      "reasons": [
-        "no update for 889 days (threshold 365)"
-      ]
-    },
-    {
-      "slug": "mugunghwa",
-      "name": "Mugunghwa",
-      "lastUpdate": "2022-11-10",
-      "daysSinceUpdate": 1496,
-      "classification": "archived",
-      "removedReleases": 0,
-      "supersededReleases": 0,
-      "reasons": [
-        "no update for 1496 days (threshold 365)"
-      ]
-    },
-    {
-      "slug": "odyssey",
-      "name": "Odyssey",
-      "lastUpdate": "2023-04-04",
-      "daysSinceUpdate": 1351,
-      "classification": "archived",
-      "removedReleases": 0,
-      "supersededReleases": 0,
-      "reasons": [
-        "no update for 1351 days (threshold 365)"
-      ]
-    },
-    {
-      "slug": "pocketposter",
-      "name": "Pocket Poster",
-      "lastUpdate": "2025-08-29",
-      "daysSinceUpdate": 473,
-      "classification": "archived",
-      "removedReleases": 0,
-      "supersededReleases": 0,
-      "reasons": [
-        "no update for 473 days (threshold 365)"
-      ]
-    },
-    {
-      "slug": "purekfd",
-      "name": "PureKFD",
-      "lastUpdate": "2024-11-23",
-      "daysSinceUpdate": 752,
-      "classification": "archived",
-      "removedReleases": 0,
-      "supersededReleases": 0,
-      "reasons": [
-        "no update for 752 days (threshold 365)"
-      ]
-    },
-    {
-      "slug": "qbitconnect",
-      "name": "qBitConnect",
-      "lastUpdate": "2025-11-02",
-      "daysSinceUpdate": 408,
-      "classification": "archived",
-      "removedReleases": 0,
-      "supersededReleases": 0,
-      "reasons": [
-        "no update for 408 days (threshold 365)"
-      ]
-    },
-    {
-      "slug": "redditfilter",
-      "name": "RedditFilter",
-      "lastUpdate": "2025-09-26",
-      "daysSinceUpdate": 445,
-      "classification": "archived",
-      "removedReleases": 0,
-      "supersededReleases": 0,
-      "reasons": [
-        "no update for 445 days (threshold 365)"
-      ]
-    },
-    {
-      "slug": "secondhand",
-      "name": "SecondHand",
-      "lastUpdate": "2024-12-31",
-      "daysSinceUpdate": 714,
-      "classification": "archived",
-      "removedReleases": 0,
-      "supersededReleases": 0,
-      "reasons": [
-        "no update for 714 days (threshold 365)"
-      ]
-    },
-    {
-      "slug": "serotonin",
-      "name": "Serotonin",
-      "lastUpdate": "2024-01-17",
-      "daysSinceUpdate": 1063,
-      "classification": "archived",
-      "removedReleases": 0,
-      "supersededReleases": 0,
-      "reasons": [
-        "no update for 1063 days (threshold 365)"
-      ]
-    },
-    {
-      "slug": "snmessenger",
-      "name": "SNMessenger",
-      "lastUpdate": "2025-07-29",
-      "daysSinceUpdate": 504,
-      "classification": "archived",
-      "removedReleases": 0,
-      "supersededReleases": 0,
-      "reasons": [
-        "no update for 504 days (threshold 365)"
-      ]
-    },
-    {
-      "slug": "statusmagic",
-      "name": "StatusMagic",
-      "lastUpdate": "2023-02-08",
-      "daysSinceUpdate": 1406,
-      "classification": "archived",
-      "removedReleases": 0,
-      "supersededReleases": 0,
-      "reasons": [
-        "no update for 1406 days (threshold 365)"
-      ]
-    },
-    {
       "slug": "stiknes",
       "name": "StikNES",
       "lastUpdate": "2025-02-23",
-      "daysSinceUpdate": 660,
+      "daysSinceUpdate": 666,
       "classification": "archived",
       "removedReleases": 0,
       "supersededReleases": 0,
       "reasons": [
-        "no update for 660 days (threshold 365)"
+        "no update for 666 days (threshold 365)"
       ]
     },
     {
       "slug": "taurine",
       "name": "Taurine",
       "lastUpdate": "2023-09-23",
-      "daysSinceUpdate": 1179,
+      "daysSinceUpdate": 1185,
       "classification": "archived",
       "removedReleases": 0,
       "supersededReleases": 0,
       "reasons": [
-        "no update for 1179 days (threshold 365)"
+        "no update for 1185 days (threshold 365)"
       ]
     },
     {
       "slug": "trollinstallerx",
       "name": "TrollInstallerX",
       "lastUpdate": "2024-09-12",
-      "daysSinceUpdate": 824,
+      "daysSinceUpdate": 830,
       "classification": "archived",
       "removedReleases": 0,
       "supersededReleases": 0,
       "reasons": [
-        "no update for 824 days (threshold 365)"
+        "no update for 830 days (threshold 365)"
       ]
     },
     {
       "slug": "unc0ver",
       "name": "unc0ver",
       "lastUpdate": "2020-06-09",
-      "daysSinceUpdate": 2380,
+      "daysSinceUpdate": 2386,
       "classification": "archived",
       "removedReleases": 0,
       "supersededReleases": 0,
       "reasons": [
-        "no update for 2380 days (threshold 365)"
+        "no update for 2386 days (threshold 365)"
       ]
     },
     {
       "slug": "wdbfontoverwrite",
       "name": "WDBFontOverwrite",
       "lastUpdate": "2023-02-09",
-      "daysSinceUpdate": 1405,
+      "daysSinceUpdate": 1411,
       "classification": "archived",
       "removedReleases": 0,
       "supersededReleases": 0,
       "reasons": [
-        "no update for 1405 days (threshold 365)"
+        "no update for 1411 days (threshold 365)"
       ]
     },
     {
       "slug": "winston",
       "name": "Winston",
       "lastUpdate": "2024-06-24",
-      "daysSinceUpdate": 904,
+      "daysSinceUpdate": 910,
       "classification": "archived",
       "removedReleases": 0,
       "supersededReleases": 0,
       "reasons": [
-        "no update for 904 days (threshold 365)"
+        "no update for 910 days (threshold 365)"
       ]
     },
     {
       "slug": "yattee",
       "name": "Yattee",
       "lastUpdate": "2024-01-28",
-      "daysSinceUpdate": 1052,
+      "daysSinceUpdate": 1058,
       "classification": "archived",
       "removedReleases": 0,
       "supersededReleases": 0,
       "reasons": [
-        "no update for 1052 days (threshold 365)"
+        "no update for 1058 days (threshold 365)"
       ]
     },
     {
       "slug": "anxreader",
       "name": "Anx Reader",
       "lastUpdate": "2026-03-19",
-      "daysSinceUpdate": 271,
+      "daysSinceUpdate": 277,
       "classification": "stale",
       "removedReleases": 0,
       "supersededReleases": 0,
       "reasons": [
-        "no update for 271 days (threshold 180)"
+        "no update for 277 days (threshold 180)"
       ]
     },
     {
       "slug": "bootstrap",
       "name": "Bootstrap",
       "lastUpdate": "2026-06-12",
-      "daysSinceUpdate": 186,
+      "daysSinceUpdate": 192,
       "classification": "stale",
       "removedReleases": 0,
       "supersededReleases": 0,
       "reasons": [
-        "no update for 186 days (threshold 180)"
+        "no update for 192 days (threshold 180)"
+      ]
+    },
+    {
+      "slug": "dolphinish",
+      "name": "DolphiniOS",
+      "lastUpdate": "2026-06-20",
+      "daysSinceUpdate": 184,
+      "classification": "stale",
+      "removedReleases": 0,
+      "supersededReleases": 0,
+      "reasons": [
+        "no update for 184 days (threshold 180)"
       ]
     },
     {
       "slug": "gopeed",
       "name": "Gopeed",
       "lastUpdate": "2026-03-18",
-      "daysSinceUpdate": 272,
+      "daysSinceUpdate": 278,
       "classification": "stale",
       "removedReleases": 0,
       "supersededReleases": 0,
       "reasons": [
-        "no update for 272 days (threshold 180)"
+        "no update for 278 days (threshold 180)"
       ]
     },
     {
       "slug": "ksign",
       "name": "Ksign",
       "lastUpdate": "2026-05-24",
-      "daysSinceUpdate": 205,
+      "daysSinceUpdate": 211,
       "classification": "stale",
       "removedReleases": 0,
       "supersededReleases": 0,
       "reasons": [
-        "no update for 205 days (threshold 180)"
+        "no update for 211 days (threshold 180)"
       ]
     },
     {
       "slug": "lara",
       "name": "Lara",
       "lastUpdate": "2026-05-22",
-      "daysSinceUpdate": 207,
-      "classification": "stale",
-      "removedReleases": 0,
-      "supersededReleases": 0,
-      "reasons": [
-        "no update for 207 days (threshold 180)"
-      ]
-    },
-    {
-      "slug": "pikatorrent",
-      "name": "PikaTorrent",
-      "lastUpdate": "2026-01-11",
-      "daysSinceUpdate": 338,
-      "classification": "stale",
-      "removedReleases": 0,
-      "supersededReleases": 0,
-      "reasons": [
-        "no update for 338 days (threshold 180)"
-      ]
-    },
-    {
-      "slug": "ppsspp",
-      "name": "PPSSPP",
-      "lastUpdate": "2026-05-16",
       "daysSinceUpdate": 213,
       "classification": "stale",
       "removedReleases": 0,
@@ -507,249 +495,249 @@
       ]
     },
     {
-      "slug": "provenance",
-      "name": "Provenance",
-      "lastUpdate": "2026-03-14",
-      "daysSinceUpdate": 276,
+      "slug": "pikatorrent",
+      "name": "PikaTorrent",
+      "lastUpdate": "2026-01-11",
+      "daysSinceUpdate": 344,
       "classification": "stale",
       "removedReleases": 0,
       "supersededReleases": 0,
       "reasons": [
-        "no update for 276 days (threshold 180)"
+        "no update for 344 days (threshold 180)"
+      ]
+    },
+    {
+      "slug": "ppsspp",
+      "name": "PPSSPP",
+      "lastUpdate": "2026-05-16",
+      "daysSinceUpdate": 219,
+      "classification": "stale",
+      "removedReleases": 0,
+      "supersededReleases": 0,
+      "reasons": [
+        "no update for 219 days (threshold 180)"
+      ]
+    },
+    {
+      "slug": "provenance",
+      "name": "Provenance",
+      "lastUpdate": "2026-03-14",
+      "daysSinceUpdate": 282,
+      "classification": "stale",
+      "removedReleases": 0,
+      "supersededReleases": 0,
+      "reasons": [
+        "no update for 282 days (threshold 180)"
       ]
     },
     {
       "slug": "spotube",
       "name": "Spotube",
       "lastUpdate": "2026-06-05",
-      "daysSinceUpdate": 193,
+      "daysSinceUpdate": 199,
       "classification": "stale",
       "removedReleases": 0,
       "supersededReleases": 0,
       "reasons": [
-        "no update for 193 days (threshold 180)"
+        "no update for 199 days (threshold 180)"
       ]
     },
     {
       "slug": "thunder",
       "name": "Thunder",
       "lastUpdate": "2026-01-07",
-      "daysSinceUpdate": 342,
+      "daysSinceUpdate": 348,
       "classification": "stale",
       "removedReleases": 0,
       "supersededReleases": 0,
       "reasons": [
-        "no update for 342 days (threshold 180)"
+        "no update for 348 days (threshold 180)"
       ]
     },
     {
       "slug": "xenios",
       "name": "XeniOS",
       "lastUpdate": "2026-06-08",
-      "daysSinceUpdate": 190,
+      "daysSinceUpdate": 196,
       "classification": "stale",
       "removedReleases": 0,
       "supersededReleases": 0,
       "reasons": [
-        "no update for 190 days (threshold 180)"
+        "no update for 196 days (threshold 180)"
       ]
     },
     {
       "slug": "3105",
       "name": "3105",
       "lastUpdate": "2026-09-14",
-      "daysSinceUpdate": 92,
+      "daysSinceUpdate": 98,
       "classification": "warning",
       "removedReleases": 0,
       "supersededReleases": 0,
       "reasons": [
-        "no update for 92 days (threshold 90)"
+        "no update for 98 days (threshold 90)"
+      ]
+    },
+    {
+      "slug": "appstoreplusplus",
+      "name": "AppStore++",
+      "lastUpdate": "2026-09-17",
+      "daysSinceUpdate": 95,
+      "classification": "warning",
+      "removedReleases": 0,
+      "supersededReleases": 0,
+      "reasons": [
+        "no update for 95 days (threshold 90)"
       ]
     },
     {
       "slug": "bluewallet",
       "name": "BlueWallet",
       "lastUpdate": "2026-07-21",
-      "daysSinceUpdate": 147,
+      "daysSinceUpdate": 153,
       "classification": "warning",
       "removedReleases": 0,
       "supersededReleases": 0,
       "reasons": [
-        "no update for 147 days (threshold 90)"
+        "no update for 153 days (threshold 90)"
       ]
     },
     {
       "slug": "chatsen",
       "name": "Chatsen",
       "lastUpdate": "2026-08-12",
-      "daysSinceUpdate": 125,
+      "daysSinceUpdate": 131,
       "classification": "warning",
       "removedReleases": 0,
       "supersededReleases": 0,
       "reasons": [
-        "no update for 125 days (threshold 90)"
+        "no update for 131 days (threshold 90)"
       ]
     },
     {
       "slug": "cosmos",
       "name": "Cosmos Music Player",
       "lastUpdate": "2026-09-08",
-      "daysSinceUpdate": 98,
+      "daysSinceUpdate": 104,
       "classification": "warning",
       "removedReleases": 0,
       "supersededReleases": 0,
       "reasons": [
-        "no update for 98 days (threshold 90)"
-      ]
-    },
-    {
-      "slug": "dolphinish",
-      "name": "DolphiniOS",
-      "lastUpdate": "2026-06-20",
-      "daysSinceUpdate": 178,
-      "classification": "warning",
-      "removedReleases": 0,
-      "supersededReleases": 0,
-      "reasons": [
-        "no update for 178 days (threshold 90)"
+        "no update for 104 days (threshold 90)"
       ]
     },
     {
       "slug": "feather",
       "name": "Feather",
       "lastUpdate": "2026-07-05",
-      "daysSinceUpdate": 163,
+      "daysSinceUpdate": 169,
       "classification": "warning",
       "removedReleases": 0,
       "supersededReleases": 0,
       "reasons": [
-        "no update for 163 days (threshold 90)"
+        "no update for 169 days (threshold 90)"
       ]
     },
     {
       "slug": "fladder",
       "name": "Fladder",
       "lastUpdate": "2026-09-08",
-      "daysSinceUpdate": 98,
+      "daysSinceUpdate": 104,
       "classification": "warning",
       "removedReleases": 0,
       "supersededReleases": 0,
       "reasons": [
-        "no update for 98 days (threshold 90)"
+        "no update for 104 days (threshold 90)"
       ]
     },
     {
       "slug": "glow",
       "name": "Glow",
       "lastUpdate": "2026-09-05",
-      "daysSinceUpdate": 101,
+      "daysSinceUpdate": 107,
       "classification": "warning",
       "removedReleases": 0,
       "supersededReleases": 0,
       "reasons": [
-        "no update for 101 days (threshold 90)"
+        "no update for 107 days (threshold 90)"
       ]
     },
     {
       "slug": "ime",
       "name": "iMe MxGram",
       "lastUpdate": "2026-09-01",
-      "daysSinceUpdate": 105,
+      "daysSinceUpdate": 111,
       "classification": "warning",
       "removedReleases": 0,
       "supersededReleases": 0,
       "reasons": [
-        "no update for 105 days (threshold 90)"
+        "no update for 111 days (threshold 90)"
       ]
     },
     {
       "slug": "ish",
       "name": "iSH",
       "lastUpdate": "2026-08-22",
-      "daysSinceUpdate": 115,
+      "daysSinceUpdate": 121,
       "classification": "warning",
       "removedReleases": 0,
       "supersededReleases": 0,
       "reasons": [
-        "no update for 115 days (threshold 90)"
+        "no update for 121 days (threshold 90)"
       ]
     },
     {
       "slug": "itorrent",
       "name": "iTorrent",
       "lastUpdate": "2026-07-19",
-      "daysSinceUpdate": 149,
+      "daysSinceUpdate": 155,
       "classification": "warning",
       "removedReleases": 0,
       "supersededReleases": 0,
       "reasons": [
-        "no update for 149 days (threshold 90)"
+        "no update for 155 days (threshold 90)"
       ]
     },
     {
       "slug": "livecontainer",
       "name": "LiveContainer",
       "lastUpdate": "2026-07-17",
-      "daysSinceUpdate": 151,
+      "daysSinceUpdate": 157,
       "classification": "warning",
       "removedReleases": 0,
       "supersededReleases": 0,
       "reasons": [
-        "no update for 151 days (threshold 90)"
+        "no update for 157 days (threshold 90)"
+      ]
+    },
+    {
+      "slug": "manicemu",
+      "name": "Manic EMU",
+      "lastUpdate": "2026-09-18",
+      "daysSinceUpdate": 94,
+      "classification": "warning",
+      "removedReleases": 0,
+      "supersededReleases": 0,
+      "reasons": [
+        "no update for 94 days (threshold 90)"
       ]
     },
     {
       "slug": "maxmusic",
       "name": "MaxMusic",
       "lastUpdate": "2026-09-15",
-      "daysSinceUpdate": 91,
+      "daysSinceUpdate": 97,
       "classification": "warning",
       "removedReleases": 0,
       "supersededReleases": 0,
       "reasons": [
-        "no update for 91 days (threshold 90)"
+        "no update for 97 days (threshold 90)"
       ]
     },
     {
       "slug": "maxtube",
       "name": "MaxTube",
       "lastUpdate": "2026-08-03",
-      "daysSinceUpdate": 134,
-      "classification": "warning",
-      "removedReleases": 0,
-      "supersededReleases": 0,
-      "reasons": [
-        "no update for 134 days (threshold 90)"
-      ]
-    },
-    {
-      "slug": "muffinstore",
-      "name": "MuffinStore",
-      "lastUpdate": "2026-07-12",
-      "daysSinceUpdate": 156,
-      "classification": "warning",
-      "removedReleases": 0,
-      "supersededReleases": 0,
-      "reasons": [
-        "no update for 156 days (threshold 90)"
-      ]
-    },
-    {
-      "slug": "qbitcontrol",
-      "name": "qBitControl",
-      "lastUpdate": "2026-07-23",
-      "daysSinceUpdate": 145,
-      "classification": "warning",
-      "removedReleases": 0,
-      "supersededReleases": 0,
-      "reasons": [
-        "no update for 145 days (threshold 90)"
-      ]
-    },
-    {
-      "slug": "qbitcontroller",
-      "name": "qBitController",
-      "lastUpdate": "2026-07-28",
       "daysSinceUpdate": 140,
       "classification": "warning",
       "removedReleases": 0,
@@ -759,45 +747,129 @@
       ]
     },
     {
-      "slug": "ryukgram-ig410",
-      "name": "RyukGram (IG 410)",
-      "lastUpdate": "2026-07-25",
-      "daysSinceUpdate": 143,
+      "slug": "muffinstore",
+      "name": "MuffinStore",
+      "lastUpdate": "2026-07-12",
+      "daysSinceUpdate": 162,
       "classification": "warning",
       "removedReleases": 0,
       "supersededReleases": 0,
       "reasons": [
-        "no update for 143 days (threshold 90)"
+        "no update for 162 days (threshold 90)"
+      ]
+    },
+    {
+      "slug": "otraku",
+      "name": "Otraku",
+      "lastUpdate": "2026-09-22",
+      "daysSinceUpdate": 90,
+      "classification": "warning",
+      "removedReleases": 0,
+      "supersededReleases": 0,
+      "reasons": [
+        "no update for 90 days (threshold 90)"
+      ]
+    },
+    {
+      "slug": "qbitcontrol",
+      "name": "qBitControl",
+      "lastUpdate": "2026-07-23",
+      "daysSinceUpdate": 151,
+      "classification": "warning",
+      "removedReleases": 0,
+      "supersededReleases": 0,
+      "reasons": [
+        "no update for 151 days (threshold 90)"
+      ]
+    },
+    {
+      "slug": "qbitcontroller",
+      "name": "qBitController",
+      "lastUpdate": "2026-07-28",
+      "daysSinceUpdate": 146,
+      "classification": "warning",
+      "removedReleases": 0,
+      "supersededReleases": 0,
+      "reasons": [
+        "no update for 146 days (threshold 90)"
+      ]
+    },
+    {
+      "slug": "raintweak",
+      "name": "RainTweak",
+      "lastUpdate": "2026-09-17",
+      "daysSinceUpdate": 95,
+      "classification": "warning",
+      "removedReleases": 0,
+      "supersededReleases": 0,
+      "reasons": [
+        "no update for 95 days (threshold 90)"
+      ]
+    },
+    {
+      "slug": "ryukgram-ig410",
+      "name": "RyukGram (IG 410)",
+      "lastUpdate": "2026-07-25",
+      "daysSinceUpdate": 149,
+      "classification": "warning",
+      "removedReleases": 0,
+      "supersededReleases": 0,
+      "reasons": [
+        "no update for 149 days (threshold 90)"
       ]
     },
     {
       "slug": "sidestore",
       "name": "SideStore",
       "lastUpdate": "2026-09-15",
-      "daysSinceUpdate": 91,
+      "daysSinceUpdate": 97,
       "classification": "warning",
       "removedReleases": 0,
       "supersededReleases": 0,
       "reasons": [
-        "no update for 91 days (threshold 90)"
+        "no update for 97 days (threshold 90)"
       ]
     },
     {
       "slug": "sora",
       "name": "Sora",
       "lastUpdate": "2026-08-20",
-      "daysSinceUpdate": 117,
+      "daysSinceUpdate": 123,
       "classification": "warning",
       "removedReleases": 0,
       "supersededReleases": 0,
       "reasons": [
-        "no update for 117 days (threshold 90)"
+        "no update for 123 days (threshold 90)"
       ]
     },
     {
       "slug": "uyouenhanced",
       "name": "uYouEnhanced",
       "lastUpdate": "2026-08-22",
+      "daysSinceUpdate": 121,
+      "classification": "warning",
+      "removedReleases": 0,
+      "supersededReleases": 0,
+      "reasons": [
+        "no update for 121 days (threshold 90)"
+      ]
+    },
+    {
+      "slug": "vcmi",
+      "name": "VCMI",
+      "lastUpdate": "2026-08-15",
+      "daysSinceUpdate": 128,
+      "classification": "warning",
+      "removedReleases": 0,
+      "supersededReleases": 0,
+      "reasons": [
+        "no update for 128 days (threshold 90)"
+      ]
+    },
+    {
+      "slug": "vibecontainers",
+      "name": "VibeContainers",
+      "lastUpdate": "2026-08-28",
       "daysSinceUpdate": 115,
       "classification": "warning",
       "removedReleases": 0,
@@ -807,39 +879,15 @@
       ]
     },
     {
-      "slug": "vcmi",
-      "name": "VCMI",
-      "lastUpdate": "2026-08-15",
-      "daysSinceUpdate": 122,
-      "classification": "warning",
-      "removedReleases": 0,
-      "supersededReleases": 0,
-      "reasons": [
-        "no update for 122 days (threshold 90)"
-      ]
-    },
-    {
-      "slug": "vibecontainers",
-      "name": "VibeContainers",
-      "lastUpdate": "2026-08-28",
-      "daysSinceUpdate": 109,
-      "classification": "warning",
-      "removedReleases": 0,
-      "supersededReleases": 0,
-      "reasons": [
-        "no update for 109 days (threshold 90)"
-      ]
-    },
-    {
       "slug": "voyager",
       "name": "Voyager",
       "lastUpdate": "2026-09-13",
-      "daysSinceUpdate": 93,
+      "daysSinceUpdate": 99,
       "classification": "warning",
       "removedReleases": 0,
       "supersededReleases": 0,
       "reasons": [
-        "no update for 93 days (threshold 90)"
+        "no update for 99 days (threshold 90)"
       ]
     }
   ],
@@ -848,7 +896,7 @@
       "slug": "spotiflac",
       "name": "Mornye",
       "lastUpdate": "2026-10-23",
-      "daysSinceUpdate": 53,
+      "daysSinceUpdate": 59,
       "classification": "healthy",
       "removedReleases": 0,
       "supersededReleases": 0,
@@ -858,7 +906,7 @@
       "slug": "uprovid",
       "name": "uProVid",
       "lastUpdate": "2026-10-03",
-      "daysSinceUpdate": 73,
+      "daysSinceUpdate": 79,
       "classification": "healthy",
       "removedReleases": 0,
       "supersededReleases": 0,
@@ -868,19 +916,19 @@
       "slug": "uyouenhanced",
       "name": "uYouEnhanced",
       "lastUpdate": "2026-08-22",
-      "daysSinceUpdate": 115,
+      "daysSinceUpdate": 121,
       "classification": "warning",
       "removedReleases": 0,
       "supersededReleases": 0,
       "reasons": [
-        "no update for 115 days (threshold 90)"
+        "no update for 121 days (threshold 90)"
       ]
     },
     {
       "slug": "ytlite",
       "name": "YouTube Plus",
       "lastUpdate": "2026-10-27",
-      "daysSinceUpdate": 49,
+      "daysSinceUpdate": 55,
       "classification": "healthy",
       "removedReleases": 0,
       "supersededReleases": 0,
@@ -890,7 +938,7 @@
       "slug": "youpro",
       "name": "YouPro",
       "lastUpdate": "2026-10-27",
-      "daysSinceUpdate": 49,
+      "daysSinceUpdate": 55,
       "classification": "healthy",
       "removedReleases": 0,
       "supersededReleases": 0,
@@ -900,7 +948,7 @@
       "slug": "ytkp",
       "name": "YTKillerPlus",
       "lastUpdate": "2026-09-26",
-      "daysSinceUpdate": 80,
+      "daysSinceUpdate": 86,
       "classification": "healthy",
       "removedReleases": 0,
       "supersededReleases": 0,
@@ -910,7 +958,7 @@
       "slug": "ytkace",
       "name": "YTKACE",
       "lastUpdate": "2026-10-25",
-      "daysSinceUpdate": 51,
+      "daysSinceUpdate": 57,
       "classification": "healthy",
       "removedReleases": 0,
       "supersededReleases": 0,
@@ -920,7 +968,7 @@
       "slug": "youmod",
       "name": "YouMod",
       "lastUpdate": "2026-10-27",
-      "daysSinceUpdate": 49,
+      "daysSinceUpdate": 55,
       "classification": "healthy",
       "removedReleases": 0,
       "supersededReleases": 0,
@@ -930,380 +978,6 @@
       "slug": "maxtube",
       "name": "MaxTube",
       "lastUpdate": "2026-08-03",
-      "daysSinceUpdate": 134,
-      "classification": "warning",
-      "removedReleases": 0,
-      "supersededReleases": 0,
-      "reasons": [
-        "no update for 134 days (threshold 90)"
-      ]
-    },
-    {
-      "slug": "ytmusic",
-      "name": "YTMusicUltimate",
-      "lastUpdate": "2026-10-26",
-      "daysSinceUpdate": 50,
-      "classification": "healthy",
-      "removedReleases": 0,
-      "supersededReleases": 0,
-      "reasons": []
-    },
-    {
-      "slug": "maxmusic",
-      "name": "MaxMusic",
-      "lastUpdate": "2026-09-15",
-      "daysSinceUpdate": 91,
-      "classification": "warning",
-      "removedReleases": 0,
-      "supersededReleases": 0,
-      "reasons": [
-        "no update for 91 days (threshold 90)"
-      ]
-    },
-    {
-      "slug": "utm",
-      "name": "UTM",
-      "lastUpdate": "2026-10-17T02:44:56Z",
-      "daysSinceUpdate": 59,
-      "classification": "healthy",
-      "removedReleases": 0,
-      "supersededReleases": 0,
-      "reasons": []
-    },
-    {
-      "slug": "inkillerplus",
-      "name": "iNKillerPlus",
-      "lastUpdate": "2026-10-22",
-      "daysSinceUpdate": 54,
-      "classification": "healthy",
-      "removedReleases": 0,
-      "supersededReleases": 0,
-      "reasons": []
-    },
-    {
-      "slug": "ttkillerplus",
-      "name": "TTKillerPlus",
-      "lastUpdate": "2026-10-22",
-      "daysSinceUpdate": 54,
-      "classification": "healthy",
-      "removedReleases": 0,
-      "supersededReleases": 0,
-      "reasons": []
-    },
-    {
-      "slug": "winston",
-      "name": "Winston",
-      "lastUpdate": "2024-06-24",
-      "daysSinceUpdate": 904,
-      "classification": "archived",
-      "removedReleases": 0,
-      "supersededReleases": 0,
-      "reasons": [
-        "no update for 904 days (threshold 365)"
-      ]
-    },
-    {
-      "slug": "itorrent",
-      "name": "iTorrent",
-      "lastUpdate": "2026-07-19",
-      "daysSinceUpdate": 149,
-      "classification": "warning",
-      "removedReleases": 0,
-      "supersededReleases": 0,
-      "reasons": [
-        "no update for 149 days (threshold 90)"
-      ]
-    },
-    {
-      "slug": "stikdebug",
-      "name": "StikDebug",
-      "lastUpdate": "2026-10-15",
-      "daysSinceUpdate": 61,
-      "classification": "healthy",
-      "removedReleases": 0,
-      "supersededReleases": 0,
-      "reasons": []
-    },
-    {
-      "slug": "bhtwitter",
-      "name": "BHTwitter",
-      "lastUpdate": "2025-05-13",
-      "daysSinceUpdate": 581,
-      "classification": "archived",
-      "removedReleases": 0,
-      "supersededReleases": 0,
-      "reasons": [
-        "no update for 581 days (threshold 365)"
-      ]
-    },
-    {
-      "slug": "livecontainer",
-      "name": "LiveContainer",
-      "lastUpdate": "2026-07-17",
-      "daysSinceUpdate": 151,
-      "classification": "warning",
-      "removedReleases": 0,
-      "supersededReleases": 0,
-      "reasons": [
-        "no update for 151 days (threshold 90)"
-      ]
-    },
-    {
-      "slug": "feather",
-      "name": "Feather",
-      "lastUpdate": "2026-07-05",
-      "daysSinceUpdate": 163,
-      "classification": "warning",
-      "removedReleases": 0,
-      "supersededReleases": 0,
-      "reasons": [
-        "no update for 163 days (threshold 90)"
-      ]
-    },
-    {
-      "slug": "sidestore",
-      "name": "SideStore",
-      "lastUpdate": "2026-09-15",
-      "daysSinceUpdate": 91,
-      "classification": "warning",
-      "removedReleases": 0,
-      "supersededReleases": 0,
-      "reasons": [
-        "no update for 91 days (threshold 90)"
-      ]
-    },
-    {
-      "slug": "aidoku",
-      "name": "Aidoku",
-      "lastUpdate": "2026-10-16",
-      "daysSinceUpdate": 60,
-      "classification": "healthy",
-      "removedReleases": 0,
-      "supersededReleases": 0,
-      "reasons": []
-    },
-    {
-      "slug": "provenance",
-      "name": "Provenance",
-      "lastUpdate": "2026-03-14",
-      "daysSinceUpdate": 276,
-      "classification": "stale",
-      "removedReleases": 0,
-      "supersededReleases": 0,
-      "reasons": [
-        "no update for 276 days (threshold 180)"
-      ]
-    },
-    {
-      "slug": "delta",
-      "name": "Delta",
-      "lastUpdate": "2024-07-11",
-      "daysSinceUpdate": 887,
-      "classification": "archived",
-      "removedReleases": 0,
-      "supersededReleases": 0,
-      "reasons": [
-        "no update for 887 days (threshold 365)"
-      ]
-    },
-    {
-      "slug": "ppsspp",
-      "name": "PPSSPP",
-      "lastUpdate": "2026-05-16",
-      "daysSinceUpdate": 213,
-      "classification": "stale",
-      "removedReleases": 0,
-      "supersededReleases": 0,
-      "reasons": [
-        "no update for 213 days (threshold 180)"
-      ]
-    },
-    {
-      "slug": "yattee",
-      "name": "Yattee",
-      "lastUpdate": "2024-01-28",
-      "daysSinceUpdate": 1052,
-      "classification": "archived",
-      "removedReleases": 0,
-      "supersededReleases": 0,
-      "reasons": [
-        "no update for 1052 days (threshold 365)"
-      ]
-    },
-    {
-      "slug": "streamyfin",
-      "name": "Streamyfin",
-      "lastUpdate": "2026-10-16",
-      "daysSinceUpdate": 60,
-      "classification": "healthy",
-      "removedReleases": 0,
-      "supersededReleases": 0,
-      "reasons": []
-    },
-    {
-      "slug": "spotube",
-      "name": "Spotube",
-      "lastUpdate": "2026-06-05",
-      "daysSinceUpdate": 193,
-      "classification": "stale",
-      "removedReleases": 0,
-      "supersededReleases": 0,
-      "reasons": [
-        "no update for 193 days (threshold 180)"
-      ]
-    },
-    {
-      "slug": "jellify",
-      "name": "Jellify",
-      "lastUpdate": "2026-10-17",
-      "daysSinceUpdate": 59,
-      "classification": "healthy",
-      "removedReleases": 0,
-      "supersededReleases": 0,
-      "reasons": []
-    },
-    {
-      "slug": "zeus",
-      "name": "Zeus",
-      "lastUpdate": "2026-10-12",
-      "daysSinceUpdate": 64,
-      "classification": "healthy",
-      "removedReleases": 0,
-      "supersededReleases": 0,
-      "reasons": []
-    },
-    {
-      "slug": "bluewallet",
-      "name": "BlueWallet",
-      "lastUpdate": "2026-07-21",
-      "daysSinceUpdate": 147,
-      "classification": "warning",
-      "removedReleases": 0,
-      "supersededReleases": 0,
-      "reasons": [
-        "no update for 147 days (threshold 90)"
-      ]
-    },
-    {
-      "slug": "voyager",
-      "name": "Voyager",
-      "lastUpdate": "2026-09-13",
-      "daysSinceUpdate": 93,
-      "classification": "warning",
-      "removedReleases": 0,
-      "supersededReleases": 0,
-      "reasons": [
-        "no update for 93 days (threshold 90)"
-      ]
-    },
-    {
-      "slug": "saber",
-      "name": "Saber",
-      "lastUpdate": "2026-10-26",
-      "daysSinceUpdate": 50,
-      "classification": "healthy",
-      "removedReleases": 0,
-      "supersededReleases": 0,
-      "reasons": []
-    },
-    {
-      "slug": "anxreader",
-      "name": "Anx Reader",
-      "lastUpdate": "2026-03-19",
-      "daysSinceUpdate": 271,
-      "classification": "stale",
-      "removedReleases": 0,
-      "supersededReleases": 0,
-      "reasons": [
-        "no update for 271 days (threshold 180)"
-      ]
-    },
-    {
-      "slug": "apollo",
-      "name": "Apollo",
-      "lastUpdate": "2026-10-25",
-      "daysSinceUpdate": 51,
-      "classification": "healthy",
-      "removedReleases": 0,
-      "supersededReleases": 0,
-      "reasons": []
-    },
-    {
-      "slug": "dolphinish",
-      "name": "DolphiniOS",
-      "lastUpdate": "2026-06-20",
-      "daysSinceUpdate": 178,
-      "classification": "warning",
-      "removedReleases": 0,
-      "supersededReleases": 0,
-      "reasons": [
-        "no update for 178 days (threshold 90)"
-      ]
-    },
-    {
-      "slug": "ish",
-      "name": "iSH",
-      "lastUpdate": "2026-08-22",
-      "daysSinceUpdate": 115,
-      "classification": "warning",
-      "removedReleases": 0,
-      "supersededReleases": 0,
-      "reasons": [
-        "no update for 115 days (threshold 90)"
-      ]
-    },
-    {
-      "slug": "qbitcontrol",
-      "name": "qBitControl",
-      "lastUpdate": "2026-07-23",
-      "daysSinceUpdate": 145,
-      "classification": "warning",
-      "removedReleases": 0,
-      "supersededReleases": 0,
-      "reasons": [
-        "no update for 145 days (threshold 90)"
-      ]
-    },
-    {
-      "slug": "qbitconnect",
-      "name": "qBitConnect",
-      "lastUpdate": "2025-11-02",
-      "daysSinceUpdate": 408,
-      "classification": "archived",
-      "removedReleases": 0,
-      "supersededReleases": 0,
-      "reasons": [
-        "no update for 408 days (threshold 365)"
-      ]
-    },
-    {
-      "slug": "vcmi",
-      "name": "VCMI",
-      "lastUpdate": "2026-08-15",
-      "daysSinceUpdate": 122,
-      "classification": "warning",
-      "removedReleases": 0,
-      "supersededReleases": 0,
-      "reasons": [
-        "no update for 122 days (threshold 90)"
-      ]
-    },
-    {
-      "slug": "mame4ios",
-      "name": "MAME4iOS",
-      "lastUpdate": "2022-12-12",
-      "daysSinceUpdate": 1464,
-      "classification": "archived",
-      "removedReleases": 0,
-      "supersededReleases": 0,
-      "reasons": [
-        "no update for 1464 days (threshold 365)"
-      ]
-    },
-    {
-      "slug": "qbitcontroller",
-      "name": "qBitController",
-      "lastUpdate": "2026-07-28",
       "daysSinceUpdate": 140,
       "classification": "warning",
       "removedReleases": 0,
@@ -1313,34 +987,408 @@
       ]
     },
     {
-      "slug": "minivmac",
-      "name": "Mini vMac",
-      "lastUpdate": "2024-07-09",
-      "daysSinceUpdate": 889,
+      "slug": "ytmusic",
+      "name": "YTMusicUltimate",
+      "lastUpdate": "2026-10-26",
+      "daysSinceUpdate": 56,
+      "classification": "healthy",
+      "removedReleases": 0,
+      "supersededReleases": 0,
+      "reasons": []
+    },
+    {
+      "slug": "maxmusic",
+      "name": "MaxMusic",
+      "lastUpdate": "2026-09-15",
+      "daysSinceUpdate": 97,
+      "classification": "warning",
+      "removedReleases": 0,
+      "supersededReleases": 0,
+      "reasons": [
+        "no update for 97 days (threshold 90)"
+      ]
+    },
+    {
+      "slug": "utm",
+      "name": "UTM",
+      "lastUpdate": "2026-10-17T02:44:56Z",
+      "daysSinceUpdate": 65,
+      "classification": "healthy",
+      "removedReleases": 0,
+      "supersededReleases": 0,
+      "reasons": []
+    },
+    {
+      "slug": "inkillerplus",
+      "name": "iNKillerPlus",
+      "lastUpdate": "2026-10-22",
+      "daysSinceUpdate": 60,
+      "classification": "healthy",
+      "removedReleases": 0,
+      "supersededReleases": 0,
+      "reasons": []
+    },
+    {
+      "slug": "ttkillerplus",
+      "name": "TTKillerPlus",
+      "lastUpdate": "2026-10-22",
+      "daysSinceUpdate": 60,
+      "classification": "healthy",
+      "removedReleases": 0,
+      "supersededReleases": 0,
+      "reasons": []
+    },
+    {
+      "slug": "winston",
+      "name": "Winston",
+      "lastUpdate": "2024-06-24",
+      "daysSinceUpdate": 910,
       "classification": "archived",
       "removedReleases": 0,
       "supersededReleases": 0,
       "reasons": [
-        "no update for 889 days (threshold 365)"
+        "no update for 910 days (threshold 365)"
+      ]
+    },
+    {
+      "slug": "itorrent",
+      "name": "iTorrent",
+      "lastUpdate": "2026-07-19",
+      "daysSinceUpdate": 155,
+      "classification": "warning",
+      "removedReleases": 0,
+      "supersededReleases": 0,
+      "reasons": [
+        "no update for 155 days (threshold 90)"
+      ]
+    },
+    {
+      "slug": "stikdebug",
+      "name": "StikDebug",
+      "lastUpdate": "2026-10-15",
+      "daysSinceUpdate": 67,
+      "classification": "healthy",
+      "removedReleases": 0,
+      "supersededReleases": 0,
+      "reasons": []
+    },
+    {
+      "slug": "bhtwitter",
+      "name": "BHTwitter",
+      "lastUpdate": "2025-05-13",
+      "daysSinceUpdate": 587,
+      "classification": "archived",
+      "removedReleases": 0,
+      "supersededReleases": 0,
+      "reasons": [
+        "no update for 587 days (threshold 365)"
+      ]
+    },
+    {
+      "slug": "livecontainer",
+      "name": "LiveContainer",
+      "lastUpdate": "2026-07-17",
+      "daysSinceUpdate": 157,
+      "classification": "warning",
+      "removedReleases": 0,
+      "supersededReleases": 0,
+      "reasons": [
+        "no update for 157 days (threshold 90)"
+      ]
+    },
+    {
+      "slug": "feather",
+      "name": "Feather",
+      "lastUpdate": "2026-07-05",
+      "daysSinceUpdate": 169,
+      "classification": "warning",
+      "removedReleases": 0,
+      "supersededReleases": 0,
+      "reasons": [
+        "no update for 169 days (threshold 90)"
+      ]
+    },
+    {
+      "slug": "sidestore",
+      "name": "SideStore",
+      "lastUpdate": "2026-09-15",
+      "daysSinceUpdate": 97,
+      "classification": "warning",
+      "removedReleases": 0,
+      "supersededReleases": 0,
+      "reasons": [
+        "no update for 97 days (threshold 90)"
+      ]
+    },
+    {
+      "slug": "aidoku",
+      "name": "Aidoku",
+      "lastUpdate": "2026-10-16",
+      "daysSinceUpdate": 66,
+      "classification": "healthy",
+      "removedReleases": 0,
+      "supersededReleases": 0,
+      "reasons": []
+    },
+    {
+      "slug": "provenance",
+      "name": "Provenance",
+      "lastUpdate": "2026-03-14",
+      "daysSinceUpdate": 282,
+      "classification": "stale",
+      "removedReleases": 0,
+      "supersededReleases": 0,
+      "reasons": [
+        "no update for 282 days (threshold 180)"
+      ]
+    },
+    {
+      "slug": "delta",
+      "name": "Delta",
+      "lastUpdate": "2024-07-11",
+      "daysSinceUpdate": 893,
+      "classification": "archived",
+      "removedReleases": 0,
+      "supersededReleases": 0,
+      "reasons": [
+        "no update for 893 days (threshold 365)"
+      ]
+    },
+    {
+      "slug": "ppsspp",
+      "name": "PPSSPP",
+      "lastUpdate": "2026-05-16",
+      "daysSinceUpdate": 219,
+      "classification": "stale",
+      "removedReleases": 0,
+      "supersededReleases": 0,
+      "reasons": [
+        "no update for 219 days (threshold 180)"
+      ]
+    },
+    {
+      "slug": "yattee",
+      "name": "Yattee",
+      "lastUpdate": "2024-01-28",
+      "daysSinceUpdate": 1058,
+      "classification": "archived",
+      "removedReleases": 0,
+      "supersededReleases": 0,
+      "reasons": [
+        "no update for 1058 days (threshold 365)"
+      ]
+    },
+    {
+      "slug": "streamyfin",
+      "name": "Streamyfin",
+      "lastUpdate": "2026-10-16",
+      "daysSinceUpdate": 66,
+      "classification": "healthy",
+      "removedReleases": 0,
+      "supersededReleases": 0,
+      "reasons": []
+    },
+    {
+      "slug": "spotube",
+      "name": "Spotube",
+      "lastUpdate": "2026-06-05",
+      "daysSinceUpdate": 199,
+      "classification": "stale",
+      "removedReleases": 0,
+      "supersededReleases": 0,
+      "reasons": [
+        "no update for 199 days (threshold 180)"
+      ]
+    },
+    {
+      "slug": "jellify",
+      "name": "Jellify",
+      "lastUpdate": "2026-10-17",
+      "daysSinceUpdate": 65,
+      "classification": "healthy",
+      "removedReleases": 0,
+      "supersededReleases": 0,
+      "reasons": []
+    },
+    {
+      "slug": "zeus",
+      "name": "Zeus",
+      "lastUpdate": "2026-10-12",
+      "daysSinceUpdate": 70,
+      "classification": "healthy",
+      "removedReleases": 0,
+      "supersededReleases": 0,
+      "reasons": []
+    },
+    {
+      "slug": "bluewallet",
+      "name": "BlueWallet",
+      "lastUpdate": "2026-07-21",
+      "daysSinceUpdate": 153,
+      "classification": "warning",
+      "removedReleases": 0,
+      "supersededReleases": 0,
+      "reasons": [
+        "no update for 153 days (threshold 90)"
+      ]
+    },
+    {
+      "slug": "voyager",
+      "name": "Voyager",
+      "lastUpdate": "2026-09-13",
+      "daysSinceUpdate": 99,
+      "classification": "warning",
+      "removedReleases": 0,
+      "supersededReleases": 0,
+      "reasons": [
+        "no update for 99 days (threshold 90)"
+      ]
+    },
+    {
+      "slug": "saber",
+      "name": "Saber",
+      "lastUpdate": "2026-10-26",
+      "daysSinceUpdate": 56,
+      "classification": "healthy",
+      "removedReleases": 0,
+      "supersededReleases": 0,
+      "reasons": []
+    },
+    {
+      "slug": "anxreader",
+      "name": "Anx Reader",
+      "lastUpdate": "2026-03-19",
+      "daysSinceUpdate": 277,
+      "classification": "stale",
+      "removedReleases": 0,
+      "supersededReleases": 0,
+      "reasons": [
+        "no update for 277 days (threshold 180)"
+      ]
+    },
+    {
+      "slug": "apollo",
+      "name": "Apollo",
+      "lastUpdate": "2026-10-25",
+      "daysSinceUpdate": 57,
+      "classification": "healthy",
+      "removedReleases": 0,
+      "supersededReleases": 0,
+      "reasons": []
+    },
+    {
+      "slug": "dolphinish",
+      "name": "DolphiniOS",
+      "lastUpdate": "2026-06-20",
+      "daysSinceUpdate": 184,
+      "classification": "stale",
+      "removedReleases": 0,
+      "supersededReleases": 0,
+      "reasons": [
+        "no update for 184 days (threshold 180)"
+      ]
+    },
+    {
+      "slug": "ish",
+      "name": "iSH",
+      "lastUpdate": "2026-08-22",
+      "daysSinceUpdate": 121,
+      "classification": "warning",
+      "removedReleases": 0,
+      "supersededReleases": 0,
+      "reasons": [
+        "no update for 121 days (threshold 90)"
+      ]
+    },
+    {
+      "slug": "qbitcontrol",
+      "name": "qBitControl",
+      "lastUpdate": "2026-07-23",
+      "daysSinceUpdate": 151,
+      "classification": "warning",
+      "removedReleases": 0,
+      "supersededReleases": 0,
+      "reasons": [
+        "no update for 151 days (threshold 90)"
+      ]
+    },
+    {
+      "slug": "qbitconnect",
+      "name": "qBitConnect",
+      "lastUpdate": "2025-11-02",
+      "daysSinceUpdate": 414,
+      "classification": "archived",
+      "removedReleases": 0,
+      "supersededReleases": 0,
+      "reasons": [
+        "no update for 414 days (threshold 365)"
+      ]
+    },
+    {
+      "slug": "vcmi",
+      "name": "VCMI",
+      "lastUpdate": "2026-08-15",
+      "daysSinceUpdate": 128,
+      "classification": "warning",
+      "removedReleases": 0,
+      "supersededReleases": 0,
+      "reasons": [
+        "no update for 128 days (threshold 90)"
+      ]
+    },
+    {
+      "slug": "mame4ios",
+      "name": "MAME4iOS",
+      "lastUpdate": "2022-12-12",
+      "daysSinceUpdate": 1470,
+      "classification": "archived",
+      "removedReleases": 0,
+      "supersededReleases": 0,
+      "reasons": [
+        "no update for 1470 days (threshold 365)"
+      ]
+    },
+    {
+      "slug": "qbitcontroller",
+      "name": "qBitController",
+      "lastUpdate": "2026-07-28",
+      "daysSinceUpdate": 146,
+      "classification": "warning",
+      "removedReleases": 0,
+      "supersededReleases": 0,
+      "reasons": [
+        "no update for 146 days (threshold 90)"
+      ]
+    },
+    {
+      "slug": "minivmac",
+      "name": "Mini vMac",
+      "lastUpdate": "2024-07-09",
+      "daysSinceUpdate": 895,
+      "classification": "archived",
+      "removedReleases": 0,
+      "supersededReleases": 0,
+      "reasons": [
+        "no update for 895 days (threshold 365)"
       ]
     },
     {
       "slug": "stiknes",
       "name": "StikNES",
       "lastUpdate": "2025-02-23",
-      "daysSinceUpdate": 660,
+      "daysSinceUpdate": 666,
       "classification": "archived",
       "removedReleases": 0,
       "supersededReleases": 0,
       "reasons": [
-        "no update for 660 days (threshold 365)"
+        "no update for 666 days (threshold 365)"
       ]
     },
     {
       "slug": "twitchadblock",
       "name": "TwitchAdBlock",
       "lastUpdate": "2026-10-24",
-      "daysSinceUpdate": 52,
+      "daysSinceUpdate": 58,
       "classification": "healthy",
       "removedReleases": 0,
       "supersededReleases": 0,
@@ -1350,7 +1398,7 @@
       "slug": "neofreebird",
       "name": "NeoFreeBird",
       "lastUpdate": "2026-10-16",
-      "daysSinceUpdate": 60,
+      "daysSinceUpdate": 66,
       "classification": "healthy",
       "removedReleases": 0,
       "supersededReleases": 0,
@@ -1360,7 +1408,7 @@
       "slug": "conduit",
       "name": "Conduit",
       "lastUpdate": "2026-10-26",
-      "daysSinceUpdate": 50,
+      "daysSinceUpdate": 56,
       "classification": "healthy",
       "removedReleases": 0,
       "supersededReleases": 0,
@@ -1370,19 +1418,19 @@
       "slug": "fladder",
       "name": "Fladder",
       "lastUpdate": "2026-09-08",
-      "daysSinceUpdate": 98,
+      "daysSinceUpdate": 104,
       "classification": "warning",
       "removedReleases": 0,
       "supersededReleases": 0,
       "reasons": [
-        "no update for 98 days (threshold 90)"
+        "no update for 104 days (threshold 90)"
       ]
     },
     {
       "slug": "anymex",
       "name": "AnymeX",
       "lastUpdate": "2026-10-27",
-      "daysSinceUpdate": 49,
+      "daysSinceUpdate": 55,
       "classification": "healthy",
       "removedReleases": 0,
       "supersededReleases": 0,
@@ -1392,29 +1440,31 @@
       "slug": "sora",
       "name": "Sora",
       "lastUpdate": "2026-08-20",
-      "daysSinceUpdate": 117,
+      "daysSinceUpdate": 123,
       "classification": "warning",
       "removedReleases": 0,
       "supersededReleases": 0,
       "reasons": [
-        "no update for 117 days (threshold 90)"
+        "no update for 123 days (threshold 90)"
       ]
     },
     {
       "slug": "raintweak",
       "name": "RainTweak",
       "lastUpdate": "2026-09-17",
-      "daysSinceUpdate": 89,
-      "classification": "healthy",
+      "daysSinceUpdate": 95,
+      "classification": "warning",
       "removedReleases": 0,
       "supersededReleases": 0,
-      "reasons": []
+      "reasons": [
+        "no update for 95 days (threshold 90)"
+      ]
     },
     {
       "slug": "infuseplus",
       "name": "Infuse Plus",
       "lastUpdate": "2026-10-26",
-      "daysSinceUpdate": 50,
+      "daysSinceUpdate": 56,
       "classification": "healthy",
       "removedReleases": 0,
       "supersededReleases": 0,
@@ -1424,19 +1474,19 @@
       "slug": "glow",
       "name": "Glow",
       "lastUpdate": "2026-09-05",
-      "daysSinceUpdate": 101,
+      "daysSinceUpdate": 107,
       "classification": "warning",
       "removedReleases": 0,
       "supersededReleases": 0,
       "reasons": [
-        "no update for 101 days (threshold 90)"
+        "no update for 107 days (threshold 90)"
       ]
     },
     {
       "slug": "swiftgram",
       "name": "Swiftgram",
       "lastUpdate": "2026-10-26",
-      "daysSinceUpdate": 50,
+      "daysSinceUpdate": 56,
       "classification": "healthy",
       "removedReleases": 0,
       "supersededReleases": 0,
@@ -1446,7 +1496,7 @@
       "slug": "telegram-mxgram",
       "name": "Telegram MxGram",
       "lastUpdate": "2026-10-23",
-      "daysSinceUpdate": 53,
+      "daysSinceUpdate": 59,
       "classification": "healthy",
       "removedReleases": 0,
       "supersededReleases": 0,
@@ -1456,7 +1506,7 @@
       "slug": "iqface",
       "name": "iQFace",
       "lastUpdate": "2026-10-23",
-      "daysSinceUpdate": 53,
+      "daysSinceUpdate": 59,
       "classification": "healthy",
       "removedReleases": 0,
       "supersededReleases": 0,
@@ -1466,7 +1516,7 @@
       "slug": "ryukgram",
       "name": "RyukGram",
       "lastUpdate": "2026-10-26",
-      "daysSinceUpdate": 50,
+      "daysSinceUpdate": 56,
       "classification": "healthy",
       "removedReleases": 0,
       "supersededReleases": 0,
@@ -1476,7 +1526,7 @@
       "slug": "sparkle",
       "name": "Sparkle",
       "lastUpdate": "2026-10-26",
-      "daysSinceUpdate": 50,
+      "daysSinceUpdate": 56,
       "classification": "healthy",
       "removedReleases": 0,
       "supersededReleases": 0,
@@ -1486,19 +1536,19 @@
       "slug": "redditfilter",
       "name": "RedditFilter",
       "lastUpdate": "2025-09-26",
-      "daysSinceUpdate": 445,
+      "daysSinceUpdate": 451,
       "classification": "archived",
       "removedReleases": 0,
       "supersededReleases": 0,
       "reasons": [
-        "no update for 445 days (threshold 365)"
+        "no update for 451 days (threshold 365)"
       ]
     },
     {
       "slug": "nexasc",
       "name": "NexaSC",
       "lastUpdate": "2026-10-27",
-      "daysSinceUpdate": 49,
+      "daysSinceUpdate": 55,
       "classification": "healthy",
       "removedReleases": 0,
       "supersededReleases": 0,
@@ -1508,7 +1558,7 @@
       "slug": "messenger-flow",
       "name": "Messenger Flow",
       "lastUpdate": "2026-10-17",
-      "daysSinceUpdate": 59,
+      "daysSinceUpdate": 65,
       "classification": "healthy",
       "removedReleases": 0,
       "supersededReleases": 0,
@@ -1518,7 +1568,7 @@
       "slug": "msgplusx",
       "name": "MSGPlusX",
       "lastUpdate": "2026-10-27",
-      "daysSinceUpdate": 49,
+      "daysSinceUpdate": 55,
       "classification": "healthy",
       "removedReleases": 0,
       "supersededReleases": 0,
@@ -1528,7 +1578,7 @@
       "slug": "threadsaver",
       "name": "ThreadSaver",
       "lastUpdate": "2026-10-26",
-      "daysSinceUpdate": 50,
+      "daysSinceUpdate": 56,
       "classification": "healthy",
       "removedReleases": 0,
       "supersededReleases": 0,
@@ -1538,19 +1588,19 @@
       "slug": "ime",
       "name": "iMe MxGram",
       "lastUpdate": "2026-09-01",
-      "daysSinceUpdate": 105,
+      "daysSinceUpdate": 111,
       "classification": "warning",
       "removedReleases": 0,
       "supersededReleases": 0,
       "reasons": [
-        "no update for 105 days (threshold 90)"
+        "no update for 111 days (threshold 90)"
       ]
     },
     {
       "slug": "turrit-mxgram",
       "name": "Turrit MxGram",
       "lastUpdate": "2026-10-27",
-      "daysSinceUpdate": 49,
+      "daysSinceUpdate": 55,
       "classification": "healthy",
       "removedReleases": 0,
       "supersededReleases": 0,
@@ -1560,19 +1610,19 @@
       "slug": "ryukgram-ig410",
       "name": "RyukGram (IG 410)",
       "lastUpdate": "2026-07-25",
-      "daysSinceUpdate": 143,
+      "daysSinceUpdate": 149,
       "classification": "warning",
       "removedReleases": 0,
       "supersededReleases": 0,
       "reasons": [
-        "no update for 143 days (threshold 90)"
+        "no update for 149 days (threshold 90)"
       ]
     },
     {
       "slug": "ryukgram-sidebyside",
       "name": "RyukGram Side by Side",
       "lastUpdate": "2026-10-03",
-      "daysSinceUpdate": 73,
+      "daysSinceUpdate": 79,
       "classification": "healthy",
       "removedReleases": 0,
       "supersededReleases": 0,
@@ -1582,7 +1632,7 @@
       "slug": "dopamine",
       "name": "Dopamine",
       "lastUpdate": "2026-10-20",
-      "daysSinceUpdate": 56,
+      "daysSinceUpdate": 62,
       "classification": "healthy",
       "removedReleases": 0,
       "supersededReleases": 0,
@@ -1592,7 +1642,7 @@
       "slug": "dopamine-roothide",
       "name": "Dopamine (RootHide)",
       "lastUpdate": "2026-10-24",
-      "daysSinceUpdate": 52,
+      "daysSinceUpdate": 58,
       "classification": "healthy",
       "removedReleases": 0,
       "supersededReleases": 0,
@@ -1602,67 +1652,67 @@
       "slug": "bootstrap",
       "name": "Bootstrap",
       "lastUpdate": "2026-06-12",
-      "daysSinceUpdate": 186,
+      "daysSinceUpdate": 192,
       "classification": "stale",
       "removedReleases": 0,
       "supersededReleases": 0,
       "reasons": [
-        "no update for 186 days (threshold 180)"
+        "no update for 192 days (threshold 180)"
       ]
     },
     {
       "slug": "serotonin",
       "name": "Serotonin",
       "lastUpdate": "2024-01-17",
-      "daysSinceUpdate": 1063,
+      "daysSinceUpdate": 1069,
       "classification": "archived",
       "removedReleases": 0,
       "supersededReleases": 0,
       "reasons": [
-        "no update for 1063 days (threshold 365)"
+        "no update for 1069 days (threshold 365)"
       ]
     },
     {
       "slug": "taurine",
       "name": "Taurine",
       "lastUpdate": "2023-09-23",
-      "daysSinceUpdate": 1179,
+      "daysSinceUpdate": 1185,
       "classification": "archived",
       "removedReleases": 0,
       "supersededReleases": 0,
       "reasons": [
-        "no update for 1179 days (threshold 365)"
+        "no update for 1185 days (threshold 365)"
       ]
     },
     {
       "slug": "odyssey",
       "name": "Odyssey",
       "lastUpdate": "2023-04-04",
-      "daysSinceUpdate": 1351,
+      "daysSinceUpdate": 1357,
       "classification": "archived",
       "removedReleases": 0,
       "supersededReleases": 0,
       "reasons": [
-        "no update for 1351 days (threshold 365)"
+        "no update for 1357 days (threshold 365)"
       ]
     },
     {
       "slug": "unc0ver",
       "name": "unc0ver",
       "lastUpdate": "2020-06-09",
-      "daysSinceUpdate": 2380,
+      "daysSinceUpdate": 2386,
       "classification": "archived",
       "removedReleases": 0,
       "supersededReleases": 0,
       "reasons": [
-        "no update for 2380 days (threshold 365)"
+        "no update for 2386 days (threshold 365)"
       ]
     },
     {
       "slug": "sameboy",
       "name": "SameBoy",
       "lastUpdate": "2026-10-09",
-      "daysSinceUpdate": 67,
+      "daysSinceUpdate": 73,
       "classification": "healthy",
       "removedReleases": 0,
       "supersededReleases": 0,
@@ -1672,65 +1722,67 @@
       "slug": "gopeed",
       "name": "Gopeed",
       "lastUpdate": "2026-03-18",
-      "daysSinceUpdate": 272,
+      "daysSinceUpdate": 278,
       "classification": "stale",
       "removedReleases": 0,
       "supersededReleases": 0,
       "reasons": [
-        "no update for 272 days (threshold 180)"
+        "no update for 278 days (threshold 180)"
       ]
     },
     {
       "slug": "manicemu",
       "name": "Manic EMU",
       "lastUpdate": "2026-09-18",
-      "daysSinceUpdate": 88,
-      "classification": "healthy",
+      "daysSinceUpdate": 94,
+      "classification": "warning",
       "removedReleases": 0,
       "supersededReleases": 0,
-      "reasons": []
+      "reasons": [
+        "no update for 94 days (threshold 90)"
+      ]
     },
     {
       "slug": "xenios",
       "name": "XeniOS",
       "lastUpdate": "2026-06-08",
-      "daysSinceUpdate": 190,
+      "daysSinceUpdate": 196,
       "classification": "stale",
       "removedReleases": 0,
       "supersededReleases": 0,
       "reasons": [
-        "no update for 190 days (threshold 180)"
+        "no update for 196 days (threshold 180)"
       ]
     },
     {
       "slug": "pikatorrent",
       "name": "PikaTorrent",
       "lastUpdate": "2026-01-11",
-      "daysSinceUpdate": 338,
+      "daysSinceUpdate": 344,
       "classification": "stale",
       "removedReleases": 0,
       "supersededReleases": 0,
       "reasons": [
-        "no update for 338 days (threshold 180)"
+        "no update for 344 days (threshold 180)"
       ]
     },
     {
       "slug": "thunder",
       "name": "Thunder",
       "lastUpdate": "2026-01-07",
-      "daysSinceUpdate": 342,
+      "daysSinceUpdate": 348,
       "classification": "stale",
       "removedReleases": 0,
       "supersededReleases": 0,
       "reasons": [
-        "no update for 342 days (threshold 180)"
+        "no update for 348 days (threshold 180)"
       ]
     },
     {
       "slug": "chan",
       "name": "Chan",
       "lastUpdate": "2026-09-28",
-      "daysSinceUpdate": 78,
+      "daysSinceUpdate": 84,
       "classification": "healthy",
       "removedReleases": 0,
       "supersededReleases": 0,
@@ -1740,7 +1792,7 @@
       "slug": "monal",
       "name": "Monal",
       "lastUpdate": "2026-10-26",
-      "daysSinceUpdate": 50,
+      "daysSinceUpdate": 56,
       "classification": "healthy",
       "removedReleases": 0,
       "supersededReleases": 0,
@@ -1750,7 +1802,7 @@
       "slug": "jellybook",
       "name": "JellyBook",
       "lastUpdate": "2026-10-26",
-      "daysSinceUpdate": 50,
+      "daysSinceUpdate": 56,
       "classification": "healthy",
       "removedReleases": 0,
       "supersededReleases": 0,
@@ -1760,41 +1812,43 @@
       "slug": "hanami",
       "name": "Hanami",
       "lastUpdate": "2024-06-03",
-      "daysSinceUpdate": 925,
+      "daysSinceUpdate": 931,
       "classification": "archived",
       "removedReleases": 0,
       "supersededReleases": 0,
       "reasons": [
-        "no update for 925 days (threshold 365)"
+        "no update for 931 days (threshold 365)"
       ]
     },
     {
       "slug": "otraku",
       "name": "Otraku",
       "lastUpdate": "2026-09-22",
-      "daysSinceUpdate": 84,
-      "classification": "healthy",
+      "daysSinceUpdate": 90,
+      "classification": "warning",
       "removedReleases": 0,
       "supersededReleases": 0,
-      "reasons": []
+      "reasons": [
+        "no update for 90 days (threshold 90)"
+      ]
     },
     {
       "slug": "purekfd",
       "name": "PureKFD",
       "lastUpdate": "2024-11-23",
-      "daysSinceUpdate": 752,
+      "daysSinceUpdate": 758,
       "classification": "archived",
       "removedReleases": 0,
       "supersededReleases": 0,
       "reasons": [
-        "no update for 752 days (threshold 365)"
+        "no update for 758 days (threshold 365)"
       ]
     },
     {
       "slug": "synkplay",
       "name": "Synkplay",
       "lastUpdate": "2026-10-01",
-      "daysSinceUpdate": 75,
+      "daysSinceUpdate": 81,
       "classification": "healthy",
       "removedReleases": 0,
       "supersededReleases": 0,
@@ -1804,55 +1858,55 @@
       "slug": "ksign",
       "name": "Ksign",
       "lastUpdate": "2026-05-24",
-      "daysSinceUpdate": 205,
+      "daysSinceUpdate": 211,
       "classification": "stale",
       "removedReleases": 0,
       "supersededReleases": 0,
       "reasons": [
-        "no update for 205 days (threshold 180)"
+        "no update for 211 days (threshold 180)"
       ]
     },
     {
       "slug": "cosmos",
       "name": "Cosmos Music Player",
       "lastUpdate": "2026-09-08",
-      "daysSinceUpdate": 98,
+      "daysSinceUpdate": 104,
       "classification": "warning",
       "removedReleases": 0,
       "supersededReleases": 0,
       "reasons": [
-        "no update for 98 days (threshold 90)"
+        "no update for 104 days (threshold 90)"
       ]
     },
     {
       "slug": "animegen",
       "name": "AnimeGen",
       "lastUpdate": "2025-03-04",
-      "daysSinceUpdate": 651,
+      "daysSinceUpdate": 657,
       "classification": "archived",
       "removedReleases": 0,
       "supersededReleases": 0,
       "reasons": [
-        "no update for 651 days (threshold 365)"
+        "no update for 657 days (threshold 365)"
       ]
     },
     {
       "slug": "muffinstore",
       "name": "MuffinStore",
       "lastUpdate": "2026-07-12",
-      "daysSinceUpdate": 156,
+      "daysSinceUpdate": 162,
       "classification": "warning",
       "removedReleases": 0,
       "supersededReleases": 0,
       "reasons": [
-        "no update for 156 days (threshold 90)"
+        "no update for 162 days (threshold 90)"
       ]
     },
     {
       "slug": "mangayomi",
       "name": "Mangayomi",
       "lastUpdate": "2026-10-12",
-      "daysSinceUpdate": 64,
+      "daysSinceUpdate": 70,
       "classification": "healthy",
       "removedReleases": 0,
       "supersededReleases": 0,
@@ -1862,7 +1916,7 @@
       "slug": "nebuloiptv",
       "name": "Onside TV",
       "lastUpdate": "2026-09-28",
-      "daysSinceUpdate": 78,
+      "daysSinceUpdate": 84,
       "classification": "healthy",
       "removedReleases": 0,
       "supersededReleases": 0,
@@ -1872,19 +1926,19 @@
       "slug": "chatsen",
       "name": "Chatsen",
       "lastUpdate": "2026-08-12",
-      "daysSinceUpdate": 125,
+      "daysSinceUpdate": 131,
       "classification": "warning",
       "removedReleases": 0,
       "supersededReleases": 0,
       "reasons": [
-        "no update for 125 days (threshold 90)"
+        "no update for 131 days (threshold 90)"
       ]
     },
     {
       "slug": "trollfools",
       "name": "TrollFools",
       "lastUpdate": "2026-10-11",
-      "daysSinceUpdate": 65,
+      "daysSinceUpdate": 71,
       "classification": "healthy",
       "removedReleases": 0,
       "supersededReleases": 0,
@@ -1894,19 +1948,19 @@
       "slug": "lara",
       "name": "Lara",
       "lastUpdate": "2026-05-22",
-      "daysSinceUpdate": 207,
+      "daysSinceUpdate": 213,
       "classification": "stale",
       "removedReleases": 0,
       "supersededReleases": 0,
       "reasons": [
-        "no update for 207 days (threshold 180)"
+        "no update for 213 days (threshold 180)"
       ]
     },
     {
       "slug": "onionbrowser",
       "name": "Onion Browser",
       "lastUpdate": "2026-10-19",
-      "daysSinceUpdate": 57,
+      "daysSinceUpdate": 63,
       "classification": "healthy",
       "removedReleases": 0,
       "supersededReleases": 0,
@@ -1916,7 +1970,7 @@
       "slug": "orbot",
       "name": "Orbot",
       "lastUpdate": "2026-10-13",
-      "daysSinceUpdate": 63,
+      "daysSinceUpdate": 69,
       "classification": "healthy",
       "removedReleases": 0,
       "supersededReleases": 0,
@@ -1926,7 +1980,7 @@
       "slug": "tablehabit",
       "name": "Table Habit",
       "lastUpdate": "2026-10-19",
-      "daysSinceUpdate": 57,
+      "daysSinceUpdate": 63,
       "classification": "healthy",
       "removedReleases": 0,
       "supersededReleases": 0,
@@ -1936,7 +1990,7 @@
       "slug": "byetunes",
       "name": "ByeTunes",
       "lastUpdate": "2026-10-12",
-      "daysSinceUpdate": 64,
+      "daysSinceUpdate": 70,
       "classification": "healthy",
       "removedReleases": 0,
       "supersededReleases": 0,
@@ -1946,31 +2000,31 @@
       "slug": "snmessenger",
       "name": "SNMessenger",
       "lastUpdate": "2025-07-29",
-      "daysSinceUpdate": 504,
+      "daysSinceUpdate": 510,
       "classification": "archived",
       "removedReleases": 0,
       "supersededReleases": 0,
       "reasons": [
-        "no update for 504 days (threshold 365)"
+        "no update for 510 days (threshold 365)"
       ]
     },
     {
       "slug": "bhinstagram",
       "name": "BHInstagram",
       "lastUpdate": "2025-05-14",
-      "daysSinceUpdate": 580,
+      "daysSinceUpdate": 586,
       "classification": "archived",
       "removedReleases": 0,
       "supersededReleases": 0,
       "reasons": [
-        "no update for 580 days (threshold 365)"
+        "no update for 586 days (threshold 365)"
       ]
     },
     {
       "slug": "reynard",
       "name": "Reynard",
       "lastUpdate": "2026-10-26",
-      "daysSinceUpdate": 50,
+      "daysSinceUpdate": 56,
       "classification": "healthy",
       "removedReleases": 0,
       "supersededReleases": 0,
@@ -1980,78 +2034,54 @@
       "slug": "pocketposter",
       "name": "Pocket Poster",
       "lastUpdate": "2025-08-29",
-      "daysSinceUpdate": 473,
+      "daysSinceUpdate": 479,
       "classification": "archived",
       "removedReleases": 0,
       "supersededReleases": 0,
       "reasons": [
-        "no update for 473 days (threshold 365)"
+        "no update for 479 days (threshold 365)"
       ]
     },
     {
       "slug": "mugunghwa",
       "name": "Mugunghwa",
       "lastUpdate": "2022-11-10",
-      "daysSinceUpdate": 1496,
+      "daysSinceUpdate": 1502,
       "classification": "archived",
       "removedReleases": 0,
       "supersededReleases": 0,
       "reasons": [
-        "no update for 1496 days (threshold 365)"
+        "no update for 1502 days (threshold 365)"
       ]
     },
     {
       "slug": "wdbfontoverwrite",
       "name": "WDBFontOverwrite",
       "lastUpdate": "2023-02-09",
-      "daysSinceUpdate": 1405,
+      "daysSinceUpdate": 1411,
       "classification": "archived",
       "removedReleases": 0,
       "supersededReleases": 0,
       "reasons": [
-        "no update for 1405 days (threshold 365)"
+        "no update for 1411 days (threshold 365)"
       ]
     },
     {
       "slug": "trollinstallerx",
       "name": "TrollInstallerX",
       "lastUpdate": "2024-09-12",
-      "daysSinceUpdate": 824,
+      "daysSinceUpdate": 830,
       "classification": "archived",
       "removedReleases": 0,
       "supersededReleases": 0,
       "reasons": [
-        "no update for 824 days (threshold 365)"
+        "no update for 830 days (threshold 365)"
       ]
     },
     {
       "slug": "statusmagic",
       "name": "StatusMagic",
       "lastUpdate": "2023-02-08",
-      "daysSinceUpdate": 1406,
-      "classification": "archived",
-      "removedReleases": 0,
-      "supersededReleases": 0,
-      "reasons": [
-        "no update for 1406 days (threshold 365)"
-      ]
-    },
-    {
-      "slug": "cartube",
-      "name": "CarTube",
-      "lastUpdate": "2023-01-23",
-      "daysSinceUpdate": 1422,
-      "classification": "archived",
-      "removedReleases": 0,
-      "supersededReleases": 0,
-      "reasons": [
-        "no update for 1422 days (threshold 365)"
-      ]
-    },
-    {
-      "slug": "dynamiccow",
-      "name": "DynamicCow",
-      "lastUpdate": "2023-02-02",
       "daysSinceUpdate": 1412,
       "classification": "archived",
       "removedReleases": 0,
@@ -2061,92 +2091,118 @@
       ]
     },
     {
-      "slug": "itransmission",
-      "name": "iTransmission",
-      "lastUpdate": "2024-01-12",
-      "daysSinceUpdate": 1068,
+      "slug": "cartube",
+      "name": "CarTube",
+      "lastUpdate": "2023-01-23",
+      "daysSinceUpdate": 1428,
       "classification": "archived",
       "removedReleases": 0,
       "supersededReleases": 0,
       "reasons": [
-        "no update for 1068 days (threshold 365)"
+        "no update for 1428 days (threshold 365)"
+      ]
+    },
+    {
+      "slug": "dynamiccow",
+      "name": "DynamicCow",
+      "lastUpdate": "2023-02-02",
+      "daysSinceUpdate": 1418,
+      "classification": "archived",
+      "removedReleases": 0,
+      "supersededReleases": 0,
+      "reasons": [
+        "no update for 1418 days (threshold 365)"
+      ]
+    },
+    {
+      "slug": "itransmission",
+      "name": "iTransmission",
+      "lastUpdate": "2024-01-12",
+      "daysSinceUpdate": 1074,
+      "classification": "archived",
+      "removedReleases": 0,
+      "supersededReleases": 0,
+      "reasons": [
+        "no update for 1074 days (threshold 365)"
       ]
     },
     {
       "slug": "cowabunga",
       "name": "Cowabunga",
       "lastUpdate": "2023-05-29",
-      "daysSinceUpdate": 1296,
+      "daysSinceUpdate": 1302,
       "classification": "archived",
       "removedReleases": 0,
       "supersededReleases": 0,
       "reasons": [
-        "no update for 1296 days (threshold 365)"
+        "no update for 1302 days (threshold 365)"
       ]
     },
     {
       "slug": "airtroller",
       "name": "AirTroller",
       "lastUpdate": "2022-11-26",
-      "daysSinceUpdate": 1480,
+      "daysSinceUpdate": 1486,
       "classification": "archived",
       "removedReleases": 0,
       "supersededReleases": 0,
       "reasons": [
-        "no update for 1480 days (threshold 365)"
+        "no update for 1486 days (threshold 365)"
       ]
     },
     {
       "slug": "helium",
       "name": "Helium",
       "lastUpdate": "2024-02-13",
-      "daysSinceUpdate": 1036,
+      "daysSinceUpdate": 1042,
       "classification": "archived",
       "removedReleases": 0,
       "supersededReleases": 0,
       "reasons": [
-        "no update for 1036 days (threshold 365)"
+        "no update for 1042 days (threshold 365)"
       ]
     },
     {
       "slug": "secondhand",
       "name": "SecondHand",
       "lastUpdate": "2024-12-31",
-      "daysSinceUpdate": 714,
+      "daysSinceUpdate": 720,
       "classification": "archived",
       "removedReleases": 0,
       "supersededReleases": 0,
       "reasons": [
-        "no update for 714 days (threshold 365)"
+        "no update for 720 days (threshold 365)"
       ]
     },
     {
       "slug": "caperfhud",
       "name": "CAPerfHUD",
       "lastUpdate": "2023-12-19",
-      "daysSinceUpdate": 1092,
+      "daysSinceUpdate": 1098,
       "classification": "archived",
       "removedReleases": 0,
       "supersededReleases": 0,
       "reasons": [
-        "no update for 1092 days (threshold 365)"
+        "no update for 1098 days (threshold 365)"
       ]
     },
     {
       "slug": "appstoreplusplus",
       "name": "AppStore++",
       "lastUpdate": "2026-09-17",
-      "daysSinceUpdate": 89,
-      "classification": "healthy",
+      "daysSinceUpdate": 95,
+      "classification": "warning",
       "removedReleases": 0,
       "supersededReleases": 0,
-      "reasons": []
+      "reasons": [
+        "no update for 95 days (threshold 90)"
+      ]
     },
     {
       "slug": "nuvio",
       "name": "Nuvio",
       "lastUpdate": "2026-10-27",
-      "daysSinceUpdate": 49,
+      "daysSinceUpdate": 55,
       "classification": "healthy",
       "removedReleases": 0,
       "supersededReleases": 0,
@@ -2156,7 +2212,7 @@
       "slug": "escapeos",
       "name": "EscapeOS",
       "lastUpdate": "2026-10-16",
-      "daysSinceUpdate": 60,
+      "daysSinceUpdate": 66,
       "classification": "healthy",
       "removedReleases": 0,
       "supersededReleases": 0,
@@ -2166,31 +2222,31 @@
       "slug": "3105",
       "name": "3105",
       "lastUpdate": "2026-09-14",
-      "daysSinceUpdate": 92,
+      "daysSinceUpdate": 98,
       "classification": "warning",
       "removedReleases": 0,
       "supersededReleases": 0,
       "reasons": [
-        "no update for 92 days (threshold 90)"
+        "no update for 98 days (threshold 90)"
       ]
     },
     {
       "slug": "vibecontainers",
       "name": "VibeContainers",
       "lastUpdate": "2026-08-28",
-      "daysSinceUpdate": 109,
+      "daysSinceUpdate": 115,
       "classification": "warning",
       "removedReleases": 0,
       "supersededReleases": 0,
       "reasons": [
-        "no update for 109 days (threshold 90)"
+        "no update for 115 days (threshold 90)"
       ]
     },
     {
       "slug": "battman",
       "name": "Battman",
       "lastUpdate": "2026-10-14",
-      "daysSinceUpdate": 62,
+      "daysSinceUpdate": 68,
       "classification": "healthy",
       "removedReleases": 0,
       "supersededReleases": 0,
@@ -2200,7 +2256,7 @@
       "slug": "cercube",
       "name": "Cercube for YouTube",
       "lastUpdate": "2026-10-23",
-      "daysSinceUpdate": 53,
+      "daysSinceUpdate": 59,
       "classification": "healthy",
       "removedReleases": 0,
       "supersededReleases": 0,
@@ -2210,7 +2266,7 @@
       "slug": "nicegram",
       "name": "Nicegram",
       "lastUpdate": "2026-10-26",
-      "daysSinceUpdate": 50,
+      "daysSinceUpdate": 56,
       "classification": "healthy",
       "removedReleases": 0,
       "supersededReleases": 0,
@@ -2220,43 +2276,43 @@
       "slug": "batteryinfo",
       "name": "Battery Info",
       "lastUpdate": "2025-07-09",
-      "daysSinceUpdate": 524,
+      "daysSinceUpdate": 530,
       "classification": "archived",
       "removedReleases": 0,
       "supersededReleases": 0,
       "reasons": [
-        "no update for 524 days (threshold 365)"
+        "no update for 530 days (threshold 365)"
       ]
     },
     {
       "slug": "enablequic",
       "name": "EnableQUIC",
       "lastUpdate": "2025-02-21",
-      "daysSinceUpdate": 662,
+      "daysSinceUpdate": 668,
       "classification": "archived",
       "removedReleases": 0,
       "supersededReleases": 0,
       "reasons": [
-        "no update for 662 days (threshold 365)"
+        "no update for 668 days (threshold 365)"
       ]
     },
     {
       "slug": "animationspeed",
       "name": "Animation Speed",
       "lastUpdate": "2025-05-27",
-      "daysSinceUpdate": 567,
+      "daysSinceUpdate": 573,
       "classification": "archived",
       "removedReleases": 0,
       "supersededReleases": 0,
       "reasons": [
-        "no update for 567 days (threshold 365)"
+        "no update for 573 days (threshold 365)"
       ]
     },
     {
       "slug": "eclipse",
       "name": "Eclipse",
       "lastUpdate": "2026-10-20",
-      "daysSinceUpdate": 56,
+      "daysSinceUpdate": 62,
       "classification": "healthy",
       "removedReleases": 0,
       "supersededReleases": 0,
