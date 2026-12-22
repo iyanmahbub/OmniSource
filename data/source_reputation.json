@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T15:58:38Z",
+  "generatedAt": "2026-12-22T14:29:26Z",
   "count": 111,
   "summary": {
-    "verified": 52,
-    "trusted": 55,
+    "verified": 51,
+    "trusted": 56,
     "good": 4,
     "warning": 0,
     "untrusted": 0
@@ -742,28 +742,6 @@
       }
     },
     {
-      "id": "mongoosemonke504/OnsideTV",
-      "source": "mongoosemonke504/OnsideTV",
-      "score": 93.4,
-      "status": "verified",
-      "legacy_level": "TRUSTED",
-      "legacy_status": "Verified",
-      "apps": [
-        "nebuloiptv"
-      ],
-      "lastUpdate": "2026-09-28",
-      "health": "unknown",
-      "metrics": {
-        "uptime": 100.0,
-        "probes": 0,
-        "averageLatencyMs": null,
-        "averageUpdateGapDays": 48.3,
-        "brokenReleases": 0,
-        "currentlyReachable": "1/1",
-        "legacyScore": 69.26
-      }
-    },
-    {
       "id": "roothide/Bootstrap",
       "source": "roothide/Bootstrap",
       "score": 93.4,
@@ -938,6 +916,28 @@
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
         "legacyScore": 68.03
+      }
+    },
+    {
+      "id": "mongoosemonke504/OnsideTV",
+      "source": "mongoosemonke504/OnsideTV",
+      "score": 90.9,
+      "status": "verified",
+      "legacy_level": "TRUSTED",
+      "legacy_status": "Verified",
+      "apps": [
+        "nebuloiptv"
+      ],
+      "lastUpdate": "2026-09-28",
+      "health": "unknown",
+      "metrics": {
+        "uptime": 100.0,
+        "probes": 0,
+        "averageLatencyMs": null,
+        "averageUpdateGapDays": 48.3,
+        "brokenReleases": 0,
+        "currentlyReachable": "1/1",
+        "legacyScore": 69.26
       }
     },
     {
@@ -1126,28 +1126,6 @@
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
         "legacyScore": 68.54
-      }
-    },
-    {
-      "id": "Torrekie/Battman",
-      "source": "Torrekie/Battman",
-      "score": 85.9,
-      "status": "verified",
-      "legacy_level": "TRUSTED",
-      "legacy_status": "Verified",
-      "apps": [
-        "battman"
-      ],
-      "lastUpdate": "2026-10-14",
-      "health": "unknown",
-      "metrics": {
-        "uptime": 100.0,
-        "probes": 0,
-        "averageLatencyMs": null,
-        "averageUpdateGapDays": 54.6,
-        "brokenReleases": 0,
-        "currentlyReachable": "1/1",
-        "legacyScore": 68.39
       }
     },
     {
@@ -1349,47 +1327,25 @@
       }
     },
     {
-      "id": "Nyasami/Ksign",
-      "source": "Nyasami/Ksign",
+      "id": "Torrekie/Battman",
+      "source": "Torrekie/Battman",
       "score": 83.4,
       "status": "trusted",
       "legacy_level": "RELIABLE",
       "legacy_status": "Community Verified",
       "apps": [
-        "ksign"
+        "battman"
       ],
-      "lastUpdate": "2026-05-24",
+      "lastUpdate": "2026-10-14",
       "health": "unknown",
       "metrics": {
         "uptime": 100.0,
         "probes": 0,
         "averageLatencyMs": null,
-        "averageUpdateGapDays": 40.3,
+        "averageUpdateGapDays": 54.6,
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
-        "legacyScore": 70.37
-      }
-    },
-    {
-      "id": "XITRIX/iTorrent",
-      "source": "XITRIX/iTorrent",
-      "score": 83.4,
-      "status": "trusted",
-      "legacy_level": "RELIABLE",
-      "legacy_status": "Community Verified",
-      "apps": [
-        "itorrent"
-      ],
-      "lastUpdate": "2026-07-19",
-      "health": "unknown",
-      "metrics": {
-        "uptime": 100.0,
-        "probes": 0,
-        "averageLatencyMs": null,
-        "averageUpdateGapDays": 66.9,
-        "brokenReleases": 0,
-        "currentlyReachable": "1/1",
-        "legacyScore": 66.68
+        "legacyScore": 68.39
       }
     },
     {
@@ -1635,6 +1591,28 @@
       }
     },
     {
+      "id": "Nyasami/Ksign",
+      "source": "Nyasami/Ksign",
+      "score": 80.9,
+      "status": "trusted",
+      "legacy_level": "RELIABLE",
+      "legacy_status": "Community Verified",
+      "apps": [
+        "ksign"
+      ],
+      "lastUpdate": "2026-05-24",
+      "health": "unknown",
+      "metrics": {
+        "uptime": 100.0,
+        "probes": 0,
+        "averageLatencyMs": null,
+        "averageUpdateGapDays": 40.3,
+        "brokenReleases": 0,
+        "currentlyReachable": "1/1",
+        "legacyScore": 70.37
+      }
+    },
+    {
       "id": "SideStore/SideStore",
       "source": "SideStore/SideStore",
       "score": 80.9,
@@ -1654,6 +1632,28 @@
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
         "legacyScore": 63.06
+      }
+    },
+    {
+      "id": "XITRIX/iTorrent",
+      "source": "XITRIX/iTorrent",
+      "score": 80.9,
+      "status": "trusted",
+      "legacy_level": "RELIABLE",
+      "legacy_status": "Community Verified",
+      "apps": [
+        "itorrent"
+      ],
+      "lastUpdate": "2026-07-19",
+      "health": "unknown",
+      "metrics": {
+        "uptime": 100.0,
+        "probes": 0,
+        "averageLatencyMs": null,
+        "averageUpdateGapDays": 66.9,
+        "brokenReleases": 0,
+        "currentlyReachable": "1/1",
+        "legacyScore": 66.68
       }
     },
     {

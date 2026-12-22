@@ -1,7 +1,7 @@
 {
   "apiVersion": "3.0.0",
   "schemaVersion": 3,
-  "feedVersion": "606bedce211c",
+  "feedVersion": "04b6cda2befe",
   "data": {
     "id": "Nyasami/Ksign",
     "source": "Nyasami/Ksign",
@@ -24,7 +24,7 @@
     "appCount": 1,
     "verifiedApps": 1,
     "healthScore": 77.0,
-    "score": 83.4,
+    "score": 80.9,
     "status": "Community Verified",
     "level": "RELIABLE",
     "updateFrequencyDays": 40.3,
