@@ -21,13 +21,6 @@
   "coverageDays": 8,
   "daily": [
     {
-      "date": "2026-12-20",
-      "metrics": {
-        "sourcesOk": 107.0,
-        "downloadsOk": 103.0
-      }
-    },
-    {
       "date": "2026-12-21",
       "metrics": {
         "apps": 128.0,
@@ -81,17 +74,16 @@
         "sourcesOk": 108.0,
         "downloadsOk": 103.0
       }
+    },
+    {
+      "date": "2026-12-28",
+      "metrics": {
+        "sourcesOk": 108.0,
+        "downloadsOk": 103.0
+      }
     }
   ],
   "weekly": [
-    {
-      "week": "2026-W51",
-      "days": 1,
-      "averages": {
-        "downloadsOk": 103.0,
-        "sourcesOk": 107.0
-      }
-    },
     {
       "week": "2026-W52",
       "days": 7,
@@ -105,6 +97,14 @@
         "updatedThisWeek": 0.0,
         "verified": 15.0
       }
+    },
+    {
+      "week": "2026-W53",
+      "days": 1,
+      "averages": {
+        "downloadsOk": 103.0,
+        "sourcesOk": 108.0
+      }
     }
   ],
   "monthly": [
@@ -117,7 +117,7 @@
         "downloadsOk": 103.0,
         "newThisWeek": 0.0,
         "sources": 13.88,
-        "sourcesOk": 107.88,
+        "sourcesOk": 108.0,
         "updatedThisWeek": 0.0,
         "verified": 13.12
       }
