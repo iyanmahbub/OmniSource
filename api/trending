@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21",
+  "generatedAt": "2026-12-28",
   "count": 128,
   "formula": {
     "weights": {
@@ -18,9 +18,9 @@
       "category": "music",
       "version": "5.2.6",
       "releaseDate": "2026-10-23",
-      "score": 0.6067,
+      "score": 0.6,
       "signals": {
-        "recency": 0.0167,
+        "recency": 0.0,
         "availability": 1.0,
         "featured": 1.0,
         "verification": 1.0
@@ -47,14 +47,31 @@
       "downloadReachable": true
     },
     {
+      "slug": "uyouenhanced",
+      "name": "uYouEnhanced",
+      "category": "photo-video",
+      "version": "21.14.4",
+      "releaseDate": "2026-08-22",
+      "score": 0.4,
+      "signals": {
+        "recency": 0.0,
+        "availability": 1.0,
+        "featured": 1.0,
+        "verification": 0.0
+      },
+      "verificationLevel": "COMMUNITY VERIFIED",
+      "featured": true,
+      "downloadReachable": true
+    },
+    {
       "slug": "ytlite",
       "name": "YouTube Plus",
       "category": "photo-video",
       "version": "21.43.5",
       "releaseDate": "2026-10-27",
-      "score": 0.4333,
+      "score": 0.4,
       "signals": {
-        "recency": 0.0833,
+        "recency": 0.0,
         "availability": 1.0,
         "featured": 1.0,
         "verification": 0.0
@@ -69,15 +86,32 @@
       "category": "photo-video",
       "version": "21.43.5",
       "releaseDate": "2026-10-27",
-      "score": 0.4333,
+      "score": 0.4,
       "signals": {
-        "recency": 0.0833,
+        "recency": 0.0,
         "availability": 1.0,
         "featured": 1.0,
         "verification": 0.0
       },
       "verificationLevel": "COMMUNITY VERIFIED",
       "featured": true,
+      "downloadReachable": true
+    },
+    {
+      "slug": "ytkace",
+      "name": "YTKACE",
+      "category": "photo-video",
+      "version": "21.42.4",
+      "releaseDate": "2026-10-25",
+      "score": 0.4,
+      "signals": {
+        "recency": 0.0,
+        "availability": 1.0,
+        "featured": 0.0,
+        "verification": 1.0
+      },
+      "verificationLevel": "VERIFIED",
+      "featured": false,
       "downloadReachable": true
     },
     {
@@ -86,49 +120,15 @@
       "category": "photo-video",
       "version": "21.43.5",
       "releaseDate": "2026-10-27",
-      "score": 0.4333,
+      "score": 0.4,
       "signals": {
-        "recency": 0.0833,
+        "recency": 0.0,
         "availability": 1.0,
         "featured": 1.0,
         "verification": 0.0
       },
       "verificationLevel": "COMMUNITY VERIFIED",
       "featured": true,
-      "downloadReachable": true
-    },
-    {
-      "slug": "anymex",
-      "name": "AnymeX",
-      "category": "other",
-      "version": "3.2.0",
-      "releaseDate": "2026-10-27",
-      "score": 0.4333,
-      "signals": {
-        "recency": 0.0833,
-        "availability": 1.0,
-        "featured": 0.0,
-        "verification": 1.0
-      },
-      "verificationLevel": "VERIFIED",
-      "featured": false,
-      "downloadReachable": true
-    },
-    {
-      "slug": "nuvio",
-      "name": "Nuvio",
-      "category": "photo-video",
-      "version": "0.6.5",
-      "releaseDate": "2026-10-27",
-      "score": 0.4333,
-      "signals": {
-        "recency": 0.0833,
-        "availability": 1.0,
-        "featured": 0.0,
-        "verification": 1.0
-      },
-      "verificationLevel": "VERIFIED",
-      "featured": false,
       "downloadReachable": true
     },
     {
@@ -137,9 +137,9 @@
       "category": "music",
       "version": "9.43.2",
       "releaseDate": "2026-10-26",
-      "score": 0.4267,
+      "score": 0.4,
       "signals": {
-        "recency": 0.0667,
+        "recency": 0.0,
         "availability": 1.0,
         "featured": 1.0,
         "verification": 0.0
@@ -149,14 +149,14 @@
       "downloadReachable": true
     },
     {
-      "slug": "saber",
-      "name": "Saber",
-      "category": "utilities",
-      "version": "1.37.0",
-      "releaseDate": "2026-10-26",
-      "score": 0.4267,
+      "slug": "maxmusic",
+      "name": "MaxMusic",
+      "category": "music",
+      "version": "9.37.2",
+      "releaseDate": "2026-09-15",
+      "score": 0.4,
       "signals": {
-        "recency": 0.0667,
+        "recency": 0.0,
         "availability": 1.0,
         "featured": 0.0,
         "verification": 1.0
@@ -166,14 +166,14 @@
       "downloadReachable": true
     },
     {
-      "slug": "conduit",
-      "name": "Conduit",
+      "slug": "utm",
+      "name": "UTM",
       "category": "utilities",
-      "version": "4.2.2",
-      "releaseDate": "2026-10-26",
-      "score": 0.4267,
+      "version": "5.0.8",
+      "releaseDate": "2026-10-17T02:44:56Z",
+      "score": 0.4,
       "signals": {
-        "recency": 0.0667,
+        "recency": 0.0,
         "availability": 1.0,
         "featured": 0.0,
         "verification": 1.0
@@ -185,14 +185,65 @@
   ],
   "rising": [
     {
+      "slug": "spotiflac",
+      "name": "Mornye",
+      "category": "music",
+      "version": "5.2.6",
+      "releaseDate": "2026-10-23",
+      "score": 0.6,
+      "signals": {
+        "recency": 0.0,
+        "availability": 1.0,
+        "featured": 1.0,
+        "verification": 1.0
+      },
+      "verificationLevel": "VERIFIED",
+      "featured": true,
+      "downloadReachable": true
+    },
+    {
+      "slug": "delta",
+      "name": "Delta",
+      "category": "games",
+      "version": "1.6",
+      "releaseDate": "2024-07-11",
+      "score": 0.6,
+      "signals": {
+        "recency": 0.0,
+        "availability": 1.0,
+        "featured": 1.0,
+        "verification": 1.0
+      },
+      "verificationLevel": "VERIFIED",
+      "featured": true,
+      "downloadReachable": true
+    },
+    {
+      "slug": "uyouenhanced",
+      "name": "uYouEnhanced",
+      "category": "photo-video",
+      "version": "21.14.4",
+      "releaseDate": "2026-08-22",
+      "score": 0.4,
+      "signals": {
+        "recency": 0.0,
+        "availability": 1.0,
+        "featured": 1.0,
+        "verification": 0.0
+      },
+      "verificationLevel": "COMMUNITY VERIFIED",
+      "featured": true,
+      "downloadReachable": true
+    },
+    {
       "slug": "ytlite",
       "name": "YouTube Plus",
       "category": "photo-video",
       "version": "21.43.5",
       "releaseDate": "2026-10-27",
-      "score": 0.4333,
+      "score": 0.4,
       "signals": {
-        "recency": 0.0833,
+        "recency": 0.0,
         "availability": 1.0,
         "featured": 1.0,
         "verification": 0.0
@@ -207,15 +258,32 @@
       "category": "photo-video",
       "version": "21.43.5",
       "releaseDate": "2026-10-27",
-      "score": 0.4333,
+      "score": 0.4,
       "signals": {
-        "recency": 0.0833,
+        "recency": 0.0,
         "availability": 1.0,
         "featured": 1.0,
         "verification": 0.0
       },
       "verificationLevel": "COMMUNITY VERIFIED",
       "featured": true,
+      "downloadReachable": true
+    },
+    {
+      "slug": "ytkace",
+      "name": "YTKACE",
+      "category": "photo-video",
+      "version": "21.42.4",
+      "releaseDate": "2026-10-25",
+      "score": 0.4,
+      "signals": {
+        "recency": 0.0,
+        "availability": 1.0,
+        "featured": 0.0,
+        "verification": 1.0
+      },
+      "verificationLevel": "VERIFIED",
+      "featured": false,
       "downloadReachable": true
     },
     {
@@ -224,100 +292,15 @@
       "category": "photo-video",
       "version": "21.43.5",
       "releaseDate": "2026-10-27",
-      "score": 0.4333,
+      "score": 0.4,
       "signals": {
-        "recency": 0.0833,
+        "recency": 0.0,
         "availability": 1.0,
         "featured": 1.0,
         "verification": 0.0
       },
       "verificationLevel": "COMMUNITY VERIFIED",
       "featured": true,
-      "downloadReachable": true
-    },
-    {
-      "slug": "anymex",
-      "name": "AnymeX",
-      "category": "other",
-      "version": "3.2.0",
-      "releaseDate": "2026-10-27",
-      "score": 0.4333,
-      "signals": {
-        "recency": 0.0833,
-        "availability": 1.0,
-        "featured": 0.0,
-        "verification": 1.0
-      },
-      "verificationLevel": "VERIFIED",
-      "featured": false,
-      "downloadReachable": true
-    },
-    {
-      "slug": "nuvio",
-      "name": "Nuvio",
-      "category": "photo-video",
-      "version": "0.6.5",
-      "releaseDate": "2026-10-27",
-      "score": 0.4333,
-      "signals": {
-        "recency": 0.0833,
-        "availability": 1.0,
-        "featured": 0.0,
-        "verification": 1.0
-      },
-      "verificationLevel": "VERIFIED",
-      "featured": false,
-      "downloadReachable": true
-    },
-    {
-      "slug": "nexasc",
-      "name": "NexaSC",
-      "category": "social",
-      "version": "8.84.0",
-      "releaseDate": "2026-10-27",
-      "score": 0.2333,
-      "signals": {
-        "recency": 0.0833,
-        "availability": 1.0,
-        "featured": 0.0,
-        "verification": 0.0
-      },
-      "verificationLevel": "COMMUNITY VERIFIED",
-      "featured": false,
-      "downloadReachable": true
-    },
-    {
-      "slug": "msgplusx",
-      "name": "MSGPlusX",
-      "category": "social",
-      "version": "585.0.0",
-      "releaseDate": "2026-10-27",
-      "score": 0.2333,
-      "signals": {
-        "recency": 0.0833,
-        "availability": 1.0,
-        "featured": 0.0,
-        "verification": 0.0
-      },
-      "verificationLevel": "COMMUNITY VERIFIED",
-      "featured": false,
-      "downloadReachable": true
-    },
-    {
-      "slug": "turrit-mxgram",
-      "name": "Turrit MxGram",
-      "category": "social",
-      "version": "1.5.7",
-      "releaseDate": "2026-10-27",
-      "score": 0.2333,
-      "signals": {
-        "recency": 0.0833,
-        "availability": 1.0,
-        "featured": 0.0,
-        "verification": 0.0
-      },
-      "verificationLevel": "COMMUNITY VERIFIED",
-      "featured": false,
       "downloadReachable": true
     },
     {
@@ -326,9 +309,9 @@
       "category": "music",
       "version": "9.43.2",
       "releaseDate": "2026-10-26",
-      "score": 0.4267,
+      "score": 0.4,
       "signals": {
-        "recency": 0.0667,
+        "recency": 0.0,
         "availability": 1.0,
         "featured": 1.0,
         "verification": 0.0
@@ -338,14 +321,31 @@
       "downloadReachable": true
     },
     {
-      "slug": "saber",
-      "name": "Saber",
-      "category": "utilities",
-      "version": "1.37.0",
-      "releaseDate": "2026-10-26",
-      "score": 0.4267,
+      "slug": "maxmusic",
+      "name": "MaxMusic",
+      "category": "music",
+      "version": "9.37.2",
+      "releaseDate": "2026-09-15",
+      "score": 0.4,
       "signals": {
-        "recency": 0.0667,
+        "recency": 0.0,
+        "availability": 1.0,
+        "featured": 0.0,
+        "verification": 1.0
+      },
+      "verificationLevel": "VERIFIED",
+      "featured": false,
+      "downloadReachable": true
+    },
+    {
+      "slug": "utm",
+      "name": "UTM",
+      "category": "utilities",
+      "version": "5.0.8",
+      "releaseDate": "2026-10-17T02:44:56Z",
+      "score": 0.4,
+      "signals": {
+        "recency": 0.0,
         "availability": 1.0,
         "featured": 0.0,
         "verification": 1.0
@@ -362,9 +362,9 @@
       "category": "photo-video",
       "version": "21.43.5",
       "releaseDate": "2026-10-27",
-      "score": 0.4333,
+      "score": 0.4,
       "signals": {
-        "recency": 0.0833,
+        "recency": 0.0,
         "availability": 1.0,
         "featured": 1.0,
         "verification": 0.0
@@ -379,9 +379,9 @@
       "category": "photo-video",
       "version": "21.43.5",
       "releaseDate": "2026-10-27",
-      "score": 0.4333,
+      "score": 0.4,
       "signals": {
-        "recency": 0.0833,
+        "recency": 0.0,
         "availability": 1.0,
         "featured": 1.0,
         "verification": 0.0
@@ -396,9 +396,9 @@
       "category": "photo-video",
       "version": "21.43.5",
       "releaseDate": "2026-10-27",
-      "score": 0.4333,
+      "score": 0.4,
       "signals": {
-        "recency": 0.0833,
+        "recency": 0.0,
         "availability": 1.0,
         "featured": 1.0,
         "verification": 0.0
@@ -413,9 +413,9 @@
       "category": "other",
       "version": "3.2.0",
       "releaseDate": "2026-10-27",
-      "score": 0.4333,
+      "score": 0.4,
       "signals": {
-        "recency": 0.0833,
+        "recency": 0.0,
         "availability": 1.0,
         "featured": 0.0,
         "verification": 1.0
@@ -430,9 +430,9 @@
       "category": "photo-video",
       "version": "0.6.5",
       "releaseDate": "2026-10-27",
-      "score": 0.4333,
+      "score": 0.4,
       "signals": {
-        "recency": 0.0833,
+        "recency": 0.0,
         "availability": 1.0,
         "featured": 0.0,
         "verification": 1.0
@@ -447,9 +447,9 @@
       "category": "social",
       "version": "8.84.0",
       "releaseDate": "2026-10-27",
-      "score": 0.2333,
+      "score": 0.2,
       "signals": {
-        "recency": 0.0833,
+        "recency": 0.0,
         "availability": 1.0,
         "featured": 0.0,
         "verification": 0.0
@@ -464,9 +464,9 @@
       "category": "social",
       "version": "585.0.0",
       "releaseDate": "2026-10-27",
-      "score": 0.2333,
+      "score": 0.2,
       "signals": {
-        "recency": 0.0833,
+        "recency": 0.0,
         "availability": 1.0,
         "featured": 0.0,
         "verification": 0.0
@@ -481,9 +481,9 @@
       "category": "social",
       "version": "1.5.7",
       "releaseDate": "2026-10-27",
-      "score": 0.2333,
+      "score": 0.2,
       "signals": {
-        "recency": 0.0833,
+        "recency": 0.0,
         "availability": 1.0,
         "featured": 0.0,
         "verification": 0.0
@@ -498,9 +498,9 @@
       "category": "music",
       "version": "9.43.2",
       "releaseDate": "2026-10-26",
-      "score": 0.4267,
+      "score": 0.4,
       "signals": {
-        "recency": 0.0667,
+        "recency": 0.0,
         "availability": 1.0,
         "featured": 1.0,
         "verification": 0.0
@@ -515,9 +515,9 @@
       "category": "utilities",
       "version": "1.37.0",
       "releaseDate": "2026-10-26",
-      "score": 0.4267,
+      "score": 0.4,
       "signals": {
-        "recency": 0.0667,
+        "recency": 0.0,
         "availability": 1.0,
         "featured": 0.0,
         "verification": 1.0
@@ -534,9 +534,9 @@
       "category": "music",
       "version": "5.2.6",
       "releaseDate": "2026-10-23",
-      "score": 0.6067,
+      "score": 0.6,
       "signals": {
-        "recency": 0.0167,
+        "recency": 0.0,
         "availability": 1.0,
         "featured": 1.0,
         "verification": 1.0
@@ -563,14 +563,31 @@
       "downloadReachable": true
     },
     {
+      "slug": "uyouenhanced",
+      "name": "uYouEnhanced",
+      "category": "photo-video",
+      "version": "21.14.4",
+      "releaseDate": "2026-08-22",
+      "score": 0.4,
+      "signals": {
+        "recency": 0.0,
+        "availability": 1.0,
+        "featured": 1.0,
+        "verification": 0.0
+      },
+      "verificationLevel": "COMMUNITY VERIFIED",
+      "featured": true,
+      "downloadReachable": true
+    },
+    {
       "slug": "ytlite",
       "name": "YouTube Plus",
       "category": "photo-video",
       "version": "21.43.5",
       "releaseDate": "2026-10-27",
-      "score": 0.4333,
+      "score": 0.4,
       "signals": {
-        "recency": 0.0833,
+        "recency": 0.0,
         "availability": 1.0,
         "featured": 1.0,
         "verification": 0.0
@@ -585,185 +602,15 @@
       "category": "photo-video",
       "version": "21.43.5",
       "releaseDate": "2026-10-27",
-      "score": 0.4333,
+      "score": 0.4,
       "signals": {
-        "recency": 0.0833,
+        "recency": 0.0,
         "availability": 1.0,
         "featured": 1.0,
         "verification": 0.0
       },
       "verificationLevel": "COMMUNITY VERIFIED",
       "featured": true,
-      "downloadReachable": true
-    },
-    {
-      "slug": "youmod",
-      "name": "YouMod",
-      "category": "photo-video",
-      "version": "21.43.5",
-      "releaseDate": "2026-10-27",
-      "score": 0.4333,
-      "signals": {
-        "recency": 0.0833,
-        "availability": 1.0,
-        "featured": 1.0,
-        "verification": 0.0
-      },
-      "verificationLevel": "COMMUNITY VERIFIED",
-      "featured": true,
-      "downloadReachable": true
-    },
-    {
-      "slug": "anymex",
-      "name": "AnymeX",
-      "category": "other",
-      "version": "3.2.0",
-      "releaseDate": "2026-10-27",
-      "score": 0.4333,
-      "signals": {
-        "recency": 0.0833,
-        "availability": 1.0,
-        "featured": 0.0,
-        "verification": 1.0
-      },
-      "verificationLevel": "VERIFIED",
-      "featured": false,
-      "downloadReachable": true
-    },
-    {
-      "slug": "nuvio",
-      "name": "Nuvio",
-      "category": "photo-video",
-      "version": "0.6.5",
-      "releaseDate": "2026-10-27",
-      "score": 0.4333,
-      "signals": {
-        "recency": 0.0833,
-        "availability": 1.0,
-        "featured": 0.0,
-        "verification": 1.0
-      },
-      "verificationLevel": "VERIFIED",
-      "featured": false,
-      "downloadReachable": true
-    },
-    {
-      "slug": "ytmusic",
-      "name": "YTMusicUltimate",
-      "category": "music",
-      "version": "9.43.2",
-      "releaseDate": "2026-10-26",
-      "score": 0.4267,
-      "signals": {
-        "recency": 0.0667,
-        "availability": 1.0,
-        "featured": 1.0,
-        "verification": 0.0
-      },
-      "verificationLevel": "COMMUNITY VERIFIED",
-      "featured": true,
-      "downloadReachable": true
-    },
-    {
-      "slug": "saber",
-      "name": "Saber",
-      "category": "utilities",
-      "version": "1.37.0",
-      "releaseDate": "2026-10-26",
-      "score": 0.4267,
-      "signals": {
-        "recency": 0.0667,
-        "availability": 1.0,
-        "featured": 0.0,
-        "verification": 1.0
-      },
-      "verificationLevel": "VERIFIED",
-      "featured": false,
-      "downloadReachable": true
-    },
-    {
-      "slug": "conduit",
-      "name": "Conduit",
-      "category": "utilities",
-      "version": "4.2.2",
-      "releaseDate": "2026-10-26",
-      "score": 0.4267,
-      "signals": {
-        "recency": 0.0667,
-        "availability": 1.0,
-        "featured": 0.0,
-        "verification": 1.0
-      },
-      "verificationLevel": "VERIFIED",
-      "featured": false,
-      "downloadReachable": true
-    },
-    {
-      "slug": "monal",
-      "name": "Monal",
-      "category": "social",
-      "version": "6.4.24",
-      "releaseDate": "2026-10-26",
-      "score": 0.4267,
-      "signals": {
-        "recency": 0.0667,
-        "availability": 1.0,
-        "featured": 0.0,
-        "verification": 1.0
-      },
-      "verificationLevel": "VERIFIED",
-      "featured": false,
-      "downloadReachable": true
-    },
-    {
-      "slug": "jellybook",
-      "name": "JellyBook",
-      "category": "other",
-      "version": "1.4.2",
-      "releaseDate": "2026-10-26",
-      "score": 0.4267,
-      "signals": {
-        "recency": 0.0667,
-        "availability": 1.0,
-        "featured": 0.0,
-        "verification": 1.0
-      },
-      "verificationLevel": "VERIFIED",
-      "featured": false,
-      "downloadReachable": true
-    },
-    {
-      "slug": "reynard",
-      "name": "Reynard",
-      "category": "utilities",
-      "version": "0.19.0",
-      "releaseDate": "2026-10-26",
-      "score": 0.4267,
-      "signals": {
-        "recency": 0.0667,
-        "availability": 1.0,
-        "featured": 0.0,
-        "verification": 1.0
-      },
-      "verificationLevel": "VERIFIED",
-      "featured": false,
-      "downloadReachable": true
-    },
-    {
-      "slug": "nicegram",
-      "name": "Nicegram",
-      "category": "social",
-      "version": "2.6.5",
-      "releaseDate": "2026-10-26",
-      "score": 0.4267,
-      "signals": {
-        "recency": 0.0667,
-        "availability": 1.0,
-        "featured": 0.0,
-        "verification": 1.0
-      },
-      "verificationLevel": "VERIFIED",
-      "featured": false,
       "downloadReachable": true
     },
     {
@@ -772,9 +619,9 @@
       "category": "photo-video",
       "version": "21.42.4",
       "releaseDate": "2026-10-25",
-      "score": 0.42,
+      "score": 0.4,
       "signals": {
-        "recency": 0.05,
+        "recency": 0.0,
         "availability": 1.0,
         "featured": 0.0,
         "verification": 1.0
@@ -784,79 +631,28 @@
       "downloadReachable": true
     },
     {
-      "slug": "apollo",
-      "name": "Apollo",
-      "category": "social",
-      "version": "4.0.0",
-      "releaseDate": "2026-10-25",
-      "score": 0.42,
-      "signals": {
-        "recency": 0.05,
-        "availability": 1.0,
-        "featured": 0.0,
-        "verification": 1.0
-      },
-      "verificationLevel": "VERIFIED",
-      "featured": false,
-      "downloadReachable": true
-    },
-    {
-      "slug": "twitchadblock",
-      "name": "TwitchAdBlock",
-      "category": "social",
-      "version": "31.7",
-      "releaseDate": "2026-10-24",
-      "score": 0.4133,
-      "signals": {
-        "recency": 0.0333,
-        "availability": 1.0,
-        "featured": 0.0,
-        "verification": 1.0
-      },
-      "verificationLevel": "VERIFIED",
-      "featured": false,
-      "downloadReachable": true
-    },
-    {
-      "slug": "dopamine-roothide",
-      "name": "Dopamine (RootHide)",
-      "category": "utilities",
-      "version": "3.0.12-28",
-      "releaseDate": "2026-10-24",
-      "score": 0.4133,
-      "signals": {
-        "recency": 0.0333,
-        "availability": 1.0,
-        "featured": 0.0,
-        "verification": 1.0
-      },
-      "verificationLevel": "VERIFIED",
-      "featured": false,
-      "downloadReachable": true
-    },
-    {
-      "slug": "cercube",
-      "name": "Cercube for YouTube",
+      "slug": "youmod",
+      "name": "YouMod",
       "category": "photo-video",
-      "version": "6.4.2",
-      "releaseDate": "2026-10-23",
-      "score": 0.4067,
+      "version": "21.43.5",
+      "releaseDate": "2026-10-27",
+      "score": 0.4,
       "signals": {
-        "recency": 0.0167,
+        "recency": 0.0,
         "availability": 1.0,
-        "featured": 0.0,
-        "verification": 1.0
+        "featured": 1.0,
+        "verification": 0.0
       },
-      "verificationLevel": "VERIFIED",
-      "featured": false,
+      "verificationLevel": "COMMUNITY VERIFIED",
+      "featured": true,
       "downloadReachable": true
     },
     {
-      "slug": "uyouenhanced",
-      "name": "uYouEnhanced",
-      "category": "photo-video",
-      "version": "21.14.4",
-      "releaseDate": "2026-08-22",
+      "slug": "ytmusic",
+      "name": "YTMusicUltimate",
+      "category": "music",
+      "version": "9.43.2",
+      "releaseDate": "2026-10-26",
       "score": 0.4,
       "signals": {
         "recency": 0.0,
@@ -1226,11 +1022,45 @@
       "downloadReachable": true
     },
     {
+      "slug": "saber",
+      "name": "Saber",
+      "category": "utilities",
+      "version": "1.37.0",
+      "releaseDate": "2026-10-26",
+      "score": 0.4,
+      "signals": {
+        "recency": 0.0,
+        "availability": 1.0,
+        "featured": 0.0,
+        "verification": 1.0
+      },
+      "verificationLevel": "VERIFIED",
+      "featured": false,
+      "downloadReachable": true
+    },
+    {
       "slug": "anxreader",
       "name": "Anx Reader",
       "category": "utilities",
       "version": "1.14.0",
       "releaseDate": "2026-03-19",
+      "score": 0.4,
+      "signals": {
+        "recency": 0.0,
+        "availability": 1.0,
+        "featured": 0.0,
+        "verification": 1.0
+      },
+      "verificationLevel": "VERIFIED",
+      "featured": false,
+      "downloadReachable": true
+    },
+    {
+      "slug": "apollo",
+      "name": "Apollo",
+      "category": "social",
+      "version": "4.0.0",
+      "releaseDate": "2026-10-25",
       "score": 0.4,
       "signals": {
         "recency": 0.0,
@@ -1379,6 +1209,23 @@
       "downloadReachable": true
     },
     {
+      "slug": "twitchadblock",
+      "name": "TwitchAdBlock",
+      "category": "social",
+      "version": "31.7",
+      "releaseDate": "2026-10-24",
+      "score": 0.4,
+      "signals": {
+        "recency": 0.0,
+        "availability": 1.0,
+        "featured": 0.0,
+        "verification": 1.0
+      },
+      "verificationLevel": "VERIFIED",
+      "featured": false,
+      "downloadReachable": true
+    },
+    {
       "slug": "neofreebird",
       "name": "NeoFreeBird",
       "category": "social",
@@ -1396,11 +1243,45 @@
       "downloadReachable": true
     },
     {
+      "slug": "conduit",
+      "name": "Conduit",
+      "category": "utilities",
+      "version": "4.2.2",
+      "releaseDate": "2026-10-26",
+      "score": 0.4,
+      "signals": {
+        "recency": 0.0,
+        "availability": 1.0,
+        "featured": 0.0,
+        "verification": 1.0
+      },
+      "verificationLevel": "VERIFIED",
+      "featured": false,
+      "downloadReachable": true
+    },
+    {
       "slug": "fladder",
       "name": "Fladder",
       "category": "photo-video",
       "version": "0.11.1",
       "releaseDate": "2026-09-08",
+      "score": 0.4,
+      "signals": {
+        "recency": 0.0,
+        "availability": 1.0,
+        "featured": 0.0,
+        "verification": 1.0
+      },
+      "verificationLevel": "VERIFIED",
+      "featured": false,
+      "downloadReachable": true
+    },
+    {
+      "slug": "anymex",
+      "name": "AnymeX",
+      "category": "other",
+      "version": "3.2.0",
+      "releaseDate": "2026-10-27",
       "score": 0.4,
       "signals": {
         "recency": 0.0,
@@ -1503,6 +1384,23 @@
       "category": "utilities",
       "version": "3.0.12",
       "releaseDate": "2026-10-20",
+      "score": 0.4,
+      "signals": {
+        "recency": 0.0,
+        "availability": 1.0,
+        "featured": 0.0,
+        "verification": 1.0
+      },
+      "verificationLevel": "VERIFIED",
+      "featured": false,
+      "downloadReachable": true
+    },
+    {
+      "slug": "dopamine-roothide",
+      "name": "Dopamine (RootHide)",
+      "category": "utilities",
+      "version": "3.0.12-28",
+      "releaseDate": "2026-10-24",
       "score": 0.4,
       "signals": {
         "recency": 0.0,
@@ -1690,6 +1588,40 @@
       "category": "social",
       "version": "1.2.9",
       "releaseDate": "2026-09-28",
+      "score": 0.4,
+      "signals": {
+        "recency": 0.0,
+        "availability": 1.0,
+        "featured": 0.0,
+        "verification": 1.0
+      },
+      "verificationLevel": "VERIFIED",
+      "featured": false,
+      "downloadReachable": true
+    },
+    {
+      "slug": "monal",
+      "name": "Monal",
+      "category": "social",
+      "version": "6.4.24",
+      "releaseDate": "2026-10-26",
+      "score": 0.4,
+      "signals": {
+        "recency": 0.0,
+        "availability": 1.0,
+        "featured": 0.0,
+        "verification": 1.0
+      },
+      "verificationLevel": "VERIFIED",
+      "featured": false,
+      "downloadReachable": true
+    },
+    {
+      "slug": "jellybook",
+      "name": "JellyBook",
+      "category": "other",
+      "version": "1.4.2",
+      "releaseDate": "2026-10-26",
       "score": 0.4,
       "signals": {
         "recency": 0.0,
@@ -2025,6 +1957,23 @@
       "downloadReachable": true
     },
     {
+      "slug": "reynard",
+      "name": "Reynard",
+      "category": "utilities",
+      "version": "0.19.0",
+      "releaseDate": "2026-10-26",
+      "score": 0.4,
+      "signals": {
+        "recency": 0.0,
+        "availability": 1.0,
+        "featured": 0.0,
+        "verification": 1.0
+      },
+      "verificationLevel": "VERIFIED",
+      "featured": false,
+      "downloadReachable": true
+    },
+    {
       "slug": "pocketposter",
       "name": "Pocket Poster",
       "category": "photo-video",
@@ -2263,6 +2212,23 @@
       "downloadReachable": true
     },
     {
+      "slug": "nuvio",
+      "name": "Nuvio",
+      "category": "photo-video",
+      "version": "0.6.5",
+      "releaseDate": "2026-10-27",
+      "score": 0.4,
+      "signals": {
+        "recency": 0.0,
+        "availability": 1.0,
+        "featured": 0.0,
+        "verification": 1.0
+      },
+      "verificationLevel": "VERIFIED",
+      "featured": false,
+      "downloadReachable": true
+    },
+    {
       "slug": "escapeos",
       "name": "EscapeOS",
       "category": "utilities",
@@ -2319,6 +2285,40 @@
       "category": "utilities",
       "version": "1.1.0",
       "releaseDate": "2026-10-14",
+      "score": 0.4,
+      "signals": {
+        "recency": 0.0,
+        "availability": 1.0,
+        "featured": 0.0,
+        "verification": 1.0
+      },
+      "verificationLevel": "VERIFIED",
+      "featured": false,
+      "downloadReachable": true
+    },
+    {
+      "slug": "cercube",
+      "name": "Cercube for YouTube",
+      "category": "photo-video",
+      "version": "6.4.2",
+      "releaseDate": "2026-10-23",
+      "score": 0.4,
+      "signals": {
+        "recency": 0.0,
+        "availability": 1.0,
+        "featured": 0.0,
+        "verification": 1.0
+      },
+      "verificationLevel": "VERIFIED",
+      "featured": false,
+      "downloadReachable": true
+    },
+    {
+      "slug": "nicegram",
+      "name": "Nicegram",
+      "category": "social",
+      "version": "2.6.5",
+      "releaseDate": "2026-10-26",
       "score": 0.4,
       "signals": {
         "recency": 0.0,
@@ -2399,176 +2399,6 @@
       "downloadReachable": true
     },
     {
-      "slug": "nexasc",
-      "name": "NexaSC",
-      "category": "social",
-      "version": "8.84.0",
-      "releaseDate": "2026-10-27",
-      "score": 0.2333,
-      "signals": {
-        "recency": 0.0833,
-        "availability": 1.0,
-        "featured": 0.0,
-        "verification": 0.0
-      },
-      "verificationLevel": "COMMUNITY VERIFIED",
-      "featured": false,
-      "downloadReachable": true
-    },
-    {
-      "slug": "msgplusx",
-      "name": "MSGPlusX",
-      "category": "social",
-      "version": "585.0.0",
-      "releaseDate": "2026-10-27",
-      "score": 0.2333,
-      "signals": {
-        "recency": 0.0833,
-        "availability": 1.0,
-        "featured": 0.0,
-        "verification": 0.0
-      },
-      "verificationLevel": "COMMUNITY VERIFIED",
-      "featured": false,
-      "downloadReachable": true
-    },
-    {
-      "slug": "turrit-mxgram",
-      "name": "Turrit MxGram",
-      "category": "social",
-      "version": "1.5.7",
-      "releaseDate": "2026-10-27",
-      "score": 0.2333,
-      "signals": {
-        "recency": 0.0833,
-        "availability": 1.0,
-        "featured": 0.0,
-        "verification": 0.0
-      },
-      "verificationLevel": "COMMUNITY VERIFIED",
-      "featured": false,
-      "downloadReachable": true
-    },
-    {
-      "slug": "infuseplus",
-      "name": "Infuse Plus",
-      "category": "photo-video",
-      "version": "8.5.9",
-      "releaseDate": "2026-10-26",
-      "score": 0.2267,
-      "signals": {
-        "recency": 0.0667,
-        "availability": 1.0,
-        "featured": 0.0,
-        "verification": 0.0
-      },
-      "verificationLevel": "COMMUNITY VERIFIED",
-      "featured": false,
-      "downloadReachable": true
-    },
-    {
-      "slug": "swiftgram",
-      "name": "Swiftgram",
-      "category": "social",
-      "version": "13.1.1",
-      "releaseDate": "2026-10-26",
-      "score": 0.2267,
-      "signals": {
-        "recency": 0.0667,
-        "availability": 1.0,
-        "featured": 0.0,
-        "verification": 0.0
-      },
-      "verificationLevel": "COMMUNITY VERIFIED",
-      "featured": false,
-      "downloadReachable": true
-    },
-    {
-      "slug": "ryukgram",
-      "name": "RyukGram",
-      "category": "social",
-      "version": "453.0.0",
-      "releaseDate": "2026-10-26",
-      "score": 0.2267,
-      "signals": {
-        "recency": 0.0667,
-        "availability": 1.0,
-        "featured": 0.0,
-        "verification": 0.0
-      },
-      "verificationLevel": "COMMUNITY VERIFIED",
-      "featured": false,
-      "downloadReachable": true
-    },
-    {
-      "slug": "sparkle",
-      "name": "Sparkle",
-      "category": "social",
-      "version": "453.0.0",
-      "releaseDate": "2026-10-26",
-      "score": 0.2267,
-      "signals": {
-        "recency": 0.0667,
-        "availability": 1.0,
-        "featured": 0.0,
-        "verification": 0.0
-      },
-      "verificationLevel": "COMMUNITY VERIFIED",
-      "featured": false,
-      "downloadReachable": true
-    },
-    {
-      "slug": "threadsaver",
-      "name": "ThreadSaver",
-      "category": "social",
-      "version": "453.0",
-      "releaseDate": "2026-10-26",
-      "score": 0.2267,
-      "signals": {
-        "recency": 0.0667,
-        "availability": 1.0,
-        "featured": 0.0,
-        "verification": 0.0
-      },
-      "verificationLevel": "COMMUNITY VERIFIED",
-      "featured": false,
-      "downloadReachable": true
-    },
-    {
-      "slug": "telegram-mxgram",
-      "name": "Telegram MxGram",
-      "category": "social",
-      "version": "13.1.1",
-      "releaseDate": "2026-10-23",
-      "score": 0.2067,
-      "signals": {
-        "recency": 0.0167,
-        "availability": 1.0,
-        "featured": 0.0,
-        "verification": 0.0
-      },
-      "verificationLevel": "COMMUNITY VERIFIED",
-      "featured": false,
-      "downloadReachable": true
-    },
-    {
-      "slug": "iqface",
-      "name": "iQFace",
-      "category": "social",
-      "version": "584.1.0",
-      "releaseDate": "2026-10-23",
-      "score": 0.2067,
-      "signals": {
-        "recency": 0.0167,
-        "availability": 1.0,
-        "featured": 0.0,
-        "verification": 0.0
-      },
-      "verificationLevel": "COMMUNITY VERIFIED",
-      "featured": false,
-      "downloadReachable": true
-    },
-    {
       "slug": "uprovid",
       "name": "uProVid",
       "category": "photo-video",
@@ -2633,6 +2463,176 @@
         "verification": 0.0
       },
       "verificationLevel": "UNVERIFIED",
+      "featured": false,
+      "downloadReachable": true
+    },
+    {
+      "slug": "infuseplus",
+      "name": "Infuse Plus",
+      "category": "photo-video",
+      "version": "8.5.9",
+      "releaseDate": "2026-10-26",
+      "score": 0.2,
+      "signals": {
+        "recency": 0.0,
+        "availability": 1.0,
+        "featured": 0.0,
+        "verification": 0.0
+      },
+      "verificationLevel": "COMMUNITY VERIFIED",
+      "featured": false,
+      "downloadReachable": true
+    },
+    {
+      "slug": "swiftgram",
+      "name": "Swiftgram",
+      "category": "social",
+      "version": "13.1.1",
+      "releaseDate": "2026-10-26",
+      "score": 0.2,
+      "signals": {
+        "recency": 0.0,
+        "availability": 1.0,
+        "featured": 0.0,
+        "verification": 0.0
+      },
+      "verificationLevel": "COMMUNITY VERIFIED",
+      "featured": false,
+      "downloadReachable": true
+    },
+    {
+      "slug": "telegram-mxgram",
+      "name": "Telegram MxGram",
+      "category": "social",
+      "version": "13.1.1",
+      "releaseDate": "2026-10-23",
+      "score": 0.2,
+      "signals": {
+        "recency": 0.0,
+        "availability": 1.0,
+        "featured": 0.0,
+        "verification": 0.0
+      },
+      "verificationLevel": "COMMUNITY VERIFIED",
+      "featured": false,
+      "downloadReachable": true
+    },
+    {
+      "slug": "iqface",
+      "name": "iQFace",
+      "category": "social",
+      "version": "584.1.0",
+      "releaseDate": "2026-10-23",
+      "score": 0.2,
+      "signals": {
+        "recency": 0.0,
+        "availability": 1.0,
+        "featured": 0.0,
+        "verification": 0.0
+      },
+      "verificationLevel": "COMMUNITY VERIFIED",
+      "featured": false,
+      "downloadReachable": true
+    },
+    {
+      "slug": "ryukgram",
+      "name": "RyukGram",
+      "category": "social",
+      "version": "453.0.0",
+      "releaseDate": "2026-10-26",
+      "score": 0.2,
+      "signals": {
+        "recency": 0.0,
+        "availability": 1.0,
+        "featured": 0.0,
+        "verification": 0.0
+      },
+      "verificationLevel": "COMMUNITY VERIFIED",
+      "featured": false,
+      "downloadReachable": true
+    },
+    {
+      "slug": "sparkle",
+      "name": "Sparkle",
+      "category": "social",
+      "version": "453.0.0",
+      "releaseDate": "2026-10-26",
+      "score": 0.2,
+      "signals": {
+        "recency": 0.0,
+        "availability": 1.0,
+        "featured": 0.0,
+        "verification": 0.0
+      },
+      "verificationLevel": "COMMUNITY VERIFIED",
+      "featured": false,
+      "downloadReachable": true
+    },
+    {
+      "slug": "nexasc",
+      "name": "NexaSC",
+      "category": "social",
+      "version": "8.84.0",
+      "releaseDate": "2026-10-27",
+      "score": 0.2,
+      "signals": {
+        "recency": 0.0,
+        "availability": 1.0,
+        "featured": 0.0,
+        "verification": 0.0
+      },
+      "verificationLevel": "COMMUNITY VERIFIED",
+      "featured": false,
+      "downloadReachable": true
+    },
+    {
+      "slug": "msgplusx",
+      "name": "MSGPlusX",
+      "category": "social",
+      "version": "585.0.0",
+      "releaseDate": "2026-10-27",
+      "score": 0.2,
+      "signals": {
+        "recency": 0.0,
+        "availability": 1.0,
+        "featured": 0.0,
+        "verification": 0.0
+      },
+      "verificationLevel": "COMMUNITY VERIFIED",
+      "featured": false,
+      "downloadReachable": true
+    },
+    {
+      "slug": "threadsaver",
+      "name": "ThreadSaver",
+      "category": "social",
+      "version": "453.0",
+      "releaseDate": "2026-10-26",
+      "score": 0.2,
+      "signals": {
+        "recency": 0.0,
+        "availability": 1.0,
+        "featured": 0.0,
+        "verification": 0.0
+      },
+      "verificationLevel": "COMMUNITY VERIFIED",
+      "featured": false,
+      "downloadReachable": true
+    },
+    {
+      "slug": "turrit-mxgram",
+      "name": "Turrit MxGram",
+      "category": "social",
+      "version": "1.5.7",
+      "releaseDate": "2026-10-27",
+      "score": 0.2,
+      "signals": {
+        "recency": 0.0,
+        "availability": 1.0,
+        "featured": 0.0,
+        "verification": 0.0
+      },
+      "verificationLevel": "COMMUNITY VERIFIED",
       "featured": false,
       "downloadReachable": true
     },

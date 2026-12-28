@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-21",
+  "generatedAt": "2026-12-28",
   "count": 111,
   "feed": {
     "name": "OmniSource",
@@ -640,7 +640,7 @@
       "appCount": 1,
       "verifiedApps": 1,
       "healthScore": 79.0,
-      "score": 90.9,
+      "score": 88.4,
       "status": "Verified",
       "level": "TRUSTED",
       "updateFrequencyDays": 35.5,
@@ -1631,7 +1631,7 @@
       "appCount": 1,
       "verifiedApps": 1,
       "healthScore": 79.0,
-      "score": 90.9,
+      "score": 85.9,
       "status": "Verified",
       "level": "TRUSTED",
       "updateFrequencyDays": 57.2,
@@ -3045,9 +3045,9 @@
       "appCount": 1,
       "verifiedApps": 1,
       "healthScore": 79.0,
-      "score": 88.4,
-      "status": "Verified",
-      "level": "TRUSTED",
+      "score": 83.4,
+      "status": "Community Verified",
+      "level": "RELIABLE",
       "updateFrequencyDays": 45.9,
       "lastUpdate": "2026-01-07",
       "feedURL": "https://raynmahbub.github.io/OmniSource/feeds/thunder.json"
@@ -3132,7 +3132,7 @@
       "appCount": 1,
       "verifiedApps": 1,
       "healthScore": 77.0,
-      "score": 93.4,
+      "score": 90.9,
       "status": "Verified",
       "level": "TRUSTED",
       "updateFrequencyDays": 52.9,
@@ -3374,9 +3374,9 @@
   ],
   "statuses": {
     "Warning": 9,
-    "Verified": 42,
+    "Verified": 41,
     "Inactive": 22,
-    "Community Verified": 25,
+    "Community Verified": 26,
     "Deprecated": 12,
     "Maintained": 1
   }

@@ -1,78 +1,78 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21",
+  "generatedAt": "2026-12-28",
   "popular": [
     {
-      "slug": "ytlite",
-      "name": "YouTube Plus",
-      "category": "photo-video",
-      "score": 0.6792
-    },
-    {
-      "slug": "turrit-mxgram",
-      "name": "Turrit MxGram",
-      "category": "social",
-      "score": 0.6792
-    },
-    {
-      "slug": "nuvio",
-      "name": "Nuvio",
-      "category": "photo-video",
-      "score": 0.6792
-    },
-    {
-      "slug": "msgplusx",
-      "name": "MSGPlusX",
-      "category": "social",
-      "score": 0.6792
-    },
-    {
-      "slug": "anymex",
-      "name": "AnymeX",
-      "category": "other",
-      "score": 0.6792
+      "slug": "zeus",
+      "name": "Zeus",
+      "category": "utilities",
+      "score": 0.65
     },
     {
       "slug": "ytmusic",
       "name": "YTMusicUltimate",
       "category": "music",
-      "score": 0.6733
+      "score": 0.65
     },
     {
-      "slug": "swiftgram",
-      "name": "Swiftgram",
+      "slug": "ytkp",
+      "name": "YTKillerPlus",
+      "category": "photo-video",
+      "score": 0.65
+    },
+    {
+      "slug": "ytkace",
+      "name": "YTKACE",
+      "category": "photo-video",
+      "score": 0.65
+    },
+    {
+      "slug": "ytlite",
+      "name": "YouTube Plus",
+      "category": "photo-video",
+      "score": 0.65
+    },
+    {
+      "slug": "yattee",
+      "name": "Yattee",
+      "category": "photo-video",
+      "score": 0.65
+    },
+    {
+      "slug": "xenios",
+      "name": "XeniOS",
+      "category": "games",
+      "score": 0.65
+    },
+    {
+      "slug": "winston",
+      "name": "Winston",
       "category": "social",
-      "score": 0.6733
+      "score": 0.65
     },
     {
-      "slug": "saber",
-      "name": "Saber",
+      "slug": "wdbfontoverwrite",
+      "name": "WDBFontOverwrite",
       "category": "utilities",
-      "score": 0.6733
+      "score": 0.65
     },
     {
-      "slug": "ryukgram",
-      "name": "RyukGram",
+      "slug": "voyager",
+      "name": "Voyager",
       "category": "social",
-      "score": 0.6733
+      "score": 0.65
     },
     {
-      "slug": "reynard",
-      "name": "Reynard",
+      "slug": "vibecontainers",
+      "name": "VibeContainers",
       "category": "utilities",
-      "score": 0.6733
+      "score": 0.65
     },
     {
-      "slug": "nicegram",
-      "name": "Nicegram",
-      "category": "social",
-      "score": 0.6733
-    },
-    {
-      "slug": "monal",
-      "name": "Monal",
-      "category": "social",
-      "score": 0.6733
+      "slug": "vcmi",
+      "name": "VCMI",
+      "category": "games",
+      "score": 0.65
     }
   ],
   "recentlyAdded": [],
