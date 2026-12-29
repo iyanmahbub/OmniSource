@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21",
+  "generatedAt": "2026-12-28",
   "totals": {
     "apps": 128,
     "sources": 111,
@@ -20,19 +20,6 @@
   },
   "coverageDays": 8,
   "daily": [
-    {
-      "date": "2026-12-21",
-      "metrics": {
-        "apps": 128.0,
-        "sources": 111.0,
-        "verified": 105.0,
-        "deadLinks": 3.0,
-        "newThisWeek": 0.0,
-        "updatedThisWeek": 0.0,
-        "sourcesOk": 108.0,
-        "downloadsOk": 103.0
-      }
-    },
     {
       "date": "2026-12-22",
       "metrics": {
@@ -78,6 +65,19 @@
     {
       "date": "2026-12-28",
       "metrics": {
+        "apps": 128.0,
+        "sources": 111.0,
+        "verified": 105.0,
+        "deadLinks": 3.0,
+        "newThisWeek": 0.0,
+        "updatedThisWeek": 0.0,
+        "sourcesOk": 108.0,
+        "downloadsOk": 103.0
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "metrics": {
         "sourcesOk": 108.0,
         "downloadsOk": 103.0
       }
@@ -86,24 +86,24 @@
   "weekly": [
     {
       "week": "2026-W52",
-      "days": 7,
+      "days": 6,
       "averages": {
-        "apps": 18.29,
-        "deadLinks": 0.43,
         "downloadsOk": 103.0,
-        "newThisWeek": 0.0,
-        "sources": 15.86,
-        "sourcesOk": 108.0,
-        "updatedThisWeek": 0.0,
-        "verified": 15.0
+        "sourcesOk": 108.0
       }
     },
     {
       "week": "2026-W53",
-      "days": 1,
+      "days": 2,
       "averages": {
+        "apps": 64.0,
+        "deadLinks": 1.5,
         "downloadsOk": 103.0,
-        "sourcesOk": 108.0
+        "newThisWeek": 0.0,
+        "sources": 55.5,
+        "sourcesOk": 108.0,
+        "updatedThisWeek": 0.0,
+        "verified": 52.5
       }
     }
   ],
