@@ -1,7 +1,7 @@
 {
   "apiVersion": "3.0.0",
   "schemaVersion": 3,
-  "feedVersion": "04b6cda2befe",
+  "feedVersion": "feeb7d291e29",
   "data": {
     "id": "claration/Feather",
     "source": "claration/Feather",
@@ -24,7 +24,7 @@
     "appCount": 1,
     "verifiedApps": 1,
     "healthScore": 79.0,
-    "score": 90.9,
+    "score": 88.4,
     "status": "Verified",
     "level": "TRUSTED",
     "updateFrequencyDays": 35.5,

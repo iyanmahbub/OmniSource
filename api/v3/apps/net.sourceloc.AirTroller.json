@@ -1,7 +1,7 @@
 {
   "apiVersion": "3.0.0",
   "schemaVersion": 3,
-  "feedVersion": "04b6cda2befe",
+  "feedVersion": "feeb7d291e29",
   "data": {
     "name": "AirTroller",
     "bundleIdentifier": "net.sourceloc.AirTroller",

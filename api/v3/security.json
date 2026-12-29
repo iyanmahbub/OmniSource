@@ -1,10 +1,10 @@
 {
   "apiVersion": "3.0.0",
   "schemaVersion": 3,
-  "feedVersion": "04b6cda2befe",
+  "feedVersion": "feeb7d291e29",
   "data": {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-28T12:49:13Z",
+    "generatedAt": "2026-12-29T12:00:22Z",
     "verdict": "pass",
     "summary": {
       "apps": 128,
@@ -19,7 +19,7 @@
       "provenanceCommunity": 21,
       "provenanceUnknown": 0
     },
-    "downloadSnapshotAt": "2026-12-28T08:45:41Z",
+    "downloadSnapshotAt": "2026-12-29T10:30:13Z",
     "hashes": {
       "apps": 128,
       "sha256": 115,

@@ -1,7 +1,7 @@
 {
   "apiVersion": "3.0.0",
   "schemaVersion": 3,
-  "feedVersion": "04b6cda2befe",
+  "feedVersion": "feeb7d291e29",
   "data": [
     {
       "id": "https://raw.githubusercontent.com/927tx/IPA-Vault/main/ipavaultsource.json",
@@ -589,7 +589,7 @@
       "appCount": 1,
       "verifiedApps": 1,
       "healthScore": 79.0,
-      "score": 90.9,
+      "score": 88.4,
       "status": "Verified",
       "level": "TRUSTED",
       "updateFrequencyDays": 35.5,
@@ -1580,7 +1580,7 @@
       "appCount": 1,
       "verifiedApps": 1,
       "healthScore": 79.0,
-      "score": 90.9,
+      "score": 85.9,
       "status": "Verified",
       "level": "TRUSTED",
       "updateFrequencyDays": 57.2,
@@ -2994,9 +2994,9 @@
       "appCount": 1,
       "verifiedApps": 1,
       "healthScore": 79.0,
-      "score": 88.4,
-      "status": "Verified",
-      "level": "TRUSTED",
+      "score": 83.4,
+      "status": "Community Verified",
+      "level": "RELIABLE",
       "updateFrequencyDays": 45.9,
       "lastUpdate": "2026-01-07",
       "feedURL": "https://raynmahbub.github.io/OmniSource/feeds/thunder.json"
@@ -3081,7 +3081,7 @@
       "appCount": 1,
       "verifiedApps": 1,
       "healthScore": 77.0,
-      "score": 93.4,
+      "score": 90.9,
       "status": "Verified",
       "level": "TRUSTED",
       "updateFrequencyDays": 52.9,
