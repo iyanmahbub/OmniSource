@@ -1,28 +1,15 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T16:40:08Z",
-  "issues": 31,
-  "autoFixable": 3,
+  "generatedAt": "2026-12-31T22:29:29Z",
+  "issues": 30,
+  "autoFixable": 0,
   "appliedFixes": 0,
   "byAction": {
-    "retry": 3,
     "repair": 1,
-    "replace": 22,
+    "replace": 24,
     "rebuild": 5
   },
   "plans": [
-    {
-      "type": "broken_download",
-      "slug": "byetunes",
-      "severity": "high",
-      "detail": "HTTP 502",
-      "transient": true,
-      "fallbacks": [],
-      "fallbackProbes": [],
-      "expectedSha256": "255147243f05d35ae94e7f01a9c7c8bda7ef7b1ef0542a1008c9355c3045034f",
-      "action": "retry",
-      "autoFixable": true
-    },
     {
       "type": "broken_download",
       "slug": "cercube",
@@ -38,14 +25,14 @@
           "url": "https://apt.cercube.com/files/com.cercube.ios_6.4.2_iphoneos-arm.deb",
           "ok": false,
           "status": 404,
-          "latency_ms": 246,
+          "latency_ms": 209,
           "error": "HTTP 404"
         },
         {
           "url": "https://apt.cercube.com/files/com.cercube.ios_6.4.2_iphoneos-arm64e.deb",
           "ok": false,
           "status": 404,
-          "latency_ms": 225,
+          "latency_ms": 207,
           "error": "HTTP 404"
         }
       ],
@@ -189,25 +176,25 @@
       "type": "broken_download",
       "slug": "ryukgram-ig410",
       "severity": "high",
-      "detail": "<urlopen error timed out>",
-      "transient": true,
+      "detail": "HTTP 404",
+      "transient": false,
       "fallbacks": [],
       "fallbackProbes": [],
       "expectedSha256": "5e365019d7bf29b3a4ee3064b45f86876c878c52c960daa370b2092328871f9d",
-      "action": "retry",
-      "autoFixable": true
+      "action": "replace",
+      "autoFixable": false
     },
     {
       "type": "broken_download",
       "slug": "ryukgram-sidebyside",
       "severity": "high",
-      "detail": "<urlopen error timed out>",
-      "transient": true,
+      "detail": "HTTP 404",
+      "transient": false,
       "fallbacks": [],
       "fallbackProbes": [],
       "expectedSha256": "ec78b8b46427c2812639c3735ecb1c4bae5bbda4edbaba7a107b3e8b418880c5",
-      "action": "retry",
-      "autoFixable": true
+      "action": "replace",
+      "autoFixable": false
     },
     {
       "type": "broken_download",
