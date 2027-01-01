@@ -1,7 +1,7 @@
 {
   "apiVersion": "3.0.0",
   "schemaVersion": 3,
-  "feedVersion": "feeb7d291e29",
+  "feedVersion": "d5f111e10134",
   "data": {
     "name": "Ksign",
     "bundleIdentifier": "nya.asami.ksign",
@@ -45,7 +45,7 @@
         "sha256": "57fbab135bdcd584faf095099f0913df634ce17081bc164ce82f3d91e3978483",
         "downloads": 116299,
         "ipaInspection": {
-          "at": "2026-12-01",
+          "at": "2027-01-01",
           "sha256": "57fbab135bdcd584faf095099f0913df634ce17081bc164ce82f3d91e3978483",
           "url": "https://github.com/Nyasami/Ksign/releases/download/v1.6/Ksign.ipa",
           "bundleIdentifier": "nya.asami.ksign",

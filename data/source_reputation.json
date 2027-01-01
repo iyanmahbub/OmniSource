@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T14:49:42Z",
+  "generatedAt": "2027-01-01T15:15:55Z",
   "count": 111,
   "summary": {
     "verified": 50,
@@ -853,50 +853,6 @@
       }
     },
     {
-      "id": "mongoosemonke504/OnsideTV",
-      "source": "mongoosemonke504/OnsideTV",
-      "score": 90.9,
-      "status": "verified",
-      "legacy_level": "TRUSTED",
-      "legacy_status": "Verified",
-      "apps": [
-        "nebuloiptv"
-      ],
-      "lastUpdate": "2026-09-28",
-      "health": "unknown",
-      "metrics": {
-        "uptime": 100.0,
-        "probes": 0,
-        "averageLatencyMs": null,
-        "averageUpdateGapDays": 48.3,
-        "brokenReleases": 0,
-        "currentlyReachable": "1/1",
-        "legacyScore": 69.26
-      }
-    },
-    {
-      "id": "vcmi/vcmi",
-      "source": "vcmi/vcmi",
-      "score": 90.9,
-      "status": "verified",
-      "legacy_level": "TRUSTED",
-      "legacy_status": "Verified",
-      "apps": [
-        "vcmi"
-      ],
-      "lastUpdate": "2026-08-15",
-      "health": "unknown",
-      "metrics": {
-        "uptime": 100.0,
-        "probes": 0,
-        "averageLatencyMs": null,
-        "averageUpdateGapDays": 52.9,
-        "brokenReleases": 0,
-        "currentlyReachable": "1/1",
-        "legacyScore": 68.62
-      }
-    },
-    {
       "id": "Anxcye/anx-reader",
       "source": "Anxcye/anx-reader",
       "score": 89.9,
@@ -1007,6 +963,28 @@
       }
     },
     {
+      "id": "vcmi/vcmi",
+      "source": "vcmi/vcmi",
+      "score": 88.4,
+      "status": "verified",
+      "legacy_level": "TRUSTED",
+      "legacy_status": "Verified",
+      "apps": [
+        "vcmi"
+      ],
+      "lastUpdate": "2026-08-15",
+      "health": "unknown",
+      "metrics": {
+        "uptime": 100.0,
+        "probes": 0,
+        "averageLatencyMs": null,
+        "averageUpdateGapDays": 52.9,
+        "brokenReleases": 0,
+        "currentlyReachable": "1/1",
+        "legacyScore": 68.62
+      }
+    },
+    {
       "id": "https://raw.githubusercontent.com/927tx/IPA-Vault/main/ipavaultsource.json",
       "source": "927tx/IPA-Vault",
       "score": 87.9,
@@ -1104,6 +1082,28 @@
         "brokenReleases": 0,
         "currentlyReachable": "1/1",
         "legacyScore": 68.03
+      }
+    },
+    {
+      "id": "mongoosemonke504/OnsideTV",
+      "source": "mongoosemonke504/OnsideTV",
+      "score": 85.9,
+      "status": "verified",
+      "legacy_level": "TRUSTED",
+      "legacy_status": "Verified",
+      "apps": [
+        "nebuloiptv"
+      ],
+      "lastUpdate": "2026-09-28",
+      "health": "unknown",
+      "metrics": {
+        "uptime": 100.0,
+        "probes": 0,
+        "averageLatencyMs": null,
+        "averageUpdateGapDays": 48.3,
+        "brokenReleases": 0,
+        "currentlyReachable": "1/1",
+        "legacyScore": 69.26
       }
     },
     {
