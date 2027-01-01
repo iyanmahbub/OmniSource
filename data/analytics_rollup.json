@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28",
+  "generatedAt": "2027-01-01",
   "totals": {
     "apps": 128,
     "sources": 111,
     "verifiedApps": 105,
     "communityVerifiedApps": 18,
     "unverifiedApps": 5,
-    "hashVerifiedApps": 104,
+    "hashVerifiedApps": 101,
     "verified": 105,
     "community_verified": 18,
     "unverified": 5,
@@ -20,13 +20,6 @@
   },
   "coverageDays": 9,
   "daily": [
-    {
-      "date": "2026-12-23",
-      "metrics": {
-        "sourcesOk": 108.0,
-        "downloadsOk": 103.0
-      }
-    },
     {
       "date": "2026-12-24",
       "metrics": {
@@ -58,12 +51,6 @@
     {
       "date": "2026-12-28",
       "metrics": {
-        "apps": 128.0,
-        "sources": 111.0,
-        "verified": 105.0,
-        "deadLinks": 3.0,
-        "newThisWeek": 0.0,
-        "updatedThisWeek": 0.0,
         "sourcesOk": 108.0,
         "downloadsOk": 103.0
       }
@@ -85,6 +72,19 @@
     {
       "date": "2026-12-31",
       "metrics": {
+        "sourcesOk": 108.0,
+        "downloadsOk": 103.0
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "metrics": {
+        "apps": 128.0,
+        "sources": 111.0,
+        "verified": 105.0,
+        "deadLinks": 3.0,
+        "newThisWeek": 0.0,
+        "updatedThisWeek": 0.0,
         "sourcesOk": 107.0,
         "downloadsOk": 103.0
       }
@@ -93,7 +93,7 @@
   "weekly": [
     {
       "week": "2026-W52",
-      "days": 5,
+      "days": 4,
       "averages": {
         "downloadsOk": 103.0,
         "sourcesOk": 108.0
@@ -101,32 +101,40 @@
     },
     {
       "week": "2026-W53",
-      "days": 4,
+      "days": 5,
       "averages": {
-        "apps": 32.0,
-        "deadLinks": 0.75,
+        "apps": 25.6,
+        "deadLinks": 0.6,
         "downloadsOk": 103.0,
         "newThisWeek": 0.0,
-        "sources": 27.75,
-        "sourcesOk": 107.75,
+        "sources": 22.2,
+        "sourcesOk": 107.8,
         "updatedThisWeek": 0.0,
-        "verified": 26.25
+        "verified": 21.0
       }
     }
   ],
   "monthly": [
     {
       "month": "2026-12",
-      "days": 9,
+      "days": 8,
       "averages": {
-        "apps": 14.22,
-        "deadLinks": 0.33,
+        "downloadsOk": 103.0,
+        "sourcesOk": 108.0
+      }
+    },
+    {
+      "month": "2027-01",
+      "days": 1,
+      "averages": {
+        "apps": 128.0,
+        "deadLinks": 3.0,
         "downloadsOk": 103.0,
         "newThisWeek": 0.0,
-        "sources": 12.33,
-        "sourcesOk": 107.89,
+        "sources": 111.0,
+        "sourcesOk": 107.0,
         "updatedThisWeek": 0.0,
-        "verified": 11.67
+        "verified": 105.0
       }
     }
   ]
