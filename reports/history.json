@@ -1,15 +1,6 @@
 {
-  "generatedAt": "2026-12-28",
+  "generatedAt": "2027-01-01",
   "history": [
-    {
-      "generatedAt": "2026-10-19",
-      "apps": 131,
-      "reachable": 123,
-      "verified": 122,
-      "updated": 4,
-      "failed": 4,
-      "errors": 4
-    },
     {
       "generatedAt": "2026-10-19",
       "apps": 131,
@@ -264,6 +255,15 @@
     },
     {
       "generatedAt": "2026-12-28",
+      "apps": 128,
+      "reachable": 125,
+      "verified": 105,
+      "updated": 2,
+      "failed": 0,
+      "errors": 0
+    },
+    {
+      "generatedAt": "2027-01-01",
       "apps": 128,
       "reachable": 125,
       "verified": 105,
